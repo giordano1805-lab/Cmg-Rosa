@@ -27,8 +27,8 @@
   "Hidro|Canon Del Pato": {
    "tipo": "Hidro",
    "central": "Canon Del Pato",
-   "mw": 236.2,
-   "fecha": "2026-11-27"
+   "mw": 241.4,
+   "fecha": "2026-11-28"
   },
   "Hidro|Cerro Del Aguila": {
    "tipo": "Hidro",
@@ -207,8 +207,8 @@
   "Hidro|Callahuanca": {
    "tipo": "Hidro",
    "central": "Callahuanca",
-   "mw": 75.9,
-   "fecha": "2026-11-11"
+   "mw": 76.1,
+   "fecha": "2026-11-28"
   },
   "Hidro|Huampani": {
    "tipo": "Hidro",
@@ -387,8 +387,8 @@
   "Hidro|Manta I": {
    "tipo": "Hidro",
    "central": "Manta I",
-   "mw": 19.8,
-   "fecha": "2026-11-27"
+   "mw": 20.1,
+   "fecha": "2026-11-28"
   },
   "Solar|Coenergy": {
    "tipo": "Solar",
@@ -483,8 +483,8 @@
   "Hidro|Angel I": {
    "tipo": "Hidro",
    "central": "Angel I",
-   "mw": 19.0,
-   "fecha": "2026-10-30"
+   "mw": 20.0,
+   "fecha": "2026-11-28"
   },
   "Hidro|Angel Ii": {
    "tipo": "Hidro",
@@ -543,8 +543,8 @@
   "Solar|Clemesi": {
    "tipo": "Solar",
    "central": "Clemesi",
-   "mw": 113.8,
-   "fecha": "2026-11-06"
+   "mw": 114.3,
+   "fecha": "2026-11-28"
   },
   "Solar|Wayra Solar": {
    "tipo": "Solar",
@@ -642,6 +642,7 @@
   "2026-11-24",
   "2026-11-25",
   "2026-11-26",
-  "2026-11-27"
+  "2026-11-27",
+  "2026-11-28"
  ]
 }
