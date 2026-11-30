@@ -387,8 +387,8 @@
   "Hidro|Manta I": {
    "tipo": "Hidro",
    "central": "Manta I",
-   "mw": 20.1,
-   "fecha": "2026-11-28"
+   "mw": 20.2,
+   "fecha": "2026-11-29"
   },
   "Solar|Coenergy": {
    "tipo": "Solar",
@@ -483,8 +483,8 @@
   "Hidro|Angel I": {
    "tipo": "Hidro",
    "central": "Angel I",
-   "mw": 20.0,
-   "fecha": "2026-11-28"
+   "mw": 20.4,
+   "fecha": "2026-11-29"
   },
   "Hidro|Angel Ii": {
    "tipo": "Hidro",
@@ -495,8 +495,8 @@
   "Hidro|Angel Iii": {
    "tipo": "Hidro",
    "central": "Angel Iii",
-   "mw": 19.6,
-   "fecha": "2026-11-26"
+   "mw": 20.0,
+   "fecha": "2026-11-29"
   },
   "Eólica|Huambos": {
    "tipo": "Eólica",
@@ -643,6 +643,7 @@
   "2026-11-25",
   "2026-11-26",
   "2026-11-27",
-  "2026-11-28"
+  "2026-11-28",
+  "2026-11-29"
  ]
 }

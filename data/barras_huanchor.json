@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-30T07:00-05:00",
+ "actualizado": "2026-11-30T10:30-05:00",
  "usadas": {
   "Huanchor 50": null,
   "Matucana": "MATUCANA 220"
@@ -14,7 +14,7 @@
    "MATUCANA 220"
   ]
  },
- "total_barras_mapa": 113,
+ "total_barras_mapa": 114,
  "barras_mapa": [
   "AGUAYTIA 138",
   "AGUAYTIA 220",
@@ -60,6 +60,7 @@
   "CT ETEN 220",
   "DESIERTO 220",
   "DOLORESPATA 138",
+  "FENIX 500",
   "GUADALUPE 220",
   "HUACHO 220",
   "HUALLANCA 138",
@@ -74,6 +75,7 @@
   "ILO4 500",
   "INDEPENDENCIA 220",
   "INDUSTRIALES 220",
+  "JULIACA 138",
   "LA NINA 220",
   "LA NINA 500",
   "LA RAMADA 220",
@@ -99,7 +101,6 @@
   "PIURA OESTE 220",
   "PLATANAL 220",
   "POMACOCHA 220",
-  "PUERTO BRAVO 500",
   "PUNO 138",
   "QUENCORO 138",
   "QUITARACSA 220",
