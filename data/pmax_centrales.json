@@ -81,8 +81,8 @@
   "Hidro|La Virgen": {
    "tipo": "Hidro",
    "central": "La Virgen",
-   "mw": 68.3,
-   "fecha": "2026-11-09"
+   "mw": 80.6,
+   "fecha": "2026-11-30"
   },
   "Hidro|Chimay": {
    "tipo": "Hidro",
@@ -129,14 +129,14 @@
   "Hidro|Cahua": {
    "tipo": "Hidro",
    "central": "Cahua",
-   "mw": 45.4,
-   "fecha": "2026-11-21"
+   "mw": 46.6,
+   "fecha": "2026-11-30"
   },
   "Hidro|Gallito Ciego": {
    "tipo": "Hidro",
    "central": "Gallito Ciego",
-   "mw": 34.1,
-   "fecha": "2026-11-24"
+   "mw": 34.2,
+   "fecha": "2026-11-30"
   },
   "Hidro|Cheves": {
    "tipo": "Hidro",
@@ -315,8 +315,8 @@
   "Hidro|Pizarras": {
    "tipo": "Hidro",
    "central": "Pizarras",
-   "mw": 19.2,
-   "fecha": "2026-11-05"
+   "mw": 19.3,
+   "fecha": "2026-11-30"
   },
   "Hidro|Nimperial": {
    "tipo": "Hidro",
@@ -644,6 +644,7 @@
   "2026-11-26",
   "2026-11-27",
   "2026-11-28",
-  "2026-11-29"
+  "2026-11-29",
+  "2026-11-30"
  ]
 }
