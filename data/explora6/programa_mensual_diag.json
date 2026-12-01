@@ -1,5 +1,5 @@
 {
- "buscado": "2026-11",
+ "buscado": "2026-12",
  "rutas": [
   [
    "Operación/Programa de Mantenimiento/Programa Mensual/",
@@ -38,24 +38,24 @@
    ]
   ],
   [
-   "Operación/Programa de Mantenimiento/Programa Mensual/2026/11_NOVIEMBRE/",
+   "Operación/Programa de Mantenimiento/Programa Mensual/2026/12_DICIEMBRE/",
    [
-    "Operación/Programa de Mantenimiento/Programa Mensual/2026/11_NOVIEMBRE/Preliminar/",
-    "Operación/Programa de Mantenimiento/Programa Mensual/2026/11_NOVIEMBRE/Final/"
+    "Operación/Programa de Mantenimiento/Programa Mensual/2026/12_DICIEMBRE/Preliminar/",
+    "Operación/Programa de Mantenimiento/Programa Mensual/2026/12_DICIEMBRE/Final/"
    ]
   ]
  ],
  "candidatos": [
-  "Operación/Programa de Mantenimiento/Programa Mensual/2026/11_NOVIEMBRE/Final/ACTA_DE_REUNION_PMI_NOVIEMBRE_2026.zip",
-  "Operación/Programa de Mantenimiento/Programa Mensual/2026/11_NOVIEMBRE/Final/ACTA_DE_REUNION_PMI_NOVIEMBRE_2026.zip",
-  "Operación/Programa de Mantenimiento/Programa Mensual/2026/11_NOVIEMBRE/Final/ACTA_DE_REUNION_PMI_NOVIEMBRE_2026.zip",
-  "Operación/Programa de Mantenimiento/Programa Mensual/2026/11_NOVIEMBRE/Final/ACTA_DE_REUNION_PMI_NOVIEMBRE_2026.zip",
-  "Operación/Programa de Mantenimiento/Programa Mensual/2026/11_NOVIEMBRE/Final/ACTA_DE_REUNION_PMI_NOVIEMBRE_2026.zip",
-  "Operación/Programa de Mantenimiento/Programa Mensual/2026/11_NOVIEMBRE/Final/PMENSUAL_NOVIEMBRE_2026.zip",
-  "Operación/Programa de Mantenimiento/Programa Mensual/2026/11_NOVIEMBRE/Final/PMENSUAL_NOVIEMBRE_2026.zip",
-  "Operación/Programa de Mantenimiento/Programa Mensual/2026/11_NOVIEMBRE/Final/PMENSUAL_NOVIEMBRE_2026.zip",
-  "Operación/Programa de Mantenimiento/Programa Mensual/2026/11_NOVIEMBRE/Final/PMENSUAL_NOVIEMBRE_2026.zip",
-  "Operación/Programa de Mantenimiento/Programa Mensual/2026/11_NOVIEMBRE/Final/PMENSUAL_NOVIEMBRE_2026.zip"
+  "Operación/Programa de Mantenimiento/Programa Mensual/2026/12_DICIEMBRE/Final/ACTA_DE_REUNION_PMI_DICIEMBRE_2026.zip",
+  "Operación/Programa de Mantenimiento/Programa Mensual/2026/12_DICIEMBRE/Final/ACTA_DE_REUNION_PMI_DICIEMBRE_2026.zip",
+  "Operación/Programa de Mantenimiento/Programa Mensual/2026/12_DICIEMBRE/Final/ACTA_DE_REUNION_PMI_DICIEMBRE_2026.zip",
+  "Operación/Programa de Mantenimiento/Programa Mensual/2026/12_DICIEMBRE/Final/ACTA_DE_REUNION_PMI_DICIEMBRE_2026.zip",
+  "Operación/Programa de Mantenimiento/Programa Mensual/2026/12_DICIEMBRE/Final/ACTA_DE_REUNION_PMI_DICIEMBRE_2026.zip",
+  "Operación/Programa de Mantenimiento/Programa Mensual/2026/12_DICIEMBRE/Final/PMENSUAL_DICIEMBRE_2026.zip",
+  "Operación/Programa de Mantenimiento/Programa Mensual/2026/12_DICIEMBRE/Final/PMENSUAL_DICIEMBRE_2026.zip",
+  "Operación/Programa de Mantenimiento/Programa Mensual/2026/12_DICIEMBRE/Final/PMENSUAL_DICIEMBRE_2026.zip",
+  "Operación/Programa de Mantenimiento/Programa Mensual/2026/12_DICIEMBRE/Final/PMENSUAL_DICIEMBRE_2026.zip",
+  "Operación/Programa de Mantenimiento/Programa Mensual/2026/12_DICIEMBRE/Final/PMENSUAL_DICIEMBRE_2026.zip"
  ],
  "libros": [
   [
@@ -67,45 +67,19 @@
    0
   ],
   [
-   "EQUIPOS DE TRANSMISION NOVIEMBRE 2026_REUNION.xlsx",
+   "UNIDADES DE GENERACION DICIEMBRE 2026_REUNION.xlsx",
    [
-    "AÑO_2026_MES_11_EN_SERVICIO",
-    "AÑO_2026_MES_11_FS"
+    "AÑO_2026_MES_12_EN_SERVICIO",
+    "AÑO_2026_MES_12_FS"
    ],
    null,
    0
   ],
   [
-   "UNIDADES DE GENERACION NOVIEMBRE 2026_REUNION.xlsx",
+   "EQUIPOS DE TRANSMISION DICIEMBRE 2026_REUNION.xlsx",
    [
-    "AÑO_2026_MES_11_EN_SERVICIO",
-    "AÑO_2026_MES_11_FS"
-   ],
-   null,
-   0
-  ],
-  [
-   "LEYENDA.xlsx",
-   [
-    "Hoja1"
-   ],
-   null,
-   0
-  ],
-  [
-   "EQUIPOS DE TRANSMISION NOVIEMBRE 2026_REUNION.xlsx",
-   [
-    "AÑO_2026_MES_11_EN_SERVICIO",
-    "AÑO_2026_MES_11_FS"
-   ],
-   null,
-   0
-  ],
-  [
-   "UNIDADES DE GENERACION NOVIEMBRE 2026_REUNION.xlsx",
-   [
-    "AÑO_2026_MES_11_EN_SERVICIO",
-    "AÑO_2026_MES_11_FS"
+    "AÑO_2026_MES_12_EN_SERVICIO",
+    "AÑO_2026_MES_12_FS"
    ],
    null,
    0
@@ -119,45 +93,19 @@
    0
   ],
   [
-   "EQUIPOS DE TRANSMISION NOVIEMBRE 2026_REUNION.xlsx",
+   "UNIDADES DE GENERACION DICIEMBRE 2026_REUNION.xlsx",
    [
-    "AÑO_2026_MES_11_EN_SERVICIO",
-    "AÑO_2026_MES_11_FS"
+    "AÑO_2026_MES_12_EN_SERVICIO",
+    "AÑO_2026_MES_12_FS"
    ],
    null,
    0
   ],
   [
-   "UNIDADES DE GENERACION NOVIEMBRE 2026_REUNION.xlsx",
+   "EQUIPOS DE TRANSMISION DICIEMBRE 2026_REUNION.xlsx",
    [
-    "AÑO_2026_MES_11_EN_SERVICIO",
-    "AÑO_2026_MES_11_FS"
-   ],
-   null,
-   0
-  ],
-  [
-   "LEYENDA.xlsx",
-   [
-    "Hoja1"
-   ],
-   null,
-   0
-  ],
-  [
-   "EQUIPOS DE TRANSMISION NOVIEMBRE 2026_REUNION.xlsx",
-   [
-    "AÑO_2026_MES_11_EN_SERVICIO",
-    "AÑO_2026_MES_11_FS"
-   ],
-   null,
-   0
-  ],
-  [
-   "UNIDADES DE GENERACION NOVIEMBRE 2026_REUNION.xlsx",
-   [
-    "AÑO_2026_MES_11_EN_SERVICIO",
-    "AÑO_2026_MES_11_FS"
+    "AÑO_2026_MES_12_EN_SERVICIO",
+    "AÑO_2026_MES_12_FS"
    ],
    null,
    0
@@ -171,25 +119,85 @@
    0
   ],
   [
-   "EQUIPOS DE TRANSMISION NOVIEMBRE 2026_REUNION.xlsx",
+   "UNIDADES DE GENERACION DICIEMBRE 2026_REUNION.xlsx",
    [
-    "AÑO_2026_MES_11_EN_SERVICIO",
-    "AÑO_2026_MES_11_FS"
+    "AÑO_2026_MES_12_EN_SERVICIO",
+    "AÑO_2026_MES_12_FS"
    ],
    null,
    0
   ],
   [
-   "UNIDADES DE GENERACION NOVIEMBRE 2026_REUNION.xlsx",
+   "EQUIPOS DE TRANSMISION DICIEMBRE 2026_REUNION.xlsx",
    [
-    "AÑO_2026_MES_11_EN_SERVICIO",
-    "AÑO_2026_MES_11_FS"
+    "AÑO_2026_MES_12_EN_SERVICIO",
+    "AÑO_2026_MES_12_FS"
    ],
    null,
    0
   ],
   [
-   "Anexo1_Intervenciones/Anexo1_Intervenciones_(Agentes)_NOVIEMBRE_2026.xlsm",
+   "LEYENDA.xlsx",
+   [
+    "Hoja1"
+   ],
+   null,
+   0
+  ],
+  [
+   "UNIDADES DE GENERACION DICIEMBRE 2026_REUNION.xlsx",
+   [
+    "AÑO_2026_MES_12_EN_SERVICIO",
+    "AÑO_2026_MES_12_FS"
+   ],
+   null,
+   0
+  ],
+  [
+   "EQUIPOS DE TRANSMISION DICIEMBRE 2026_REUNION.xlsx",
+   [
+    "AÑO_2026_MES_12_EN_SERVICIO",
+    "AÑO_2026_MES_12_FS"
+   ],
+   null,
+   0
+  ],
+  [
+   "LEYENDA.xlsx",
+   [
+    "Hoja1"
+   ],
+   null,
+   0
+  ],
+  [
+   "UNIDADES DE GENERACION DICIEMBRE 2026_REUNION.xlsx",
+   [
+    "AÑO_2026_MES_12_EN_SERVICIO",
+    "AÑO_2026_MES_12_FS"
+   ],
+   null,
+   0
+  ],
+  [
+   "EQUIPOS DE TRANSMISION DICIEMBRE 2026_REUNION.xlsx",
+   [
+    "AÑO_2026_MES_12_EN_SERVICIO",
+    "AÑO_2026_MES_12_FS"
+   ],
+   null,
+   0
+  ],
+  [
+   "Anexo5_Horas Equivalentes de Operacion de unidades térmicas/HEO_(2026.10.31).xlsx",
+   [
+    "HEO"
+   ],
+   null,
+   0
+  ],
+  [
+   "Anexo1_Intervenciones/Anexo1_Intervenciones_(Agentes)_DICIEMBRE_2026.xlsm",
    [
     "MANTTOS",
     "EQUIPOS",
@@ -201,8 +209,8 @@
   ]
  ],
  "usado": [
-  "Operación/Programa de Mantenimiento/Programa Mensual/2026/11_NOVIEMBRE/Final/PMENSUAL_NOVIEMBRE_2026.zip",
-  "Anexo1_Intervenciones/Anexo1_Intervenciones_(Agentes)_NOVIEMBRE_2026.xlsm",
+  "Operación/Programa de Mantenimiento/Programa Mensual/2026/12_DICIEMBRE/Final/PMENSUAL_DICIEMBRE_2026.zip",
+  "Anexo1_Intervenciones/Anexo1_Intervenciones_(Agentes)_DICIEMBRE_2026.xlsm",
   "MANTTOS"
  ]
 }
