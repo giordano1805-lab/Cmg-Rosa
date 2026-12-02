@@ -77,6 +77,7 @@ fecha,cuenca,embalse,prom,final
 2023-11-28,-v2,-,,
 2023-11-29,-v2,-,,
 2023-11-30,-v2,-,,
+2023-12-01,-v2,-,,
 2024-09-25,-v2,-,,
 2024-09-26,-v2,-,,
 2024-09-27,-v2,-,,
@@ -374,6 +375,18 @@ fecha,cuenca,embalse,prom,final
 2024-11-30,San Gabán,Presa San Gaban,0.14046,0.14200
 2024-11-30,Santa,Presa Shapiringo,0.22262,0.26800
 2024-11-30,Santa,Reservorio San Diego,0.58804,0.54700
+2024-12-01,Chaglla,Embalse Chaglla,8.36909,9.58669
+2024-12-01,Mantaro,Embalse Cerro Del Águila,11.52042,11.54000
+2024-12-01,Mantaro,Embalse Junin (Statkraft),59.45562,59.26073
+2024-12-01,Mantaro,Embalse Malpaso,22.90233,22.99684
+2024-12-01,Rímac,Embalse Pallca,0.39058,0.32700
+2024-12-01,Rímac,Presa Huinco,0.22562,0.22028
+2024-12-01,Rímac,Presa Sheque,0.23938,0.22500
+2024-12-01,Rímac,Pulmón Matucana,0.02383,0.03345
+2024-12-01,San Gabán,Embalse Macusani,12.31000,12.31000
+2024-12-01,San Gabán,Presa San Gaban,0.13796,0.14500
+2024-12-01,Santa,Presa Shapiringo,0.22596,0.15600
+2024-12-01,Santa,Reservorio San Diego,0.50325,0.46500
 2025-09-25,Chaglla,Embalse Chaglla,4.69714,4.92320
 2025-09-25,Mantaro,Embalse Cerro Del Águila,4.66833,4.15000
 2025-09-25,Mantaro,Embalse Junin (Statkraft),122.10107,121.65279
@@ -1107,6 +1120,336 @@ fecha,cuenca,embalse,prom,final
 2025-11-30,San Gabán,Embalse Macusani,13.85000,13.85000
 2025-11-30,San Gabán,Presa San Gaban,0.14692,0.14700
 2025-11-30,Santa,Reservorio San Diego,0.28800,0.06800
+2025-12-01,Chaglla,Embalse Chaglla,3.45358,3.31231
+2025-12-01,Mantaro,Embalse Cerro Del Águila,3.60458,4.14000
+2025-12-01,Mantaro,Embalse Junin (Statkraft),25.07400,24.72000
+2025-12-01,Mantaro,Embalse Malpaso,22.23643,21.90479
+2025-12-01,Rímac,Embalse Pallca,0.34921,0.31400
+2025-12-01,Rímac,Presa Huinco,0.20810,0.26595
+2025-12-01,Rímac,Presa Sheque,0.19775,0.17400
+2025-12-01,Rímac,Pulmón Matucana,0.01923,0.01446
+2025-12-01,San Gabán,Embalse Macusani,13.85000,13.85000
+2025-12-01,San Gabán,Presa San Gaban,0.14788,0.15500
+2025-12-01,Santa,Reservorio San Diego,0.24725,0.02500
+2025-12-02,Chaglla,Embalse Chaglla,3.39851,3.60624
+2025-12-02,Mantaro,Embalse Junin (Statkraft),23.66300,23.31100
+2025-12-02,Mantaro,Embalse Malpaso,21.49594,21.25900
+2025-12-02,Rímac,Embalse Pallca,0.34708,0.32600
+2025-12-02,Rímac,Presa Huinco,0.19224,0.19897
+2025-12-02,Rímac,Presa Sheque,0.19796,0.20100
+2025-12-02,Rímac,Pulmón Matucana,0.02405,0.01796
+2025-12-02,San Gabán,Embalse Macusani,13.85000,13.85000
+2025-12-02,San Gabán,Presa San Gaban,0.14892,0.14800
+2025-12-03,Chaglla,Embalse Chaglla,4.31179,3.45680
+2025-12-03,Mantaro,Embalse Cerro Del Águila,3.52000,2.41000
+2025-12-03,Mantaro,Embalse Junin (Statkraft),22.25750,21.90700
+2025-12-03,Mantaro,Embalse Malpaso,21.16056,20.78769
+2025-12-03,Rímac,Embalse Pallca,0.32929,0.27700
+2025-12-03,Rímac,Presa Huinco,0.20052,0.19325
+2025-12-03,Rímac,Presa Sheque,0.21008,0.21200
+2025-12-03,Rímac,Pulmón Matucana,0.02303,0.02378
+2025-12-03,San Gabán,Embalse Macusani,13.85000,13.85000
+2025-12-03,San Gabán,Presa San Gaban,0.14012,0.13800
+2025-12-03,Santa,Reservorio San Diego,0.42288,0.35800
+2025-12-04,Chaglla,Embalse Chaglla,2.82897,2.30580
+2025-12-04,Mantaro,Embalse Cerro Del Águila,2.27375,2.89000
+2025-12-04,Mantaro,Embalse Junin (Statkraft),20.85900,20.51000
+2025-12-04,Mantaro,Embalse Malpaso,20.41490,19.90168
+2025-12-04,Rímac,Embalse Pallca,0.28592,0.27400
+2025-12-04,Rímac,Presa Huinco,0.15049,0.21998
+2025-12-04,Rímac,Presa Sheque,0.19854,0.16100
+2025-12-04,Rímac,Pulmón Matucana,0.01599,0.01019
+2025-12-04,San Gabán,Embalse Macusani,13.85000,13.85000
+2025-12-04,San Gabán,Presa San Gaban,0.13283,0.15300
+2025-12-04,Santa,Reservorio San Diego,0.39938,0.24800
+2025-12-05,Chaglla,Embalse Chaglla,3.00167,3.12694
+2025-12-05,Mantaro,Embalse Cerro Del Águila,1.81917,0.57000
+2025-12-05,Mantaro,Embalse Junin (Statkraft),19.46638,19.11904
+2025-12-05,Mantaro,Embalse Malpaso,19.61355,19.03992
+2025-12-05,Rímac,Embalse Pallca,0.30017,0.27400
+2025-12-05,Rímac,Presa Huinco,0.14941,0.22053
+2025-12-05,Rímac,Presa Sheque,0.20546,0.18600
+2025-12-05,Rímac,Pulmón Matucana,0.02220,0.01848
+2025-12-05,San Gabán,Embalse Macusani,13.85000,13.85000
+2025-12-05,San Gabán,Presa San Gaban,0.13525,0.14400
+2025-12-05,Santa,Reservorio San Diego,0.13179,0.00200
+2025-12-06,Chaglla,Embalse Chaglla,3.06548,3.42176
+2025-12-06,Mantaro,Embalse Cerro Del Águila,2.26125,1.46000
+2025-12-06,Mantaro,Embalse Junin (Statkraft),18.25293,18.07994
+2025-12-06,Mantaro,Embalse Malpaso,18.72642,18.48889
+2025-12-06,Rímac,Embalse Pallca,0.31013,0.27200
+2025-12-06,Rímac,Presa Huinco,0.18194,0.23799
+2025-12-06,Rímac,Presa Sheque,0.21808,0.16000
+2025-12-06,Rímac,Pulmón Matucana,0.02152,0.01121
+2025-12-06,San Gabán,Embalse Macusani,13.85000,13.85000
+2025-12-06,San Gabán,Presa San Gaban,0.14513,0.14600
+2025-12-06,Santa,Reservorio San Diego,0.18096,0.00200
+2025-12-07,Chaglla,Embalse Chaglla,3.07751,2.92313
+2025-12-07,Mantaro,Embalse Junin (Statkraft),16.70016,16.35594
+2025-12-07,Mantaro,Embalse Malpaso,18.56992,18.97018
+2025-12-07,Rímac,Embalse Pallca,0.30317,0.27000
+2025-12-07,Rímac,Pulmón Matucana,0.01728,0.01064
+2025-12-07,San Gabán,Embalse Macusani,14.81000,14.81000
+2025-12-07,San Gabán,Presa San Gaban,0.14283,0.13400
+2025-12-08,Chaglla,Embalse Chaglla,3.32585,3.18626
+2025-12-08,Mantaro,Embalse Cerro Del Águila,1.30042,0.84000
+2025-12-08,Mantaro,Embalse Junin (Statkraft),16.01232,16.01232
+2025-12-08,Mantaro,Embalse Malpaso,18.96845,18.63792
+2025-12-08,Rímac,Embalse Pallca,0.34320,0.33572
+2025-12-08,Rímac,Presa Huinco,0.17346,0.22400
+2025-12-08,Rímac,Presa Sheque,0.20400,0.18200
+2025-12-08,Rímac,Pulmón Matucana,0.01569,0.00997
+2025-12-08,San Gabán,Embalse Macusani,14.81000,14.81000
+2025-12-08,San Gabán,Presa San Gaban,0.13267,0.11800
+2025-12-08,Santa,Reservorio San Diego,0.21758,0.10400
+2025-12-09,Chaglla,Embalse Chaglla,3.64026,2.36710
+2025-12-09,Mantaro,Embalse Cerro Del Águila,0.73667,0.95000
+2025-12-09,Mantaro,Embalse Junin (Statkraft),15.66908,15.66908
+2025-12-09,Mantaro,Embalse Malpaso,18.80009,18.76208
+2025-12-09,Rímac,Embalse Pallca,0.34715,0.35994
+2025-12-09,Rímac,Presa Huinco,0.14029,0.22000
+2025-12-09,Rímac,Presa Sheque,0.23904,0.26800
+2025-12-09,Rímac,Pulmón Matucana,0.01553,0.00677
+2025-12-09,San Gabán,Embalse Macusani,14.81000,14.81000
+2025-12-09,San Gabán,Presa San Gaban,0.12362,0.14000
+2025-12-09,Santa,Reservorio San Diego,0.13392,0.07500
+2025-12-10,Chaglla,Embalse Chaglla,3.37088,3.79469
+2025-12-10,Mantaro,Embalse Cerro Del Águila,3.18708,4.05000
+2025-12-10,Mantaro,Embalse Junin (Statkraft),15.32624,15.32624
+2025-12-10,Mantaro,Embalse Malpaso,19.01932,18.80573
+2025-12-10,Rímac,Embalse Pallca,0.36634,0.26618
+2025-12-10,Rímac,Presa Huinco,0.12947,0.13158
+2025-12-10,Rímac,Presa Sheque,0.21358,0.20700
+2025-12-10,Rímac,Pulmón Matucana,0.01891,0.01658
+2025-12-10,San Gabán,Embalse Macusani,14.81000,14.81000
+2025-12-10,San Gabán,Presa San Gaban,0.14225,0.14500
+2025-12-10,Santa,Reservorio San Diego,0.22888,0.00200
+2025-12-11,Chaglla,Embalse Chaglla,4.82340,5.37843
+2025-12-11,Mantaro,Embalse Cerro Del Águila,5.91708,6.12000
+2025-12-11,Mantaro,Embalse Junin (Statkraft),15.32624,15.32624
+2025-12-11,Mantaro,Embalse Malpaso,19.10069,19.11342
+2025-12-11,Rímac,Embalse Pallca,0.30648,0.26303
+2025-12-11,Rímac,Presa Huinco,0.06248,0.16535
+2025-12-11,Rímac,Presa Sheque,0.21500,0.18800
+2025-12-11,Rímac,Pulmón Matucana,0.02008,0.01844
+2025-12-11,San Gabán,Embalse Macusani,14.81000,14.81000
+2025-12-11,San Gabán,Presa San Gaban,0.13821,0.14500
+2025-12-11,Santa,Reservorio San Diego,0.19737,0.04900
+2025-12-12,Chaglla,Embalse Chaglla,6.84557,8.17938
+2025-12-12,Mantaro,Embalse Cerro Del Águila,85.83125,198.75000
+2025-12-12,Mantaro,Embalse Junin (Statkraft),15.15502,15.32624
+2025-12-12,Mantaro,Embalse Malpaso,19.38436,19.30382
+2025-12-12,Rímac,Embalse Pallca,0.27847,0.26303
+2025-12-12,Rímac,Presa Huinco,0.07850,0.09490
+2025-12-12,Rímac,Presa Sheque,0.18550,0.16100
+2025-12-12,Rímac,Pulmón Matucana,0.01976,0.01488
+2025-12-12,San Gabán,Embalse Macusani,14.81000,14.81000
+2025-12-12,San Gabán,Presa San Gaban,0.14183,0.14000
+2025-12-12,Santa,Reservorio San Diego,0.19479,0.04600
+2025-12-13,Chaglla,Embalse Chaglla,8.34133,8.53746
+2025-12-13,Mantaro,Embalse Cerro Del Águila,6.07042,5.97000
+2025-12-13,Mantaro,Embalse Junin (Statkraft),15.49766,15.66908
+2025-12-13,Mantaro,Embalse Malpaso,19.52443,19.20187
+2025-12-13,Rímac,Embalse Pallca,0.28423,0.26652
+2025-12-13,Rímac,Pulmón Matucana,0.01650,0.01943
+2025-12-13,San Gabán,Embalse Macusani,14.81000,14.81000
+2025-12-13,San Gabán,Presa San Gaban,0.13550,0.13700
+2025-12-13,Santa,Reservorio San Diego,0.20700,0.00200
+2025-12-14,Chaglla,Embalse Chaglla,7.25605,5.28561
+2025-12-14,Mantaro,Embalse Cerro Del Águila,5.56333,4.81000
+2025-12-14,Mantaro,Embalse Junin (Statkraft),15.84070,16.01232
+2025-12-14,Mantaro,Embalse Malpaso,19.58292,19.43273
+2025-12-14,Rímac,Embalse Pallca,0.27393,0.26478
+2025-12-14,Rímac,Presa Huinco,0.05877,0.10304
+2025-12-14,Rímac,Presa Sheque,0.15638,0.16500
+2025-12-14,Rímac,Pulmón Matucana,0.02203,0.02110
+2025-12-14,San Gabán,Embalse Macusani,16.48000,16.48000
+2025-12-14,San Gabán,Presa San Gaban,0.13367,0.14200
+2025-12-14,Santa,Reservorio San Diego,0.27208,0.24800
+2025-12-15,Chaglla,Embalse Chaglla,5.95065,6.32604
+2025-12-15,Mantaro,Embalse Cerro Del Águila,4.88625,6.23000
+2025-12-15,Mantaro,Embalse Junin (Statkraft),16.18413,16.35594
+2025-12-15,Mantaro,Embalse Malpaso,19.62166,19.13943
+2025-12-15,Rímac,Embalse Pallca,0.29242,0.26300
+2025-12-15,Rímac,Presa Huinco,0.12366,0.10272
+2025-12-15,Rímac,Presa Sheque,0.15283,0.17100
+2025-12-15,Rímac,Pulmón Matucana,0.01987,0.01551
+2025-12-15,San Gabán,Embalse Macusani,16.48000,16.48000
+2025-12-15,San Gabán,Presa San Gaban,0.13912,0.13500
+2025-12-15,Santa,Reservorio San Diego,0.44483,0.31500
+2025-12-16,Chaglla,Embalse Chaglla,5.67518,4.86972
+2025-12-16,Mantaro,Embalse Cerro Del Águila,5.71167,4.33000
+2025-12-16,Mantaro,Embalse Junin (Statkraft),16.52795,16.69996
+2025-12-16,Mantaro,Embalse Malpaso,19.05399,18.97389
+2025-12-16,Rímac,Embalse Pallca,0.31675,0.26300
+2025-12-16,Rímac,Presa Huinco,0.12792,0.24447
+2025-12-16,Rímac,Presa Sheque,0.16958,0.16700
+2025-12-16,Rímac,Pulmón Matucana,0.02411,0.02947
+2025-12-16,San Gabán,Embalse Macusani,16.48000,16.48000
+2025-12-16,San Gabán,Presa San Gaban,0.14504,0.15100
+2025-12-16,Santa,Reservorio San Diego,0.53650,0.25800
+2025-12-17,Chaglla,Embalse Chaglla,4.64393,4.39883
+2025-12-17,Mantaro,Embalse Cerro Del Águila,3.86667,4.00000
+2025-12-17,Mantaro,Embalse Junin (Statkraft),17.21677,17.38917
+2025-12-17,Mantaro,Embalse Malpaso,19.04906,18.98650
+2025-12-17,Rímac,Embalse Pallca,0.35804,0.26600
+2025-12-17,Rímac,Presa Huinco,0.16754,0.24539
+2025-12-17,Rímac,Presa Sheque,0.20654,0.19800
+2025-12-17,Rímac,Pulmón Matucana,0.03129,0.02361
+2025-12-17,San Gabán,Embalse Macusani,16.48000,16.48000
+2025-12-17,San Gabán,Presa San Gaban,0.14012,0.10200
+2025-12-17,Santa,Reservorio San Diego,0.46504,0.03700
+2025-12-18,Chaglla,Embalse Chaglla,4.57106,4.12511
+2025-12-18,Mantaro,Embalse Cerro Del Águila,4.24042,4.71000
+2025-12-18,Mantaro,Embalse Junin (Statkraft),17.73436,17.73436
+2025-12-18,Mantaro,Embalse Malpaso,19.47640,19.84469
+2025-12-18,Rímac,Embalse Pallca,0.35967,0.26800
+2025-12-18,Rímac,Presa Huinco,0.11005,0.22606
+2025-12-18,Rímac,Presa Sheque,0.16838,0.15800
+2025-12-18,Rímac,Pulmón Matucana,0.02040,0.02384
+2025-12-18,San Gabán,Embalse Macusani,16.48000,16.48000
+2025-12-18,San Gabán,Presa San Gaban,0.13771,0.14500
+2025-12-18,Santa,Reservorio San Diego,0.03408,0.03100
+2025-12-19,Chaglla,Embalse Chaglla,5.59527,6.35801
+2025-12-19,Mantaro,Embalse Cerro Del Águila,5.06913,6.28000
+2025-12-19,Mantaro,Embalse Junin (Statkraft),18.07994,18.07994
+2025-12-19,Mantaro,Embalse Malpaso,20.10619,20.03003
+2025-12-19,Rímac,Embalse Pallca,0.33779,0.26700
+2025-12-19,Rímac,Presa Huinco,0.10683,0.19544
+2025-12-19,Rímac,Presa Sheque,0.18621,0.19400
+2025-12-19,Rímac,Pulmón Matucana,0.02214,0.01619
+2025-12-19,San Gabán,Embalse Macusani,16.48000,16.48000
+2025-12-19,San Gabán,Presa San Gaban,0.13417,0.14400
+2025-12-19,Santa,Reservorio San Diego,0.02821,0.02500
+2025-12-20,Chaglla,Embalse Chaglla,6.77318,6.36393
+2025-12-20,Mantaro,Embalse Cerro Del Águila,7.04292,6.64000
+2025-12-20,Mantaro,Embalse Junin (Statkraft),18.77248,19.11904
+2025-12-20,Mantaro,Embalse Malpaso,20.01842,19.56484
+2025-12-20,Rímac,Embalse Pallca,0.32558,0.27000
+2025-12-20,Rímac,Presa Huinco,0.13431,0.26247
+2025-12-20,Rímac,Presa Sheque,0.22592,0.17400
+2025-12-20,Rímac,Pulmón Matucana,0.02406,0.01457
+2025-12-20,San Gabán,Embalse Macusani,16.48000,16.48000
+2025-12-20,San Gabán,Presa San Gaban,0.14279,0.14800
+2025-12-20,Santa,Reservorio San Diego,0.02229,0.01900
+2025-12-21,Chaglla,Embalse Chaglla,6.77088,6.62295
+2025-12-21,Mantaro,Embalse Cerro Del Águila,5.66167,6.03000
+2025-12-21,Mantaro,Embalse Junin (Statkraft),18.77248,19.11904
+2025-12-21,Mantaro,Embalse Malpaso,20.01842,19.56484
+2025-12-21,Rímac,Embalse Pallca,0.33229,0.26700
+2025-12-21,Rímac,Pulmón Matucana,0.02248,0.02645
+2025-12-21,San Gabán,Embalse Macusani,17.74000,17.74000
+2025-12-21,San Gabán,Presa San Gaban,0.14550,0.14800
+2025-12-21,Santa,Reservorio San Diego,0.01658,0.01400
+2025-12-22,Chaglla,Embalse Chaglla,5.41153,3.87977
+2025-12-22,Mantaro,Embalse Cerro Del Águila,5.34917,4.42000
+2025-12-22,Mantaro,Embalse Junin (Statkraft),20.33581,20.50997
+2025-12-22,Mantaro,Embalse Malpaso,20.00517,19.69118
+2025-12-22,Rímac,Embalse Pallca,0.34775,0.26700
+2025-12-22,Rímac,Presa Huinco,0.12178,0.23628
+2025-12-22,Rímac,Presa Sheque,0.17750,0.15800
+2025-12-22,Rímac,Pulmón Matucana,0.01996,0.01068
+2025-12-22,San Gabán,Embalse Macusani,17.74000,17.74000
+2025-12-22,San Gabán,Presa San Gaban,0.14258,0.14400
+2025-12-22,Santa,Reservorio San Diego,0.00912,0.00200
+2025-12-23,Chaglla,Embalse Chaglla,3.41864,3.74528
+2025-12-23,Mantaro,Embalse Cerro Del Águila,3.34083,2.70000
+2025-12-23,Mantaro,Embalse Junin (Statkraft),21.20798,21.55728
+2025-12-23,Mantaro,Embalse Malpaso,19.95278,19.42602
+2025-12-23,Rímac,Embalse Pallca,0.29571,0.26900
+2025-12-23,Rímac,Presa Huinco,0.17939,0.19950
+2025-12-23,Rímac,Presa Sheque,0.19258,0.21200
+2025-12-23,Rímac,Pulmón Matucana,0.01885,0.01899
+2025-12-23,San Gabán,Embalse Macusani,17.74000,17.74000
+2025-12-23,San Gabán,Presa San Gaban,0.13554,0.15100
+2025-12-23,Santa,Reservorio San Diego,0.00200,0.00200
+2025-12-24,Chaglla,Embalse Chaglla,4.44177,4.00986
+2025-12-24,Mantaro,Embalse Cerro Del Águila,3.27292,3.64000
+2025-12-24,Mantaro,Embalse Junin (Statkraft),22.60831,22.95917
+2025-12-24,Mantaro,Embalse Malpaso,19.76815,19.62612
+2025-12-24,Rímac,Embalse Pallca,0.34079,0.31300
+2025-12-24,Rímac,Presa Huinco,0.17155,0.20749
+2025-12-24,Rímac,Presa Sheque,0.22696,0.21200
+2025-12-24,Rímac,Pulmón Matucana,0.01569,0.01967
+2025-12-24,San Gabán,Embalse Macusani,17.74000,17.74000
+2025-12-24,San Gabán,Presa San Gaban,0.14846,0.15000
+2025-12-24,Santa,Reservorio San Diego,0.00200,0.00200
+2025-12-25,Chaglla,Embalse Chaglla,4.29586,4.38080
+2025-12-25,Mantaro,Embalse Cerro Del Águila,4.22417,3.95000
+2025-12-25,Mantaro,Embalse Junin (Statkraft),23.83850,24.01500
+2025-12-25,Mantaro,Embalse Malpaso,19.85609,19.64556
+2025-12-25,Rímac,Embalse Pallca,0.33587,0.31300
+2025-12-25,Rímac,Presa Huinco,0.13798,0.22655
+2025-12-25,Rímac,Presa Sheque,0.23992,0.20800
+2025-12-25,Rímac,Pulmón Matucana,0.02218,0.01914
+2025-12-25,San Gabán,Embalse Macusani,17.74000,17.74000
+2025-12-25,San Gabán,Presa San Gaban,0.14896,0.14800
+2025-12-25,Santa,Reservorio San Diego,0.00200,0.00200
+2025-12-26,Chaglla,Embalse Chaglla,4.49682,4.42515
+2025-12-26,Mantaro,Embalse Cerro Del Águila,3.26875,2.67000
+2025-12-26,Mantaro,Embalse Junin (Statkraft),24.19100,24.36700
+2025-12-26,Mantaro,Embalse Malpaso,19.92001,19.52377
+2025-12-26,Rímac,Embalse Pallca,0.36950,0.29800
+2025-12-26,Rímac,Presa Huinco,0.20485,0.25226
+2025-12-26,Rímac,Presa Sheque,0.20917,0.20300
+2025-12-26,Rímac,Pulmón Matucana,0.01797,0.01151
+2025-12-26,San Gabán,Embalse Macusani,17.74000,17.74000
+2025-12-26,San Gabán,Presa San Gaban,0.14838,0.15200
+2025-12-26,Santa,Reservorio San Diego,0.00200,0.00200
+2025-12-27,Chaglla,Embalse Chaglla,4.93585,4.98150
+2025-12-27,Mantaro,Embalse Cerro Del Águila,2.54500,2.27000
+2025-12-27,Mantaro,Embalse Junin (Statkraft),24.36700,24.36700
+2025-12-27,Mantaro,Embalse Malpaso,19.83840,19.65902
+2025-12-27,Rímac,Embalse Pallca,0.32087,0.27800
+2025-12-27,Rímac,Presa Huinco,0.19653,0.24564
+2025-12-27,Rímac,Presa Sheque,0.24508,0.23600
+2025-12-27,Rímac,Pulmón Matucana,0.01682,0.01204
+2025-12-27,San Gabán,Embalse Macusani,17.74000,17.74000
+2025-12-27,San Gabán,Presa San Gaban,0.15200,0.15100
+2025-12-27,Santa,Reservorio San Diego,0.00200,0.00200
+2025-12-28,Chaglla,Embalse Chaglla,4.80399,4.31175
+2025-12-28,Mantaro,Embalse Cerro Del Águila,3.02583,3.77000
+2025-12-28,Mantaro,Embalse Junin (Statkraft),24.72000,24.72000
+2025-12-28,Mantaro,Embalse Malpaso,19.97933,19.77052
+2025-12-28,Rímac,Embalse Pallca,0.31117,0.29600
+2025-12-28,Rímac,Presa Huinco,0.18206,0.22077
+2025-12-28,Rímac,Presa Sheque,0.22100,0.21200
+2025-12-28,Rímac,Pulmón Matucana,0.01293,0.01633
+2025-12-28,San Gabán,Embalse Macusani,19.00000,19.00000
+2025-12-28,San Gabán,Presa San Gaban,0.14475,0.14000
+2025-12-28,Santa,Reservorio San Diego,0.00200,0.00200
+2025-12-29,Chaglla,Embalse Chaglla,3.81674,4.36280
+2025-12-29,Mantaro,Embalse Cerro Del Águila,4.70542,3.70000
+2025-12-29,Mantaro,Embalse Junin (Statkraft),24.89700,25.07400
+2025-12-29,Mantaro,Embalse Malpaso,19.66547,19.56858
+2025-12-29,Rímac,Embalse Pallca,0.35283,0.30400
+2025-12-29,Rímac,Presa Huinco,0.14783,0.24857
+2025-12-29,Rímac,Presa Sheque,0.21625,0.17000
+2025-12-29,Rímac,Pulmón Matucana,0.01340,0.01525
+2025-12-29,San Gabán,Embalse Macusani,19.00000,19.00000
+2025-12-29,San Gabán,Presa San Gaban,0.14775,0.15000
+2025-12-29,Santa,Reservorio San Diego,0.00200,0.00200
+2025-12-30,Chaglla,Embalse Chaglla,3.94978,3.82923
+2025-12-30,Mantaro,Embalse Cerro Del Águila,4.15458,3.41000
+2025-12-30,Mantaro,Embalse Junin (Statkraft),25.07400,25.07400
+2025-12-30,Mantaro,Embalse Malpaso,19.46741,19.50585
+2025-12-30,Rímac,Embalse Pallca,0.32800,0.31800
+2025-12-30,Rímac,Presa Huinco,0.17909,0.20337
+2025-12-30,Rímac,Presa Sheque,0.22892,0.20100
+2025-12-30,Rímac,Pulmón Matucana,0.01958,0.02840
+2025-12-30,San Gabán,Embalse Macusani,19.00000,19.00000
+2025-12-30,San Gabán,Presa San Gaban,0.14692,0.14300
+2025-12-30,Santa,Reservorio San Diego,0.00200,0.00200
+2025-12-31,Chaglla,Embalse Chaglla,5.37228,5.75664
+2025-12-31,Mantaro,Embalse Cerro Del Águila,3.76792,3.37000
+2025-12-31,Mantaro,Embalse Junin (Statkraft),24.72000,24.72000
+2025-12-31,Mantaro,Embalse Malpaso,19.58341,19.59473
+2025-12-31,Rímac,Embalse Pallca,0.33287,0.27900
+2025-12-31,Rímac,Pulmón Matucana,0.01629,0.01318
+2025-12-31,San Gabán,Embalse Macusani,19.00000,19.00000
+2025-12-31,San Gabán,Presa San Gaban,0.03717,0.00500
+2025-12-31,Santa,Presa Shapiringo,0.19800,0.19600
+2025-12-31,Santa,Reservorio San Diego,0.00200,0.00200
 2026-09-25,Chaglla,Embalse Chaglla,1.39922,0.79429
 2026-09-25,Mantaro,Embalse Cerro Del Águila,4.56208,2.73000
 2026-09-25,Mantaro,Embalse Junin (Statkraft),118.74986,118.97253

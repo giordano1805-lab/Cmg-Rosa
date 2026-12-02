@@ -459,6 +459,27 @@ fecha,tipo,central,mwh
 2024-11-30,Solar,Rubi,1315.3
 2024-11-30,Solar,Tacna Solar,170.2
 2024-11-30,Solar,Yarucaya,7.3
+2024-12-01,Eólica,3 Hermanas,576.6
+2024-12-01,Eólica,Cupisnique,1234.2
+2024-12-01,Eólica,Duna,264.1
+2024-12-01,Eólica,Huambos,184.9
+2024-12-01,Eólica,Marcona,223.7
+2024-12-01,Eólica,Punta Lomitas,4020.1
+2024-12-01,Eólica,Punta Lomitas Expansion,431.6
+2024-12-01,Eólica,San Juan,2157.7
+2024-12-01,Eólica,Talara,617.8
+2024-12-01,Eólica,Wayra I,2319.4
+2024-12-01,Solar,Carhuaquero (Cs),2.4
+2024-12-01,Solar,Clemesi,1071.0
+2024-12-01,Solar,Intipampa,368.1
+2024-12-01,Solar,Majes,123.0
+2024-12-01,Solar,Matarani,672.0
+2024-12-01,Solar,Moquegua Solar,139.9
+2024-12-01,Solar,Panamericana Solar,185.7
+2024-12-01,Solar,Reparticion,120.8
+2024-12-01,Solar,Rubi,1411.3
+2024-12-01,Solar,Tacna Solar,201.8
+2024-12-01,Solar,Yarucaya,6.0
 2025-10-01,Eólica,3 Hermanas,1872.7
 2025-10-01,Eólica,Cupisnique,995.5
 2025-10-01,Eólica,Duna,203.5
@@ -1916,6 +1937,771 @@ fecha,tipo,central,mwh
 2025-11-30,Solar,Sunny,2048.6
 2025-11-30,Solar,Tacna Solar,72.9
 2025-11-30,Solar,Yarucaya,7.5
+2025-12-01,Eólica,3 Hermanas,1521.9
+2025-12-01,Eólica,Cupisnique,1194.8
+2025-12-01,Eólica,Duna,76.7
+2025-12-01,Eólica,Huambos,122.7
+2025-12-01,Eólica,Marcona,581.0
+2025-12-01,Eólica,Punta Lomitas,2938.5
+2025-12-01,Eólica,Punta Lomitas Expansion,261.6
+2025-12-01,Eólica,San Juan,2344.7
+2025-12-01,Eólica,Talara,384.4
+2025-12-01,Eólica,Wayra Extension,1463.9
+2025-12-01,Eólica,Wayra I,1412.5
+2025-12-01,Solar,Carhuaquero (Cs),3.1
+2025-12-01,Solar,Clemesi,1111.8
+2025-12-01,Solar,Intipampa,374.2
+2025-12-01,Solar,Majes,126.5
+2025-12-01,Solar,Matarani,834.0
+2025-12-01,Solar,Moquegua Solar,146.2
+2025-12-01,Solar,Panamericana Solar,178.7
+2025-12-01,Solar,Reparticion,132.0
+2025-12-01,Solar,Rubi,1369.7
+2025-12-01,Solar,San Martin Solar,2467.7
+2025-12-01,Solar,Sunny,2198.2
+2025-12-01,Solar,Tacna Solar,195.6
+2025-12-01,Solar,Yarucaya,7.8
+2025-12-02,Eólica,3 Hermanas,1480.0
+2025-12-02,Eólica,Cupisnique,665.1
+2025-12-02,Eólica,Duna,71.8
+2025-12-02,Eólica,Huambos,127.6
+2025-12-02,Eólica,Marcona,493.1
+2025-12-02,Eólica,Punta Lomitas,3444.9
+2025-12-02,Eólica,Punta Lomitas Expansion,427.9
+2025-12-02,Eólica,San Juan,1630.0
+2025-12-02,Eólica,Talara,415.2
+2025-12-02,Eólica,Wayra Extension,1752.5
+2025-12-02,Eólica,Wayra I,1790.8
+2025-12-02,Solar,Carhuaquero (Cs),2.5
+2025-12-02,Solar,Clemesi,1015.4
+2025-12-02,Solar,Intipampa,369.6
+2025-12-02,Solar,Majes,105.9
+2025-12-02,Solar,Matarani,767.2
+2025-12-02,Solar,Moquegua Solar,149.4
+2025-12-02,Solar,Panamericana Solar,189.7
+2025-12-02,Solar,Reparticion,124.2
+2025-12-02,Solar,Rubi,1250.8
+2025-12-02,Solar,San Martin Solar,2327.3
+2025-12-02,Solar,Sunny,2019.0
+2025-12-02,Solar,Tacna Solar,171.6
+2025-12-02,Solar,Yarucaya,5.3
+2025-12-03,Eólica,3 Hermanas,959.2
+2025-12-03,Eólica,Cupisnique,1221.2
+2025-12-03,Eólica,Duna,60.8
+2025-12-03,Eólica,Huambos,118.7
+2025-12-03,Eólica,Marcona,286.7
+2025-12-03,Eólica,Punta Lomitas,3139.6
+2025-12-03,Eólica,Punta Lomitas Expansion,372.0
+2025-12-03,Eólica,San Juan,1253.3
+2025-12-03,Eólica,Talara,248.3
+2025-12-03,Eólica,Wayra Extension,1649.0
+2025-12-03,Eólica,Wayra I,1578.5
+2025-12-03,Solar,Carhuaquero (Cs),2.8
+2025-12-03,Solar,Clemesi,851.0
+2025-12-03,Solar,Intipampa,275.0
+2025-12-03,Solar,Majes,110.8
+2025-12-03,Solar,Matarani,610.2
+2025-12-03,Solar,Moquegua Solar,108.8
+2025-12-03,Solar,Panamericana Solar,135.2
+2025-12-03,Solar,Reparticion,103.9
+2025-12-03,Solar,Rubi,1116.3
+2025-12-03,Solar,San Martin Solar,1766.5
+2025-12-03,Solar,Sunny,1410.0
+2025-12-03,Solar,Tacna Solar,129.9
+2025-12-03,Solar,Yarucaya,9.0
+2025-12-04,Eólica,3 Hermanas,1027.3
+2025-12-04,Eólica,Cupisnique,1066.0
+2025-12-04,Eólica,Duna,56.1
+2025-12-04,Eólica,Huambos,103.5
+2025-12-04,Eólica,Marcona,319.1
+2025-12-04,Eólica,Punta Lomitas,2643.1
+2025-12-04,Eólica,Punta Lomitas Expansion,313.4
+2025-12-04,Eólica,San Juan,1333.2
+2025-12-04,Eólica,Talara,535.0
+2025-12-04,Eólica,Wayra Extension,1145.8
+2025-12-04,Eólica,Wayra I,1216.7
+2025-12-04,Solar,Carhuaquero (Cs),2.8
+2025-12-04,Solar,Clemesi,670.1
+2025-12-04,Solar,Intipampa,207.6
+2025-12-04,Solar,Majes,116.8
+2025-12-04,Solar,Matarani,598.1
+2025-12-04,Solar,Moquegua Solar,89.5
+2025-12-04,Solar,Panamericana Solar,111.1
+2025-12-04,Solar,Reparticion,111.0
+2025-12-04,Solar,Rubi,872.8
+2025-12-04,Solar,San Martin Solar,1976.3
+2025-12-04,Solar,Sunny,1564.5
+2025-12-04,Solar,Tacna Solar,135.8
+2025-12-04,Solar,Yarucaya,8.2
+2025-12-05,Eólica,3 Hermanas,500.9
+2025-12-05,Eólica,Cupisnique,442.7
+2025-12-05,Eólica,Duna,36.6
+2025-12-05,Eólica,Huambos,69.4
+2025-12-05,Eólica,Marcona,160.8
+2025-12-05,Eólica,Punta Lomitas,1652.4
+2025-12-05,Eólica,Punta Lomitas Expansion,161.5
+2025-12-05,Eólica,San Juan,625.4
+2025-12-05,Eólica,Talara,437.5
+2025-12-05,Eólica,Wayra Extension,1244.4
+2025-12-05,Eólica,Wayra I,1124.7
+2025-12-05,Solar,Carhuaquero (Cs),2.8
+2025-12-05,Solar,Clemesi,1152.4
+2025-12-05,Solar,Intipampa,385.4
+2025-12-05,Solar,Majes,127.7
+2025-12-05,Solar,Matarani,775.8
+2025-12-05,Solar,Moquegua Solar,154.2
+2025-12-05,Solar,Panamericana Solar,188.1
+2025-12-05,Solar,Reparticion,138.3
+2025-12-05,Solar,Rubi,1485.9
+2025-12-05,Solar,San Martin Solar,2556.8
+2025-12-05,Solar,Sunny,2174.7
+2025-12-05,Solar,Tacna Solar,187.8
+2025-12-05,Solar,Yarucaya,8.9
+2025-12-06,Eólica,3 Hermanas,712.4
+2025-12-06,Eólica,Cupisnique,573.0
+2025-12-06,Eólica,Duna,31.4
+2025-12-06,Eólica,Huambos,72.3
+2025-12-06,Eólica,Marcona,225.8
+2025-12-06,Eólica,Punta Lomitas,1352.7
+2025-12-06,Eólica,Punta Lomitas Expansion,139.4
+2025-12-06,Eólica,San Juan,784.2
+2025-12-06,Eólica,Talara,524.4
+2025-12-06,Eólica,Wayra Extension,1450.7
+2025-12-06,Eólica,Wayra I,1327.7
+2025-12-06,Solar,Carhuaquero (Cs),3.1
+2025-12-06,Solar,Clemesi,1183.0
+2025-12-06,Solar,Intipampa,408.8
+2025-12-06,Solar,Majes,128.7
+2025-12-06,Solar,Matarani,838.2
+2025-12-06,Solar,Moquegua Solar,163.6
+2025-12-06,Solar,Panamericana Solar,200.3
+2025-12-06,Solar,Reparticion,140.3
+2025-12-06,Solar,Rubi,1562.2
+2025-12-06,Solar,San Martin Solar,2751.8
+2025-12-06,Solar,Sunny,2295.8
+2025-12-06,Solar,Tacna Solar,177.4
+2025-12-06,Solar,Yarucaya,7.6
+2025-12-07,Eólica,3 Hermanas,1834.6
+2025-12-07,Eólica,Cupisnique,1228.7
+2025-12-07,Eólica,Duna,49.9
+2025-12-07,Eólica,Huambos,76.1
+2025-12-07,Eólica,Marcona,604.0
+2025-12-07,Eólica,Punta Lomitas,4373.1
+2025-12-07,Eólica,Punta Lomitas Expansion,531.8
+2025-12-07,Eólica,San Juan,2099.4
+2025-12-07,Eólica,Talara,627.1
+2025-12-07,Eólica,Wayra Extension,2039.8
+2025-12-07,Eólica,Wayra I,2091.8
+2025-12-07,Solar,Carhuaquero (Cs),3.1
+2025-12-07,Solar,Clemesi,1205.0
+2025-12-07,Solar,Intipampa,376.4
+2025-12-07,Solar,Majes,130.2
+2025-12-07,Solar,Matarani,759.6
+2025-12-07,Solar,Moquegua Solar,169.2
+2025-12-07,Solar,Panamericana Solar,204.7
+2025-12-07,Solar,Reparticion,139.4
+2025-12-07,Solar,Rubi,1586.0
+2025-12-07,Solar,San Martin Solar,2466.6
+2025-12-07,Solar,Sunny,2073.8
+2025-12-07,Solar,Tacna Solar,177.6
+2025-12-07,Solar,Yarucaya,0.1
+2025-12-08,Eólica,3 Hermanas,1746.2
+2025-12-08,Eólica,Cupisnique,948.5
+2025-12-08,Eólica,Duna,35.2
+2025-12-08,Eólica,Huambos,70.5
+2025-12-08,Eólica,Marcona,538.4
+2025-12-08,Eólica,Punta Lomitas,3620.2
+2025-12-08,Eólica,Punta Lomitas Expansion,442.4
+2025-12-08,Eólica,San Juan,1846.6
+2025-12-08,Eólica,Talara,504.1
+2025-12-08,Eólica,Wayra Extension,2089.9
+2025-12-08,Eólica,Wayra I,2183.6
+2025-12-08,Solar,Carhuaquero (Cs),3.1
+2025-12-08,Solar,Clemesi,1041.9
+2025-12-08,Solar,Intipampa,378.6
+2025-12-08,Solar,Majes,113.9
+2025-12-08,Solar,Matarani,739.6
+2025-12-08,Solar,Moquegua Solar,150.0
+2025-12-08,Solar,Panamericana Solar,181.8
+2025-12-08,Solar,Reparticion,126.2
+2025-12-08,Solar,Rubi,1366.6
+2025-12-08,Solar,San Martin Solar,2536.2
+2025-12-08,Solar,Sunny,2014.8
+2025-12-08,Solar,Tacna Solar,182.7
+2025-12-08,Solar,Yarucaya,7.0
+2025-12-09,Eólica,3 Hermanas,1130.8
+2025-12-09,Eólica,Cupisnique,757.4
+2025-12-09,Eólica,Duna,39.6
+2025-12-09,Eólica,Huambos,63.5
+2025-12-09,Eólica,Marcona,306.8
+2025-12-09,Eólica,Punta Lomitas,2555.3
+2025-12-09,Eólica,Punta Lomitas Expansion,278.4
+2025-12-09,Eólica,San Juan,1315.0
+2025-12-09,Eólica,Talara,402.9
+2025-12-09,Eólica,Wayra Extension,1368.6
+2025-12-09,Eólica,Wayra I,1386.5
+2025-12-09,Solar,Carhuaquero (Cs),3.0
+2025-12-09,Solar,Clemesi,1046.2
+2025-12-09,Solar,Intipampa,347.1
+2025-12-09,Solar,Majes,137.6
+2025-12-09,Solar,Matarani,765.0
+2025-12-09,Solar,Moquegua Solar,141.8
+2025-12-09,Solar,Panamericana Solar,178.6
+2025-12-09,Solar,Reparticion,139.3
+2025-12-09,Solar,Rubi,1340.8
+2025-12-09,Solar,San Martin Solar,2486.8
+2025-12-09,Solar,Sunny,2103.8
+2025-12-09,Solar,Tacna Solar,159.1
+2025-12-09,Solar,Yarucaya,5.8
+2025-12-10,Eólica,3 Hermanas,1423.9
+2025-12-10,Eólica,Cupisnique,795.1
+2025-12-10,Eólica,Duna,111.0
+2025-12-10,Eólica,Huambos,128.1
+2025-12-10,Eólica,Marcona,438.9
+2025-12-10,Eólica,Punta Lomitas,3165.5
+2025-12-10,Eólica,Punta Lomitas Expansion,322.9
+2025-12-10,Eólica,San Juan,1851.2
+2025-12-10,Eólica,Talara,478.8
+2025-12-10,Eólica,Wayra Extension,1622.5
+2025-12-10,Eólica,Wayra I,1639.0
+2025-12-10,Solar,Carhuaquero (Cs),3.0
+2025-12-10,Solar,Clemesi,1162.9
+2025-12-10,Solar,Intipampa,385.1
+2025-12-10,Solar,Majes,134.3
+2025-12-10,Solar,Matarani,846.5
+2025-12-10,Solar,Moquegua Solar,166.2
+2025-12-10,Solar,Panamericana Solar,202.4
+2025-12-10,Solar,Reparticion,136.2
+2025-12-10,Solar,Rubi,1502.4
+2025-12-10,Solar,San Martin Solar,2731.8
+2025-12-10,Solar,Sunny,2252.4
+2025-12-10,Solar,Tacna Solar,158.3
+2025-12-10,Solar,Yarucaya,8.4
+2025-12-11,Eólica,3 Hermanas,1376.8
+2025-12-11,Eólica,Cupisnique,1007.1
+2025-12-11,Eólica,Duna,71.3
+2025-12-11,Eólica,Huambos,75.0
+2025-12-11,Eólica,Marcona,407.8
+2025-12-11,Eólica,Punta Lomitas,3190.4
+2025-12-11,Eólica,Punta Lomitas Expansion,365.5
+2025-12-11,Eólica,San Juan,1628.7
+2025-12-11,Eólica,Talara,587.1
+2025-12-11,Eólica,Wayra Extension,1495.9
+2025-12-11,Eólica,Wayra I,1531.3
+2025-12-11,Solar,Carhuaquero (Cs),2.2
+2025-12-11,Solar,Clemesi,1177.3
+2025-12-11,Solar,Intipampa,393.2
+2025-12-11,Solar,Majes,136.5
+2025-12-11,Solar,Matarani,766.6
+2025-12-11,Solar,Moquegua Solar,159.2
+2025-12-11,Solar,Panamericana Solar,196.9
+2025-12-11,Solar,Reparticion,139.4
+2025-12-11,Solar,Rubi,1511.7
+2025-12-11,Solar,San Martin Solar,2552.6
+2025-12-11,Solar,Sunny,2177.9
+2025-12-11,Solar,Tacna Solar,197.2
+2025-12-11,Solar,Yarucaya,8.4
+2025-12-12,Eólica,3 Hermanas,1449.8
+2025-12-12,Eólica,Cupisnique,960.3
+2025-12-12,Eólica,Duna,169.2
+2025-12-12,Eólica,Huambos,165.6
+2025-12-12,Eólica,Marcona,421.6
+2025-12-12,Eólica,Punta Lomitas,2825.9
+2025-12-12,Eólica,Punta Lomitas Expansion,279.5
+2025-12-12,Eólica,San Juan,1384.3
+2025-12-12,Eólica,Talara,585.6
+2025-12-12,Eólica,Wayra Extension,1293.7
+2025-12-12,Eólica,Wayra I,1399.7
+2025-12-12,Solar,Carhuaquero (Cs),2.9
+2025-12-12,Solar,Clemesi,1194.8
+2025-12-12,Solar,Intipampa,402.9
+2025-12-12,Solar,Majes,133.9
+2025-12-12,Solar,Matarani,847.9
+2025-12-12,Solar,Moquegua Solar,168.2
+2025-12-12,Solar,Panamericana Solar,203.9
+2025-12-12,Solar,Reparticion,138.8
+2025-12-12,Solar,Rubi,1538.2
+2025-12-12,Solar,San Martin Solar,2768.1
+2025-12-12,Solar,Sunny,2301.6
+2025-12-12,Solar,Tacna Solar,116.2
+2025-12-12,Solar,Yarucaya,8.5
+2025-12-13,Eólica,3 Hermanas,1440.7
+2025-12-13,Eólica,Cupisnique,1077.7
+2025-12-13,Eólica,Duna,80.8
+2025-12-13,Eólica,Huambos,87.0
+2025-12-13,Eólica,Marcona,460.9
+2025-12-13,Eólica,Punta Lomitas,2481.9
+2025-12-13,Eólica,Punta Lomitas Expansion,222.7
+2025-12-13,Eólica,San Juan,1714.2
+2025-12-13,Eólica,Talara,325.0
+2025-12-13,Eólica,Wayra Extension,1240.5
+2025-12-13,Eólica,Wayra I,1222.0
+2025-12-13,Solar,Carhuaquero (Cs),2.5
+2025-12-13,Solar,Clemesi,1142.2
+2025-12-13,Solar,Intipampa,387.9
+2025-12-13,Solar,Majes,130.8
+2025-12-13,Solar,Matarani,806.7
+2025-12-13,Solar,Moquegua Solar,160.2
+2025-12-13,Solar,Panamericana Solar,194.4
+2025-12-13,Solar,Reparticion,132.6
+2025-12-13,Solar,Rubi,1454.5
+2025-12-13,Solar,San Martin Solar,2682.8
+2025-12-13,Solar,Sunny,2169.8
+2025-12-13,Solar,Tacna Solar,200.4
+2025-12-13,Solar,Yarucaya,9.2
+2025-12-14,Eólica,3 Hermanas,1604.5
+2025-12-14,Eólica,Cupisnique,1032.2
+2025-12-14,Eólica,Duna,99.0
+2025-12-14,Eólica,Huambos,109.6
+2025-12-14,Eólica,Marcona,561.4
+2025-12-14,Eólica,Punta Lomitas,2953.7
+2025-12-14,Eólica,Punta Lomitas Expansion,301.0
+2025-12-14,Eólica,San Juan,2074.9
+2025-12-14,Eólica,Talara,459.9
+2025-12-14,Eólica,Wayra Extension,1549.8
+2025-12-14,Eólica,Wayra I,1571.8
+2025-12-14,Solar,Carhuaquero (Cs),2.6
+2025-12-14,Solar,Clemesi,1111.8
+2025-12-14,Solar,Intipampa,388.5
+2025-12-14,Solar,Majes,129.2
+2025-12-14,Solar,Matarani,836.9
+2025-12-14,Solar,Moquegua Solar,160.3
+2025-12-14,Solar,Panamericana Solar,198.7
+2025-12-14,Solar,Reparticion,136.8
+2025-12-14,Solar,Rubi,1428.4
+2025-12-14,Solar,San Martin Solar,2739.5
+2025-12-14,Solar,Sunny,2247.7
+2025-12-14,Solar,Tacna Solar,189.4
+2025-12-14,Solar,Yarucaya,8.8
+2025-12-15,Eólica,3 Hermanas,2007.4
+2025-12-15,Eólica,Cupisnique,920.5
+2025-12-15,Eólica,Duna,59.1
+2025-12-15,Eólica,Huambos,85.0
+2025-12-15,Eólica,Marcona,705.4
+2025-12-15,Eólica,Punta Lomitas,3920.5
+2025-12-15,Eólica,Punta Lomitas Expansion,462.6
+2025-12-15,Eólica,San Juan,2556.8
+2025-12-15,Eólica,Talara,294.8
+2025-12-15,Eólica,Wayra Extension,1846.5
+2025-12-15,Eólica,Wayra I,1973.5
+2025-12-15,Solar,Carhuaquero (Cs),2.1
+2025-12-15,Solar,Clemesi,1216.0
+2025-12-15,Solar,Expansion Intipampa,171.2
+2025-12-15,Solar,Intipampa,394.6
+2025-12-15,Solar,Majes,133.2
+2025-12-15,Solar,Matarani,817.4
+2025-12-15,Solar,Moquegua Solar,131.8
+2025-12-15,Solar,Panamericana Solar,161.8
+2025-12-15,Solar,Reparticion,139.2
+2025-12-15,Solar,Rubi,1566.7
+2025-12-15,Solar,San Martin Solar,2753.4
+2025-12-15,Solar,Sunny,2305.7
+2025-12-15,Solar,Tacna Solar,107.0
+2025-12-15,Solar,Yarucaya,8.3
+2025-12-16,Eólica,3 Hermanas,1576.5
+2025-12-16,Eólica,Cupisnique,694.3
+2025-12-16,Eólica,Duna,36.8
+2025-12-16,Eólica,Huambos,40.0
+2025-12-16,Eólica,Marcona,505.4
+2025-12-16,Eólica,Punta Lomitas,3388.2
+2025-12-16,Eólica,Punta Lomitas Expansion,235.5
+2025-12-16,Eólica,San Juan,2181.1
+2025-12-16,Eólica,Talara,209.7
+2025-12-16,Eólica,Wayra Extension,1696.5
+2025-12-16,Eólica,Wayra I,1661.2
+2025-12-16,Solar,Carhuaquero (Cs),1.9
+2025-12-16,Solar,Clemesi,1180.0
+2025-12-16,Solar,Expansion Intipampa,211.1
+2025-12-16,Solar,Intipampa,402.6
+2025-12-16,Solar,Majes,136.1
+2025-12-16,Solar,Matarani,752.2
+2025-12-16,Solar,Moquegua Solar,143.1
+2025-12-16,Solar,Panamericana Solar,176.7
+2025-12-16,Solar,Reparticion,133.5
+2025-12-16,Solar,Rubi,1510.1
+2025-12-16,Solar,San Martin Solar,2699.4
+2025-12-16,Solar,Sunny,2242.7
+2025-12-16,Solar,Tacna Solar,141.8
+2025-12-16,Solar,Yarucaya,8.1
+2025-12-17,Eólica,3 Hermanas,1260.3
+2025-12-17,Eólica,Cupisnique,545.0
+2025-12-17,Eólica,Duna,94.2
+2025-12-17,Eólica,Huambos,42.8
+2025-12-17,Eólica,Marcona,425.8
+2025-12-17,Eólica,Punta Lomitas,3497.2
+2025-12-17,Eólica,Punta Lomitas Expansion,284.3
+2025-12-17,Eólica,San Juan,2039.1
+2025-12-17,Eólica,Talara,245.1
+2025-12-17,Eólica,Wayra Extension,1020.3
+2025-12-17,Eólica,Wayra I,1100.1
+2025-12-17,Solar,Carhuaquero (Cs),2.5
+2025-12-17,Solar,Clemesi,1189.2
+2025-12-17,Solar,Expansion Intipampa,253.8
+2025-12-17,Solar,Intipampa,402.4
+2025-12-17,Solar,Majes,135.7
+2025-12-17,Solar,Matarani,855.0
+2025-12-17,Solar,Moquegua Solar,163.1
+2025-12-17,Solar,Panamericana Solar,202.0
+2025-12-17,Solar,Reparticion,136.4
+2025-12-17,Solar,Rubi,1532.5
+2025-12-17,Solar,San Martin Solar,2742.4
+2025-12-17,Solar,Sunny,2277.1
+2025-12-17,Solar,Tacna Solar,211.8
+2025-12-17,Solar,Yarucaya,8.1
+2025-12-18,Eólica,3 Hermanas,1021.3
+2025-12-18,Eólica,Cupisnique,630.3
+2025-12-18,Eólica,Duna,29.9
+2025-12-18,Eólica,Huambos,28.3
+2025-12-18,Eólica,Marcona,337.8
+2025-12-18,Eólica,Punta Lomitas,2292.9
+2025-12-18,Eólica,Punta Lomitas Expansion,224.4
+2025-12-18,Eólica,San Juan,1671.7
+2025-12-18,Eólica,Talara,274.2
+2025-12-18,Eólica,Wayra Extension,776.1
+2025-12-18,Eólica,Wayra I,855.5
+2025-12-18,Solar,Carhuaquero (Cs),2.1
+2025-12-18,Solar,Clemesi,1178.3
+2025-12-18,Solar,Expansion Intipampa,259.2
+2025-12-18,Solar,Intipampa,379.5
+2025-12-18,Solar,Majes,134.1
+2025-12-18,Solar,Matarani,818.8
+2025-12-18,Solar,Moquegua Solar,158.4
+2025-12-18,Solar,Panamericana Solar,201.3
+2025-12-18,Solar,Reparticion,138.9
+2025-12-18,Solar,Rubi,1521.2
+2025-12-18,Solar,San Martin Solar,2755.3
+2025-12-18,Solar,Sunny,2301.6
+2025-12-18,Solar,Tacna Solar,210.7
+2025-12-18,Solar,Yarucaya,8.1
+2025-12-19,Eólica,3 Hermanas,874.5
+2025-12-19,Eólica,Cupisnique,597.0
+2025-12-19,Eólica,Duna,4.0
+2025-12-19,Eólica,Huambos,5.5
+2025-12-19,Eólica,Marcona,271.9
+2025-12-19,Eólica,Punta Lomitas,1994.5
+2025-12-19,Eólica,Punta Lomitas Expansion,158.8
+2025-12-19,Eólica,San Juan,1135.5
+2025-12-19,Eólica,Talara,261.7
+2025-12-19,Eólica,Wayra Extension,825.1
+2025-12-19,Eólica,Wayra I,884.3
+2025-12-19,Solar,Carhuaquero (Cs),1.4
+2025-12-19,Solar,Clemesi,1054.0
+2025-12-19,Solar,Expansion Intipampa,97.2
+2025-12-19,Solar,Intipampa,316.2
+2025-12-19,Solar,Majes,129.5
+2025-12-19,Solar,Matarani,797.4
+2025-12-19,Solar,Moquegua Solar,130.4
+2025-12-19,Solar,Panamericana Solar,166.7
+2025-12-19,Solar,Reparticion,136.0
+2025-12-19,Solar,Rubi,1362.3
+2025-12-19,Solar,San Martin Solar,2558.3
+2025-12-19,Solar,Sunny,2123.3
+2025-12-19,Solar,Tacna Solar,194.4
+2025-12-19,Solar,Yarucaya,8.6
+2025-12-20,Eólica,3 Hermanas,1202.2
+2025-12-20,Eólica,Cupisnique,1362.1
+2025-12-20,Eólica,Duna,11.7
+2025-12-20,Eólica,Huambos,31.6
+2025-12-20,Eólica,Marcona,379.1
+2025-12-20,Eólica,Punta Lomitas,2366.1
+2025-12-20,Eólica,Punta Lomitas Expansion,227.4
+2025-12-20,Eólica,San Juan,1261.6
+2025-12-20,Eólica,Talara,535.9
+2025-12-20,Eólica,Wayra Extension,1247.0
+2025-12-20,Eólica,Wayra I,1290.8
+2025-12-20,Solar,Carhuaquero (Cs),2.2
+2025-12-20,Solar,Clemesi,1098.2
+2025-12-20,Solar,Expansion Intipampa,468.4
+2025-12-20,Solar,Intipampa,379.9
+2025-12-20,Solar,Majes,133.4
+2025-12-20,Solar,Matarani,848.8
+2025-12-20,Solar,Moquegua Solar,149.2
+2025-12-20,Solar,Panamericana Solar,185.7
+2025-12-20,Solar,Reparticion,137.6
+2025-12-20,Solar,Rubi,1458.4
+2025-12-20,Solar,San Martin Solar,2672.7
+2025-12-20,Solar,Sunny,2290.0
+2025-12-20,Solar,Tacna Solar,183.8
+2025-12-21,Eólica,3 Hermanas,1650.0
+2025-12-21,Eólica,Cupisnique,1260.7
+2025-12-21,Eólica,Duna,23.0
+2025-12-21,Eólica,Huambos,55.2
+2025-12-21,Eólica,Marcona,571.7
+2025-12-21,Eólica,Punta Lomitas,3257.2
+2025-12-21,Eólica,Punta Lomitas Expansion,374.9
+2025-12-21,Eólica,San Juan,2218.3
+2025-12-21,Eólica,Talara,526.4
+2025-12-21,Eólica,Wayra Extension,1562.2
+2025-12-21,Eólica,Wayra I,1746.0
+2025-12-21,Solar,Carhuaquero (Cs),2.8
+2025-12-21,Solar,Clemesi,1136.3
+2025-12-21,Solar,Expansion Intipampa,374.6
+2025-12-21,Solar,Intipampa,391.8
+2025-12-21,Solar,Majes,134.8
+2025-12-21,Solar,Matarani,857.4
+2025-12-21,Solar,Moquegua Solar,163.1
+2025-12-21,Solar,Panamericana Solar,203.9
+2025-12-21,Solar,Reparticion,138.9
+2025-12-21,Solar,Rubi,1484.5
+2025-12-21,Solar,San Martin Solar,2761.4
+2025-12-21,Solar,Sunny,2298.9
+2025-12-21,Solar,Tacna Solar,198.8
+2025-12-22,Eólica,3 Hermanas,1755.8
+2025-12-22,Eólica,Cupisnique,624.9
+2025-12-22,Eólica,Duna,54.9
+2025-12-22,Eólica,Huambos,56.6
+2025-12-22,Eólica,Marcona,574.9
+2025-12-22,Eólica,Punta Lomitas,3477.8
+2025-12-22,Eólica,Punta Lomitas Expansion,393.6
+2025-12-22,Eólica,San Juan,2032.7
+2025-12-22,Eólica,Talara,491.8
+2025-12-22,Eólica,Wayra Extension,1952.3
+2025-12-22,Eólica,Wayra I,2023.9
+2025-12-22,Solar,Carhuaquero (Cs),1.6
+2025-12-22,Solar,Clemesi,1205.1
+2025-12-22,Solar,Coenergy,3.0
+2025-12-22,Solar,Expansion Intipampa,469.5
+2025-12-22,Solar,Intipampa,410.9
+2025-12-22,Solar,Majes,134.3
+2025-12-22,Solar,Matarani,858.5
+2025-12-22,Solar,Moquegua Solar,168.1
+2025-12-22,Solar,Panamericana Solar,209.7
+2025-12-22,Solar,Reparticion,131.8
+2025-12-22,Solar,Rubi,1568.0
+2025-12-22,Solar,San Martin Solar,2658.9
+2025-12-22,Solar,Sunny,2291.5
+2025-12-22,Solar,Tacna Solar,184.0
+2025-12-23,Eólica,3 Hermanas,1767.7
+2025-12-23,Eólica,Cupisnique,1053.0
+2025-12-23,Eólica,Duna,85.8
+2025-12-23,Eólica,Huambos,79.8
+2025-12-23,Eólica,Marcona,584.6
+2025-12-23,Eólica,Punta Lomitas,3309.7
+2025-12-23,Eólica,Punta Lomitas Expansion,335.2
+2025-12-23,Eólica,San Juan,1891.8
+2025-12-23,Eólica,Talara,523.2
+2025-12-23,Eólica,Wayra Extension,1938.0
+2025-12-23,Eólica,Wayra I,2086.4
+2025-12-23,Solar,Carhuaquero (Cs),2.3
+2025-12-23,Solar,Clemesi,1187.8
+2025-12-23,Solar,Coenergy,2.9
+2025-12-23,Solar,Expansion Intipampa,492.3
+2025-12-23,Solar,Intipampa,411.6
+2025-12-23,Solar,Majes,136.2
+2025-12-23,Solar,Matarani,811.5
+2025-12-23,Solar,Moquegua Solar,137.8
+2025-12-23,Solar,Panamericana Solar,173.3
+2025-12-23,Solar,Reparticion,137.7
+2025-12-23,Solar,Rubi,1547.7
+2025-12-23,Solar,San Martin Solar,2740.9
+2025-12-23,Solar,Sunny,2314.0
+2025-12-23,Solar,Tacna Solar,160.9
+2025-12-24,Eólica,3 Hermanas,1064.1
+2025-12-24,Eólica,Cupisnique,1201.3
+2025-12-24,Eólica,Duna,84.9
+2025-12-24,Eólica,Huambos,123.9
+2025-12-24,Eólica,Marcona,298.9
+2025-12-24,Eólica,Punta Lomitas,2829.2
+2025-12-24,Eólica,Punta Lomitas Expansion,289.6
+2025-12-24,Eólica,San Juan,1024.9
+2025-12-24,Eólica,Talara,606.0
+2025-12-24,Eólica,Wayra Extension,1479.9
+2025-12-24,Eólica,Wayra I,1498.2
+2025-12-24,Solar,Carhuaquero (Cs),2.4
+2025-12-24,Solar,Clemesi,1038.1
+2025-12-24,Solar,Coenergy,3.0
+2025-12-24,Solar,Expansion Intipampa,475.4
+2025-12-24,Solar,Intipampa,375.4
+2025-12-24,Solar,Majes,130.5
+2025-12-24,Solar,Matarani,781.9
+2025-12-24,Solar,Moquegua Solar,126.2
+2025-12-24,Solar,Panamericana Solar,158.4
+2025-12-24,Solar,Reparticion,130.2
+2025-12-24,Solar,Rubi,1326.8
+2025-12-24,Solar,San Martin Solar,2656.0
+2025-12-24,Solar,Sunny,2190.7
+2025-12-24,Solar,Tacna Solar,128.8
+2025-12-24,Solar,Yarucaya,7.8
+2025-12-25,Eólica,3 Hermanas,873.5
+2025-12-25,Eólica,Cupisnique,964.6
+2025-12-25,Eólica,Duna,88.0
+2025-12-25,Eólica,Huambos,131.7
+2025-12-25,Eólica,Marcona,255.2
+2025-12-25,Eólica,Punta Lomitas,2643.4
+2025-12-25,Eólica,Punta Lomitas Expansion,240.5
+2025-12-25,Eólica,San Juan,1159.1
+2025-12-25,Eólica,Talara,566.5
+2025-12-25,Eólica,Wayra Extension,1016.4
+2025-12-25,Eólica,Wayra I,1013.1
+2025-12-25,Solar,Clemesi,1196.9
+2025-12-25,Solar,Coenergy,2.8
+2025-12-25,Solar,Expansion Intipampa,491.1
+2025-12-25,Solar,Intipampa,391.2
+2025-12-25,Solar,Majes,138.9
+2025-12-25,Solar,Matarani,856.8
+2025-12-25,Solar,Moquegua Solar,158.8
+2025-12-25,Solar,Panamericana Solar,200.7
+2025-12-25,Solar,Reparticion,136.8
+2025-12-25,Solar,Rubi,1542.3
+2025-12-25,Solar,San Martin Solar,2686.2
+2025-12-25,Solar,Sunny,2314.8
+2025-12-25,Solar,Tacna Solar,191.9
+2025-12-25,Solar,Yarucaya,7.4
+2025-12-26,Eólica,3 Hermanas,857.5
+2025-12-26,Eólica,Cupisnique,1233.5
+2025-12-26,Eólica,Duna,12.8
+2025-12-26,Eólica,Huambos,14.4
+2025-12-26,Eólica,Marcona,276.1
+2025-12-26,Eólica,Punta Lomitas,2202.2
+2025-12-26,Eólica,Punta Lomitas Expansion,176.6
+2025-12-26,Eólica,San Juan,1266.8
+2025-12-26,Eólica,Talara,541.1
+2025-12-26,Eólica,Wayra Extension,870.6
+2025-12-26,Eólica,Wayra I,861.5
+2025-12-26,Solar,Carhuaquero (Cs),2.8
+2025-12-26,Solar,Clemesi,520.6
+2025-12-26,Solar,Coenergy,3.0
+2025-12-26,Solar,Expansion Intipampa,276.1
+2025-12-26,Solar,Intipampa,203.5
+2025-12-26,Solar,Majes,98.2
+2025-12-26,Solar,Matarani,501.9
+2025-12-26,Solar,Moquegua Solar,73.3
+2025-12-26,Solar,Panamericana Solar,87.5
+2025-12-26,Solar,Reparticion,97.4
+2025-12-26,Solar,Rubi,652.5
+2025-12-26,Solar,San Martin Solar,1851.7
+2025-12-26,Solar,Sunny,1315.0
+2025-12-26,Solar,Tacna Solar,109.8
+2025-12-26,Solar,Yarucaya,8.5
+2025-12-27,Eólica,3 Hermanas,1387.8
+2025-12-27,Eólica,Cupisnique,1148.3
+2025-12-27,Eólica,Duna,41.8
+2025-12-27,Eólica,Huambos,46.0
+2025-12-27,Eólica,Marcona,510.1
+2025-12-27,Eólica,Punta Lomitas,2364.4
+2025-12-27,Eólica,Punta Lomitas Expansion,178.6
+2025-12-27,Eólica,San Juan,2118.4
+2025-12-27,Eólica,Talara,623.2
+2025-12-27,Eólica,Wayra Extension,1164.5
+2025-12-27,Eólica,Wayra I,1150.8
+2025-12-27,Solar,Carhuaquero (Cs),3.0
+2025-12-27,Solar,Clemesi,975.0
+2025-12-27,Solar,Coenergy,3.0
+2025-12-27,Solar,Expansion Intipampa,394.3
+2025-12-27,Solar,Intipampa,296.0
+2025-12-27,Solar,Majes,136.7
+2025-12-27,Solar,Matarani,760.2
+2025-12-27,Solar,Moquegua Solar,128.2
+2025-12-27,Solar,Panamericana Solar,161.2
+2025-12-27,Solar,Reparticion,123.1
+2025-12-27,Solar,Rubi,1264.2
+2025-12-27,Solar,San Martin Solar,2451.8
+2025-12-27,Solar,Sunny,2163.9
+2025-12-27,Solar,Tacna Solar,154.3
+2025-12-27,Solar,Yarucaya,8.4
+2025-12-28,Eólica,3 Hermanas,1690.1
+2025-12-28,Eólica,Cupisnique,960.9
+2025-12-28,Eólica,Duna,137.9
+2025-12-28,Eólica,Huambos,116.0
+2025-12-28,Eólica,Marcona,671.1
+2025-12-28,Eólica,Punta Lomitas,3148.4
+2025-12-28,Eólica,Punta Lomitas Expansion,374.8
+2025-12-28,Eólica,San Juan,2546.5
+2025-12-28,Eólica,Talara,439.8
+2025-12-28,Eólica,Wayra Extension,1320.7
+2025-12-28,Eólica,Wayra I,1455.4
+2025-12-28,Solar,Carhuaquero (Cs),3.0
+2025-12-28,Solar,Clemesi,1189.3
+2025-12-28,Solar,Expansion Intipampa,342.7
+2025-12-28,Solar,Intipampa,417.8
+2025-12-28,Solar,Majes,137.9
+2025-12-28,Solar,Matarani,865.2
+2025-12-28,Solar,Moquegua Solar,156.6
+2025-12-28,Solar,Panamericana Solar,197.0
+2025-12-28,Solar,Reparticion,136.8
+2025-12-28,Solar,Rubi,1535.5
+2025-12-28,Solar,San Martin Solar,2711.2
+2025-12-28,Solar,Sunny,2293.8
+2025-12-28,Solar,Tacna Solar,156.9
+2025-12-28,Solar,Yarucaya,8.3
+2025-12-29,Eólica,3 Hermanas,1755.8
+2025-12-29,Eólica,Cupisnique,1054.8
+2025-12-29,Eólica,Duna,265.8
+2025-12-29,Eólica,Huambos,248.9
+2025-12-29,Eólica,Marcona,659.4
+2025-12-29,Eólica,Punta Lomitas,3275.3
+2025-12-29,Eólica,Punta Lomitas Expansion,378.9
+2025-12-29,Eólica,San Juan,2651.8
+2025-12-29,Eólica,Talara,258.8
+2025-12-29,Eólica,Wayra Extension,1392.5
+2025-12-29,Eólica,Wayra I,1647.2
+2025-12-29,Solar,Carhuaquero (Cs),3.0
+2025-12-29,Solar,Clemesi,1167.4
+2025-12-29,Solar,Coenergy,3.3
+2025-12-29,Solar,Expansion Intipampa,540.9
+2025-12-29,Solar,Intipampa,425.0
+2025-12-29,Solar,Majes,136.8
+2025-12-29,Solar,Matarani,829.0
+2025-12-29,Solar,Moquegua Solar,159.4
+2025-12-29,Solar,Panamericana Solar,201.1
+2025-12-29,Solar,Reparticion,138.2
+2025-12-29,Solar,Rubi,1510.4
+2025-12-29,Solar,San Martin Solar,2669.6
+2025-12-29,Solar,Sunny,2273.7
+2025-12-29,Solar,Tacna Solar,216.5
+2025-12-29,Solar,Yarucaya,8.4
+2025-12-30,Eólica,3 Hermanas,1261.3
+2025-12-30,Eólica,Cupisnique,1219.6
+2025-12-30,Eólica,Duna,203.6
+2025-12-30,Eólica,Huambos,207.1
+2025-12-30,Eólica,Marcona,611.6
+2025-12-30,Eólica,Punta Lomitas,3440.2
+2025-12-30,Eólica,Punta Lomitas Expansion,358.3
+2025-12-30,Eólica,San Juan,2063.5
+2025-12-30,Eólica,Talara,435.8
+2025-12-30,Eólica,Wayra Extension,1851.2
+2025-12-30,Eólica,Wayra I,1988.8
+2025-12-30,Solar,Carhuaquero (Cs),3.0
+2025-12-30,Solar,Clemesi,1174.3
+2025-12-30,Solar,Coenergy,2.8
+2025-12-30,Solar,Expansion Intipampa,531.8
+2025-12-30,Solar,Intipampa,416.2
+2025-12-30,Solar,Majes,137.2
+2025-12-30,Solar,Matarani,869.8
+2025-12-30,Solar,Moquegua Solar,161.8
+2025-12-30,Solar,Panamericana Solar,207.6
+2025-12-30,Solar,Reparticion,138.7
+2025-12-30,Solar,Rubi,1508.3
+2025-12-30,Solar,San Martin Solar,2783.7
+2025-12-30,Solar,Sunny,2353.2
+2025-12-30,Solar,Tacna Solar,192.3
+2025-12-30,Solar,Yarucaya,6.3
+2025-12-31,Eólica,3 Hermanas,1479.8
+2025-12-31,Eólica,Cupisnique,1167.6
+2025-12-31,Eólica,Duna,296.6
+2025-12-31,Eólica,Huambos,263.5
+2025-12-31,Eólica,Marcona,520.6
+2025-12-31,Eólica,Punta Lomitas,3201.4
+2025-12-31,Eólica,Punta Lomitas Expansion,327.9
+2025-12-31,Eólica,San Juan,1861.9
+2025-12-31,Eólica,Talara,365.1
+2025-12-31,Eólica,Wayra Extension,1811.7
+2025-12-31,Eólica,Wayra I,1931.2
+2025-12-31,Solar,Carhuaquero (Cs),3.1
+2025-12-31,Solar,Clemesi,1091.5
+2025-12-31,Solar,Coenergy,2.4
+2025-12-31,Solar,Expansion Intipampa,480.8
+2025-12-31,Solar,Intipampa,363.9
+2025-12-31,Solar,Majes,129.2
+2025-12-31,Solar,Matarani,799.8
+2025-12-31,Solar,Moquegua Solar,145.6
+2025-12-31,Solar,Panamericana Solar,186.8
+2025-12-31,Solar,Reparticion,136.7
+2025-12-31,Solar,Rubi,1416.5
+2025-12-31,Solar,San Martin Solar,2651.9
+2025-12-31,Solar,Sunny,2261.3
+2025-12-31,Solar,Tacna Solar,163.9
+2025-12-31,Solar,Yarucaya,6.0
 2026-10-01,Eólica,3 Hermanas,1042.2
 2026-10-01,Eólica,Cupisnique,484.0
 2026-10-01,Eólica,Duna,154.5
