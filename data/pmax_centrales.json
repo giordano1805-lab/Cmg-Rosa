@@ -27,8 +27,8 @@
   "Hidro|Canon Del Pato": {
    "tipo": "Hidro",
    "central": "Canon Del Pato",
-   "mw": 241.4,
-   "fecha": "2026-11-28"
+   "mw": 242.1,
+   "fecha": "2026-12-01"
   },
   "Hidro|Cerro Del Aguila": {
    "tipo": "Hidro",
@@ -93,8 +93,8 @@
   "Hidro|Yanango": {
    "tipo": "Hidro",
    "central": "Yanango",
-   "mw": 38.9,
-   "fecha": "2026-11-09"
+   "mw": 41.8,
+   "fecha": "2026-12-01"
   },
   "Hidro|Huanchor": {
    "tipo": "Hidro",
@@ -171,8 +171,8 @@
   "Hidro|Quitaracsa": {
    "tipo": "Hidro",
    "central": "Quitaracsa",
-   "mw": 113.5,
-   "fecha": "2026-11-19"
+   "mw": 114.0,
+   "fecha": "2026-12-01"
   },
   "Hidro|Arcata": {
    "tipo": "Hidro",
@@ -273,14 +273,14 @@
   "Solar|Sunny": {
    "tipo": "Solar",
    "central": "Sunny",
-   "mw": 234.2,
-   "fecha": "2025-12-08"
+   "mw": 235.5,
+   "fecha": "2026-12-01"
   },
   "Solar|Sunny Expansion": {
    "tipo": "Solar",
    "central": "Sunny Expansion",
-   "mw": 116.0,
-   "fecha": "2026-11-13"
+   "mw": 119.3,
+   "fecha": "2026-12-01"
   },
   "Hidro|Tupuri": {
    "tipo": "Hidro",
@@ -297,8 +297,8 @@
   "Hidro|Canchayllo": {
    "tipo": "Hidro",
    "central": "Canchayllo",
-   "mw": 4.5,
-   "fecha": "2026-11-15"
+   "mw": 4.6,
+   "fecha": "2026-12-02"
   },
   "Hidro|Renovandesh1": {
    "tipo": "Hidro",
@@ -387,8 +387,8 @@
   "Hidro|Manta I": {
    "tipo": "Hidro",
    "central": "Manta I",
-   "mw": 20.2,
-   "fecha": "2026-11-29"
+   "mw": 20.4,
+   "fecha": "2026-12-02"
   },
   "Solar|Coenergy": {
    "tipo": "Solar",
@@ -405,8 +405,8 @@
   "Hidro|Huasahuasi": {
    "tipo": "Hidro",
    "central": "Huasahuasi",
-   "mw": 11.1,
-   "fecha": "2026-11-27"
+   "mw": 19.5,
+   "fecha": "2026-12-02"
   },
   "Hidro|Stacruz 1 2": {
    "tipo": "Hidro",
@@ -471,8 +471,8 @@
   "Hidro|El Carmen": {
    "tipo": "Hidro",
    "central": "El Carmen",
-   "mw": 8.2,
-   "fecha": "2025-12-12"
+   "mw": 8.3,
+   "fecha": "2026-12-02"
   },
   "Hidro|La Joya": {
    "tipo": "Hidro",
@@ -513,8 +513,8 @@
   "Solar|Majes": {
    "tipo": "Solar",
    "central": "Majes",
-   "mw": 18.8,
-   "fecha": "2026-11-27"
+   "mw": 18.9,
+   "fecha": "2026-12-02"
   },
   "Solar|Rubi": {
    "tipo": "Solar",
@@ -626,8 +626,6 @@
   }
  },
  "dias": [
-  "2025-12-04",
-  "2025-12-05",
   "2025-12-06",
   "2025-12-07",
   "2025-12-08",
@@ -685,6 +683,8 @@
   "2026-11-27",
   "2026-11-28",
   "2026-11-29",
-  "2026-11-30"
+  "2026-11-30",
+  "2026-12-01",
+  "2026-12-02"
  ]
 }
