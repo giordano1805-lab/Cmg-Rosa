@@ -29,14 +29,18 @@
    "desde": "2026-12-05",
    "hasta": "2026-12-11",
    "archivos": [
-    "PSO_Sem49_2026_Preliminar.xlsx"
+    "PSO_Sem49_2026_Preliminar.xlsx",
+    "YUPANA_SEM49.zip",
+    "SPR-IPSO-049-2026 PROGRAMA SEMANAL DE OPERACION.pdf",
+    "Anexo2_Costo Variable_Sem49.xlsx",
+    "Anexo1_Despacho_Sem49.xlsx"
    ]
   }
  ],
  "archivos": [
   "Operación/Programa de Operación/Programa Semanal Operación/2026/47_SEMANAL N° 47 (21.11.2026 - 27.11.2026)/Final/Anexo1_Despacho_Sem47.xlsx",
   "Operación/Programa de Operación/Programa Semanal Operación/2026/48_SEMANAL N° 48 (28.11.2026 - 04.12.2026)/Final/Anexo1_Despacho_Sem48.xlsx",
-  "Operación/Programa de Operación/Programa Semanal Operación/2026/49_SEMANAL N° 49 (05.12.2026 - 11.12.2026)/Preliminar/PSO_Sem49_2026_Preliminar.xlsx"
+  "Operación/Programa de Operación/Programa Semanal Operación/2026/49_SEMANAL N° 49 (05.12.2026 - 11.12.2026)/Final/Anexo1_Despacho_Sem49.xlsx"
  ],
  "hojas": [
   {
@@ -2224,8 +2228,8 @@
    ]
   },
   {
-   "archivo": "PSO_Sem49_2026_Preliminar.xlsx",
-   "libro": "PSO_Sem49_2026_Preliminar.xlsx",
+   "archivo": "Anexo1_Despacho_Sem49.xlsx",
+   "libro": "Anexo1_Despacho_Sem49.xlsx",
    "hoja": "2026-12-05",
    "filas": 63,
    "intervalos": 48,
@@ -2361,7 +2365,7 @@
      "233",
      "",
      "",
-     ""
+     "140.02324"
     ],
     [
      "",
@@ -2375,13 +2379,13 @@
      "233",
      "",
      "",
-     ""
+     "140.02324"
     ]
    ]
   },
   {
-   "archivo": "PSO_Sem49_2026_Preliminar.xlsx",
-   "libro": "PSO_Sem49_2026_Preliminar.xlsx",
+   "archivo": "Anexo1_Despacho_Sem49.xlsx",
+   "libro": "Anexo1_Despacho_Sem49.xlsx",
    "hoja": "2026-12-06",
    "filas": 63,
    "intervalos": 48,
@@ -2508,9 +2512,9 @@
     [
      "",
      "00:30",
-     "203.30709",
-     "600.22327",
-     "195.45306",
+     "200.84191",
+     "596.8841",
+     "194.36571",
      "",
      "",
      "91.86783",
@@ -2522,9 +2526,9 @@
     [
      "",
      "01:00",
-     "203.30709",
-     "600.22327",
-     "195.45306",
+     "200.84191",
+     "596.8841",
+     "194.36571",
      "",
      "",
      "91.86783",
@@ -2536,8 +2540,8 @@
    ]
   },
   {
-   "archivo": "PSO_Sem49_2026_Preliminar.xlsx",
-   "libro": "PSO_Sem49_2026_Preliminar.xlsx",
+   "archivo": "Anexo1_Despacho_Sem49.xlsx",
+   "libro": "Anexo1_Despacho_Sem49.xlsx",
    "hoja": "2026-12-07",
    "filas": 63,
    "intervalos": 48,
@@ -2665,8 +2669,8 @@
      "",
      "00:30",
      "203.30709",
-     "465.74861",
-     "151.66355",
+     "451.11867",
+     "146.89954",
      "",
      "",
      "91.86783",
@@ -2679,8 +2683,8 @@
      "",
      "01:00",
      "203.30709",
-     "465.74861",
-     "151.66355",
+     "451.11867",
+     "146.89954",
      "",
      "",
      "91.86783",
@@ -2692,8 +2696,8 @@
    ]
   },
   {
-   "archivo": "PSO_Sem49_2026_Preliminar.xlsx",
-   "libro": "PSO_Sem49_2026_Preliminar.xlsx",
+   "archivo": "Anexo1_Despacho_Sem49.xlsx",
+   "libro": "Anexo1_Despacho_Sem49.xlsx",
    "hoja": "2026-12-08",
    "filas": 63,
    "intervalos": 48,
@@ -2848,8 +2852,8 @@
    ]
   },
   {
-   "archivo": "PSO_Sem49_2026_Preliminar.xlsx",
-   "libro": "PSO_Sem49_2026_Preliminar.xlsx",
+   "archivo": "Anexo1_Despacho_Sem49.xlsx",
+   "libro": "Anexo1_Despacho_Sem49.xlsx",
    "hoja": "2026-12-09",
    "filas": 63,
    "intervalos": 48,
@@ -3004,8 +3008,8 @@
    ]
   },
   {
-   "archivo": "PSO_Sem49_2026_Preliminar.xlsx",
-   "libro": "PSO_Sem49_2026_Preliminar.xlsx",
+   "archivo": "Anexo1_Despacho_Sem49.xlsx",
+   "libro": "Anexo1_Despacho_Sem49.xlsx",
    "hoja": "2026-12-10",
    "filas": 63,
    "intervalos": 48,
@@ -3132,7 +3136,7 @@
     [
      "",
      "00:30",
-     "188.05979",
+     "178.00434",
      "600.22327",
      "195.45306",
      "",
@@ -3146,7 +3150,7 @@
     [
      "",
      "01:00",
-     "188.05979",
+     "178.00434",
      "600.22327",
      "195.45306",
      "",
@@ -3160,8 +3164,8 @@
    ]
   },
   {
-   "archivo": "PSO_Sem49_2026_Preliminar.xlsx",
-   "libro": "PSO_Sem49_2026_Preliminar.xlsx",
+   "archivo": "Anexo1_Despacho_Sem49.xlsx",
+   "libro": "Anexo1_Despacho_Sem49.xlsx",
    "hoja": "2026-12-11",
    "filas": 63,
    "intervalos": 48,
@@ -3289,8 +3293,8 @@
      "",
      "00:30",
      "203.30709",
-     "476.08496",
-     "155.02941",
+     "455.66789",
+     "148.38092",
      "",
      "",
      "91.86783",
@@ -3303,8 +3307,8 @@
      "",
      "01:00",
      "203.30709",
-     "476.08496",
-     "155.02941",
+     "455.66789",
+     "148.38092",
      "",
      "",
      "91.86783",
