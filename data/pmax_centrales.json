@@ -21,8 +21,8 @@
   "Hidro|Carhuaquero": {
    "tipo": "Hidro",
    "central": "Carhuaquero",
-   "mw": 94.2,
-   "fecha": "2026-11-24"
+   "mw": 94.5,
+   "fecha": "2026-12-03"
   },
   "Hidro|Canon Del Pato": {
    "tipo": "Hidro",
@@ -75,8 +75,8 @@
   "Hidro|Chaglla": {
    "tipo": "Hidro",
    "central": "Chaglla",
-   "mw": 472.0,
-   "fecha": "2026-11-14"
+   "mw": 478.8,
+   "fecha": "2026-12-03"
   },
   "Hidro|La Virgen": {
    "tipo": "Hidro",
@@ -141,8 +141,8 @@
   "Hidro|Cheves": {
    "tipo": "Hidro",
    "central": "Cheves",
-   "mw": 171.7,
-   "fecha": "2026-11-01"
+   "mw": 177.4,
+   "fecha": "2026-12-03"
   },
   "Hidro|Charcani I,Ii,Iii": {
    "tipo": "Hidro",
@@ -303,8 +303,8 @@
   "Hidro|Renovandesh1": {
    "tipo": "Hidro",
    "central": "Renovandesh1",
-   "mw": 21.4,
-   "fecha": "2026-11-26"
+   "mw": 21.5,
+   "fecha": "2026-12-03"
   },
   "Hidro|Potrero": {
    "tipo": "Hidro",
@@ -626,7 +626,6 @@
   }
  },
  "dias": [
-  "2025-12-06",
   "2025-12-07",
   "2025-12-08",
   "2025-12-09",
@@ -685,6 +684,7 @@
   "2026-11-29",
   "2026-11-30",
   "2026-12-01",
-  "2026-12-02"
+  "2026-12-02",
+  "2026-12-03"
  ]
 }
