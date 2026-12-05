@@ -81,8 +81,8 @@
   "Hidro|La Virgen": {
    "tipo": "Hidro",
    "central": "La Virgen",
-   "mw": 80.6,
-   "fecha": "2026-11-30"
+   "mw": 81.6,
+   "fecha": "2026-12-04"
   },
   "Hidro|Chimay": {
    "tipo": "Hidro",
@@ -93,8 +93,8 @@
   "Hidro|Yanango": {
    "tipo": "Hidro",
    "central": "Yanango",
-   "mw": 41.8,
-   "fecha": "2026-12-01"
+   "mw": 42.1,
+   "fecha": "2026-12-04"
   },
   "Hidro|Huanchor": {
    "tipo": "Hidro",
@@ -405,8 +405,8 @@
   "Hidro|Huasahuasi": {
    "tipo": "Hidro",
    "central": "Huasahuasi",
-   "mw": 19.5,
-   "fecha": "2026-12-02"
+   "mw": 20.0,
+   "fecha": "2026-12-04"
   },
   "Hidro|Stacruz 1 2": {
    "tipo": "Hidro",
@@ -626,7 +626,6 @@
   }
  },
  "dias": [
-  "2025-12-07",
   "2025-12-08",
   "2025-12-09",
   "2025-12-10",
@@ -685,6 +684,7 @@
   "2026-11-30",
   "2026-12-01",
   "2026-12-02",
-  "2026-12-03"
+  "2026-12-03",
+  "2026-12-04"
  ]
 }
