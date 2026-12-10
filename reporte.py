@@ -1222,40 +1222,64 @@ CAP_RESERVA = {"STAROSA TG8": 183, "STA ROSA WEST TG7": 118, "UTI_5": 52, "UTI_6
 
 
 def _reserva_unidades(serie, tiempos):
-    """Estima qué turbinas a gas no despachadas forman la reserva eficiente de gas de cada media hora:
-    entre las unidades apagadas elige la combinación cuya potencia más se acerca al total del COES
-    (prefiere Santa Rosa, que es la que casi siempre la explica); lo que no cuadra queda como "sin identificar"."""
-    import itertools
+    """Estima qué unidades a gas forman la reserva eficiente de gas de cada media hora. Según el COES es la suma de
+    las unidades a gas no despachadas más la reserva rotante de gas, sin considerar limitaciones; como no dice cuáles
+    están indisponibles, se busca el conjunto de unidades apagadas (potencia completa) y de unidades a carga parcial
+    (potencia libre) cuya suma iguala el total publicado, prefiriendo el mismo conjunto de la media hora anterior.
+    Lo que no cuadra queda como "sin identificar"."""
     ts = {t.strftime("%Y-%m-%dT%H:%M"): t for t in serie}
     unid = [u for u in fc.GAS_PSO if any("_g:" + u in v for v in serie.values())]
     if not unid:
         return None
     cap = {u: max([v.get("_g:" + u) or 0 for v in serie.values()] + [CAP_RESERVA.get(u, 0)]) for u in unid}
-    filas, usadas = [], set()
+    filas, usadas, prev, memo = [], set(), frozenset(), {}
+
+    def elegir(cands, T, prev):
+        # programación dinámica sobre MW enteros: suma -> (unidades nuevas, n° de unidades, combinación)
+        est = {0: (0, 0, ())}
+        for u, mw in cands:
+            w = int(round(mw))
+            if w <= 0:
+                continue
+            for s0, (nv, n, c) in list(est.items()):
+                s1 = s0 + w
+                if s1 > T + 4:
+                    continue
+                cand = (nv + (u not in prev), n + 1, c + ((u, mw),))
+                if s1 not in est or cand[:2] < est[s1][:2]:
+                    est[s1] = cand
+        s_, (nv, n, c) = min(est.items(), key=lambda kv: (max(T - kv[0], 0) + 6 * kv[1][0] + 0.2 * kv[1][1]))
+        return c
+
     for k in tiempos:
         v = serie[ts[k]]
         tot = v.get("_ref_gas")
         if not isinstance(tot, float):
             filas.append(None)
             continue
-        off = [u for u in unid if (v.get("_g:" + u) or 0) <= 0.5 and cap[u] > 1]
-        best, comb = (tot, 0), ()
-        for n in range(1, min(len(off), 6) + 1):
-            for c in itertools.combinations(off, n):
-                s_ = sum(cap[u] for u in c)
-                if s_ > tot + 8:
-                    continue
-                pen = (tot - s_ + 5 * sum(u not in CAP_RESERVA for u in c), n)
-                if pen < best:
-                    best, comb = pen, c
-        esc = min(1.0, tot / sum(cap[u] for u in comb)) if comb else 1.0   # si se pasa por pocos MW, se ajusta al total
-        fila = {u: round(cap[u] * esc, 1) for u in comb}
-        usadas |= set(comb)
+        cands = []
+        for u in unid:
+            p_ = v.get("_g:" + u) or 0
+            if cap[u] <= 1:
+                continue
+            if p_ <= 0.5:
+                cands.append((u, cap[u]))
+            elif " TV" not in u and "-TV" not in u and cap[u] - p_ > 3:      # reserva rotante (potencia libre)
+                cands.append((u, cap[u] - p_))
+        clave = (tuple((u, round(mw, 1)) for u, mw in cands), round(tot), prev)
+        if clave not in memo:
+            memo[clave] = elegir(cands, int(round(tot)), prev)
+        comb = memo[clave]
+        sm = sum(mw for _, mw in comb)
+        esc = min(1.0, tot / sm) if sm else 1.0                               # si se pasa por pocos MW, se ajusta al total
+        fila = {u: round(mw * esc, 1) for u, mw in comb}
+        prev = frozenset(fila)
+        usadas |= set(fila)
         filas.append([fila.get(u, 0) for u in unid] + [round(max(tot - sum(fila.values()), 0), 1)])
     idx = [i for i, u in enumerate(unid) if u in usadas]
     return {"unidades": [fc.GAS_PSO[unid[i]] for i in idx], "cap": [round(cap[unid[i]]) for i in idx],
             "filas": [None if f is None else [f[i] for i in idx] + [f[-1]] for f in filas],
-            "metodo": "estimado: unidades a gas disponibles no despachadas cuya potencia suma el total publicado por el COES"}
+            "metodo": "estimado: unidades a gas no despachadas y potencia libre de las despachadas a carga parcial, cuya suma iguala el total publicado por el COES"}
 
 
 # --------------------------------------------------------------------------- orquestación

@@ -1224,6 +1224,9 @@ GAS_PSO = {
     "KALLPA TG3": "Kallpa TG3", "LFLORES TG1": "Las Flores TG1", "FENIX GT11": "Fénix GT11", "FENIX GT12": "Fénix GT12",
     "CHILCA1 TG1": "Chilca 1 TG1", "CHILCA1 TG2": "Chilca 1 TG2", "CHILCA1 TG3": "Chilca 1 TG3", "CHILCA2 TG41": "Chilca 2 TG41",
     "VENTANILLA 3": "Ventanilla TG3", "VENTANILLA 4": "Ventanilla TG4", "OLLEROS TG1": "Olleros TG1",
+    # turbinas a vapor de los ciclos combinados (también suman cuando el ciclo no se despacha)
+    "OLLEROS TV": "Olleros TV", "CHILCA2-TV": "Chilca 2 TV", "CHILCA-TV": "Chilca 1 TV", "KALLPA TV": "Kallpa TV",
+    "FENIX TV10": "Fénix TV10", "VENTANILLA TV": "Ventanilla TV", "LFLORES TV": "Las Flores TV",
 }
 
 

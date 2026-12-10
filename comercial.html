@@ -202,12 +202,16 @@ function resSemana(){const P=D.cmg_proy;if(!P||!P.reserva||!P.reserva.length)ret
   const ahora=g.filter(r=>new Date(r[0])<=new Date(now.getTime()+18e5)).pop();
   const s0=semanaCOES(d0),s1=semanaCOES(ult);return{rs,ix:rs.map(r=>P.reserva.indexOf(r)),d0,d1:ult,sem:s1>s0?`${s0}–${s1}`:s0,min,prom:g.reduce((a,r)=>a+r[3],0)/g.length,ahora:ahora?[ahora[0],ahora[3]]:null,cero:g.filter(r=>r[3]<=0.5).length}}
 // Desglose estimado de la reserva eficiente de gas por unidad (mismo orden que R.rs); null si el bot aún no lo calcula
-const RCOL={"Santa Rosa TG8":"#001A6F","Santa Rosa TG7":"#3d5bc4","Santa Rosa UTI 5":"#FF5716","Santa Rosa UTI 6":"#FFB210","Aguaytía TG1":"#0f9d58","Aguaytía TG2":"#34c77b","Malacas TG4":"#0891b2","Malacas TG5":"#22b8d6","Malacas TG6":"#67d3e8","Independencia":"#8b5cf6","Kallpa TG1":"#ec4899","Kallpa TG2":"#db2777","Kallpa TG3":"#f472b6"};
+// Desglose estimado de la reserva eficiente de gas, agrupado por central (mismo orden que R.rs); null si el bot aún no lo calcula
+const RCOL={"Santa Rosa":"#001A6F","Kallpa":"#FF5716","Aguaytía":"#16a34a","Malacas":"#0891b2","Olleros":"#FFB210","Chilca 1":"#8b5cf6","Chilca 2":"#c084fc","Ventanilla":"#ec4899","Fénix":"#a16207","Las Flores":"#64748b","Independencia":"#14b8a6"};
+const rCentral=u=>u.replace(/\s+(TG\s*\d+|GT\d+|TV\d*|UTI \d+)$/,"");
 function resDesg(R){const Q=D.cmg_proy.reserva_desg;if(!Q||!Q.filas)return null;const f=R.ix.map(i=>Q.filas[i]);if(!f.some(x=>x))return null;
-  const n=Q.unidades.length,col=Q.unidades.map((u,i)=>RCOL[u]||["#a855f7","#ec4899","#64748b"][i%3]);
-  const serie=j=>f.map(x=>x?x[j]:null),hrs=j=>f.filter(x=>x&&x[j]>0.5).length/2;
-  const tabla=Q.unidades.map((u,j)=>({u,cap:Q.cap[j],h:hrs(j),mw:f.reduce((a,x)=>a+(x?x[j]:0),0)/Math.max(1,f.filter(x=>x).length)})).filter(t=>t.h>0).sort((a,b)=>b.mw-a.mw);
-  return{n,uni:Q.unidades,col,serie,tabla,otro:serie(n),hotro:hrs(n),metodo:Q.metodo,ntot:f.filter(x=>x).length/2}}
+  const nu=Q.unidades.length,cen=[...new Set(Q.unidades.map(rCentral))],idx=cen.map(c=>Q.unidades.map((u,j)=>rCentral(u)===c?j:-1).filter(j=>j>=0));
+  const val=(x,k)=>x?idx[k].reduce((a,j)=>a+x[j],0):null,serie=k=>f.map(x=>val(x,k)),nt=Math.max(1,f.filter(x=>x).length);
+  const det=(k,i)=>{const x=f[i];if(!x||idx[k].length<2)return"";return idx[k].filter(j=>x[j]>0.5).map(j=>`${Q.unidades[j].slice(cen[k].length+1)} ${f0(x[j])}`).join(", ")};
+  const col=cen.map((c,k)=>RCOL[c]||["#94a3b8","#475569","#e11d48"][k%3]);
+  const tabla=cen.map((c,k)=>({c,k,uni:idx[k].map(j=>Q.unidades[j].slice(c.length+1)||c).join(", "),cap:idx[k].reduce((a,j)=>a+Q.cap[j],0),h:f.filter(x=>x&&val(x,k)>0.5).length/2,mw:f.reduce((a,x)=>a+(val(x,k)||0),0)/nt})).filter(t=>t.h>0).sort((a,b)=>b.mw-a.mw);
+  return{cen,col,serie,det,tabla,otro:f.map(x=>x?x[nu]:null),hotro:f.filter(x=>x&&x[nu]>0.5).length/2,ntot:f.filter(x=>x).length/2}}
 // CMg cada 30 min del mes mostrado (en curso o anterior); nd = último día con datos
 function cmg30(){const Q=D.cmg_30min_mes&&D.cmg_30min_mes[CMM];if(!Q)return null;const s=Q.barras["Santa Rosa 220"]||[];if(!s.length)return null;
   return{...Q,nd:Math.min(Q.dias,Math.ceil(s[s.length-1][0]-1e-6))}}
@@ -417,10 +421,10 @@ function render(){charts.forEach(c=>c.destroy());charts=[];if(GNM===null)GNM=gen
       <label class="mut" style="display:inline-flex;gap:6px;align-items:center;margin-bottom:6px;cursor:pointer"><input type="checkbox" id="rf-ter" ${VRF?"checked":""} onchange="VRF=this.checked;render()"> Mostrar reserva fría térmica (eje derecho)</label>
       ${resDesg(R)?`<label class="mut" style="display:inline-flex;gap:6px;align-items:center;margin:0 0 6px 18px;cursor:pointer"><input type="checkbox" ${VRD?"checked":""} onchange="VRD=this.checked;render()"> Ver por central (estimado)</label>`:""}
       ${cv("c-res","Reserva eficiente de gas proyectada para la semana","tall")}
-      ${(()=>{const Q=VRD&&resDesg(R);if(!Q)return"";return `${VRD?`<div class="tbl" style="margin-top:8px;max-width:560px"><div class="mut" style="padding:6px 10px;font-size:12px">MW: potencia estimada de la unidad · Horas: horas en reserva de ${f0(Q.ntot)} · Prom. MW: aporte promedio en el periodo</div><table class="min"><thead><tr><th style="text-align:left">Unidad</th><th>MW</th><th>Horas</th><th>Prom. MW</th></tr></thead><tbody>
-        ${Q.tabla.map(t=>`<tr><td style="text-align:left"><span style="display:inline-block;width:10px;height:10px;border-radius:3px;background:${Q.col[Q.uni.indexOf(t.u)]};margin-right:6px"></span>${esc(t.u)}</td><td>${f0(t.cap)}</td><td>${f0(t.h)}</td><td>${f0(t.mw)}</td></tr>`).join("")}
-        ${Q.hotro?`<tr><td style="text-align:left">Sin identificar</td><td>–</td><td>${f0(Q.hotro)}</td><td>${f0(Q.otro.reduce((a,x)=>a+(x||0),0)/(Q.ntot*2))}</td></tr>`:""}</tbody></table></div>`:""}`})()}
-      <div class="note">${VRD&&resDesg(R)?"Desglose por central <b>estimado</b>: el COES publica solo el total; se reconstruye con las turbinas a gas disponibles que el programa deja sin despachar en cada media hora y cuya potencia suma ese total. ":""}Según el COES: la reserva eficiente de gas es la suma de las unidades a gas no despachadas más la reserva rotante de gas; es un cálculo aproximado que no considera limitaciones de ningún tipo.</div></div>`})()}</section>
+      ${(()=>{const Q=VRD&&resDesg(R);if(!Q)return"";return `${VRD?`<div class="tbl" style="margin-top:8px;max-width:560px"><div class="mut" style="padding:6px 10px;font-size:12px">Unidades que aparecen en reserva · MW: potencia de esas unidades · Horas: horas con aporte, de ${f0(Q.ntot)} · Prom. MW: aporte promedio en el periodo</div><table class="min"><thead><tr><th style="text-align:left">Central</th><th style="text-align:left">Unidades</th><th>MW</th><th>Horas</th><th>Prom. MW</th></tr></thead><tbody>
+        ${Q.tabla.map(t=>`<tr><td style="text-align:left;white-space:nowrap"><span style="display:inline-block;width:10px;height:10px;border-radius:3px;background:${Q.col[t.k]};margin-right:6px"></span>${esc(t.c)}</td><td style="text-align:left">${esc(t.uni)}</td><td>${f0(t.cap)}</td><td>${f0(t.h)}</td><td>${f0(t.mw)}</td></tr>`).join("")}
+        ${Q.hotro?`<tr><td style="text-align:left">Sin identificar</td><td></td><td>–</td><td>${f0(Q.hotro)}</td><td>${f0(Q.otro.reduce((a,x)=>a+(x||0),0)/(Q.ntot*2))}</td></tr>`:""}</tbody></table></div>`:""}`})()}
+      <div class="note">${VRD&&resDesg(R)?"Desglose por central <b>estimado</b>: el COES publica solo el total; se reconstruye con las unidades a gas que el programa deja sin despachar y la potencia libre de las que despacha a carga parcial, buscando en cada media hora el conjunto que suma ese total. ":""}Según el COES: la reserva eficiente de gas es la suma de las unidades a gas no despachadas más la reserva rotante de gas; es un cálculo aproximado que no considera limitaciones de ningún tipo.</div></div>`})()}</section>
 
   <section class="sec" id="caudales"><div class="sh"><div class="t"><small>REPORTE COMERCIAL</small><h2>Evolución de los caudales – ${esc((ES.semana||"").split("·")[0])}</h2></div><span class="pill gr">${esc(ES.semana||"")}</span></div>
    <div class="grid g2">${ES.cuencas.filter(c=>c.caudal).map((c,i)=>`<div class="card"><h3>${esc((c.caudal.titulos||[])[0]||"Caudal natural "+c.cuenca)}<small>m³/s · por semana · ${Object.keys(c.caudal.anios).sort().slice(-4).join(", ")}</small></h3>${cv("c-q"+i,"Caudal natural de "+c.cuenca,"sm")}</div>`).join("")||'<div class="estado">Sin informe semanal.</div>'}</div></section>
@@ -501,8 +505,8 @@ function render(){charts.forEach(c=>c.destroy());charts=[];if(GNM===null)GNM=gen
     if(VRF)o.scales.y2={position:"right",beginAtZero:true,grid:{display:false},border:{display:false},ticks:{color:css("--text-2")},title:{display:true,text:"Reserva fría térmica (MW)",color:css("--text-2")}};
     const verde="#22c55e",Q=VRD&&resDesg(R);
     if(Q){o.scales.y.stacked=true;o.interaction={mode:"index",intersect:false};o.plugins.tooltip.filter=c=>c.dataset.stack!=="t"||c.parsed.y>0.5;
-      o.plugins.tooltip.callbacks.footer=it=>`Total COES: ${f0(R.rs[it[0].dataIndex][3])} MW`;o.plugins.tooltip.itemSort=(a,b)=>a.datasetIndex-b.datasetIndex}
-    const pilas=Q?[...Q.uni.map((u,j)=>({label:u,data:Q.serie(j),stack:"t",stepped:true,fill:j?"-1":"origin",borderColor:Q.col[j],backgroundColor:Q.col[j]+"cc",borderWidth:0.8,pointRadius:0})),
+      o.plugins.tooltip.callbacks.label=c=>{const d=c.dataset.k!=null?Q.det(c.dataset.k,c.dataIndex):"";return `${c.dataset.label}: ${f0(c.parsed.y)} MW${d?` (${d})`:""}`};o.plugins.tooltip.callbacks.footer=it=>`Total COES: ${f0(R.rs[it[0].dataIndex][3])} MW`;o.plugins.tooltip.itemSort=(a,b)=>a.datasetIndex-b.datasetIndex}
+    const pilas=Q?[...Q.cen.map((u,j)=>({label:u,k:j,data:Q.serie(j),stack:"t",stepped:true,fill:j?"-1":"origin",borderColor:Q.col[j],backgroundColor:Q.col[j]+"cc",borderWidth:0.8,pointRadius:0})),
       ...(Q.otro.some(x=>x>0.5)?[{label:"Sin identificar",data:Q.otro,stack:"t",stepped:true,fill:"-1",borderColor:"#9aa3b2",backgroundColor:"#b8bec999",borderWidth:0.8,pointRadius:0}]:[])]:null;
     graf("#c-res",{type:"line",data:{labels:lab,datasets:[
       ...(pilas||[{label:"Reserva eficiente gas",data:R.rs.map(r=>r[3]),stepped:true,fill:true,borderColor:"#16a34a",backgroundColor:c=>{const{ctx,chartArea}=c.chart;if(!chartArea)return verde+"55";const g=ctx.createLinearGradient(0,chartArea.top,0,chartArea.bottom);g.addColorStop(0,verde+"aa");g.addColorStop(1,verde+"22");return g},borderWidth:1.6,pointRadius:0}]),
