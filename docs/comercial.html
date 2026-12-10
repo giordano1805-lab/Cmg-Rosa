@@ -208,6 +208,9 @@ function resDesg(R){const Q=D.cmg_proy.reserva_desg;if(!Q||!Q.filas)return null;
   const serie=j=>f.map(x=>x?x[j]:null),hrs=j=>f.filter(x=>x&&x[j]>0.5).length/2;
   const tabla=Q.unidades.map((u,j)=>({u,cap:Q.cap[j],h:hrs(j),mw:f.reduce((a,x)=>a+(x?x[j]:0),0)/Math.max(1,f.filter(x=>x).length)})).filter(t=>t.h>0).sort((a,b)=>b.mw-a.mw);
   return{n,uni:Q.unidades,col,serie,tabla,otro:serie(n),hotro:hrs(n),metodo:Q.metodo,ntot:f.filter(x=>x).length/2}}
+// CMg cada 30 min del mes mostrado (en curso o anterior); nd = último día con datos
+function cmg30(){const Q=D.cmg_30min_mes&&D.cmg_30min_mes[CMM];if(!Q)return null;const s=Q.barras["Santa Rosa 220"]||[];if(!s.length)return null;
+  return{...Q,nd:Math.min(Q.dias,Math.ceil(s[s.length-1][0]-1e-6))}}
 // Semana operativa del COES: de sábado a viernes; la semana 1 empieza el primer sábado del año
 function semanaCOES(s){const d=new Date(s+"T12:00");let y=d.getFullYear(),p=new Date(y,0,1,12);while(p.getDay()!==6)p.setDate(p.getDate()+1);
   if(d<p){y--;p=new Date(y,0,1,12);while(p.getDay()!==6)p.setDate(p.getDate()+1)}return Math.floor((d-p)/864e5/7)+1}
@@ -219,7 +222,7 @@ const cv=(id,txt,h="")=>`<div class="chart ${h}"><canvas id="${id}" role="img" a
 const kc=(ic,l,v,un,s)=>`<div class="card kc"><span class="ki" aria-hidden="true">${ic}</span><div><div class="l">${l}</div><div class="v">${v}${un?`<small>${un}</small>`:""}</div>${s?`<div class="s">${s}</div>`:""}</div></div>`;
 const ANIOC=["--muted","--s4","--navy","--naranja"];
 const SECS=[["cmg","Evolución CMg"],["gen","Generación"],["mant","Mantenimientos"],["mercado","Reserva eficiente"],["caudales","Caudales"],["volumenes","Embalses"]];
-let CMM="act",MTM="dia",GNM=null,DTP=false,CTM="mes",DCL={l:false,r:false},CFU="coes";
+let CVW="dia",CMM="act",MTM="dia",GNM=null,DTP=false,CTM="mes",DCL={l:false,r:false},CFU="coes";
 
 function tabla(el,cols,filas,o={}){let q="";const id=el.replace("#","");const box=$(el);if(!box)return;
   const pintar=()=>{const fs=filas.filter(f=>!q||JSON.stringify(f).toLowerCase().includes(q));
@@ -376,7 +379,8 @@ function render(){charts.forEach(c=>c.destroy());charts=[];if(GNM===null)GNM=gen
   <section class="sec" id="cmg"><div class="sh"><div class="t"><small>REPORTE COMERCIAL</small><h2>Evolución CMg</h2></div>
     <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap"><div class="seg" role="group" aria-label="Mes">${[["act","Mes en curso"],["ant","Mes anterior completo"]].map(([k,n])=>`<button type="button" aria-pressed="${CMM===k}" onclick="CMM='${k}';render()" ${k==="ant"&&!D.cmg_mes_ant?"disabled title='Aún no hay un mes anterior completo guardado'":""}>${n}</button>`).join("")}</div>
     <span class="pill">AVG = ${f0(CV.prom[SR])} USD/MWh</span></div></div>
-   <div class="cmgdual"><div class="card"><h3>CMg – ${CV.mesTxt} (USD/MWh)<small>Barras: Santa Rosa 220 kV por bloque (base 23–6 h, media 6–18 h, punta 18–23 h) · líneas: promedio diario por barra · ${CV.completo?`mes completo (${CV.n} días)`:`datos hasta el ${ddmm(D.dia)}`}${CMM==="act"&&D.cmg_proy&&D.cmg_proy.diario?" · punteado: proyectado del Programa Semanal; se conserva en los días pasados para comparar con el real":""}</small></h3>
+   <div class="cmgdual"><div class="card"><div class="gh"><h3>CMg – ${CV.mesTxt} (USD/MWh)<small>${CVW==="30m"&&cmg30()?`Cada 30 min por barra · todo el mes · ${CV.completo?`mes completo (${CV.n} días)`:`datos hasta el ${ddmm(D.dia)}`} · sombreado: punta 18–23 h`:`Barras: Santa Rosa 220 kV por bloque (base 23–6 h, media 6–18 h, punta 18–23 h) · líneas: promedio diario por barra · ${CV.completo?`mes completo (${CV.n} días)`:`datos hasta el ${ddmm(D.dia)}`}${CMM==="act"&&D.cmg_proy&&D.cmg_proy.diario?" · punteado: proyectado del Programa Semanal; se conserva en los días pasados para comparar con el real":""}`}</small></h3>
+    ${cmg30()?`<div class="gtools"><div class="seg" role="group" aria-label="Vista del CMg">${[["dia","Por día"],["30m","Cada 30 min"]].map(([x,t])=>`<button type="button" aria-pressed="${CVW===x}" onclick="CVW='${x}';render()">${t}</button>`).join("")}</div></div>`:""}</div>
     <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:6px">${D.barras.map(b=>`<span class="pill gr">${esc(b.replace(" 220",""))}: ${f2(CV.prom[b])}</span>`).join("")}</div>
     ${cv("c-cmg","CMg diario del mes por bloque y barra","tall")}</div>
      <div class="card" id="cpr-card"><h3>CMg mensual · proyectado vs real<small>${esc(barraM)} · USD/MWh · real automático desde los datos del COES cuando hay mes completo guardado</small></h3>${cv("c-cpr","CMg mensual proyectado y real","sm")}
@@ -441,7 +445,14 @@ function render(){charts.forEach(c=>c.destroy());charts=[];if(GNM===null)GNM=gen
    o1.scales.y.ticks={...o1.scales.y.ticks,callback:v=>v<=mb*1.05?f0(v):""};
    const st=ml>250?100:ml>100?50:20,mx=Math.ceil(ml*1.06/st)*st;o1.scales.y1={position:"right",min:lo-(mx-lo)*1.15,max:mx,grid:{display:false},border:{display:false},title:{display:true,text:"Promedio diario por barra · USD/MWh",color:css("--muted"),font:{size:11}},
      ticks:{color:css("--text-2"),stepSize:st,callback:v=>v>=lo-1e-6?f0(v):""}};}o1.plugins.tooltip.callbacks.title=it=>`${it[0].label} de ${CV.mesTxt}`;o1.plugins.tooltip.callbacks.footer=it=>{const d=dd[it[0].dataIndex],r=CV.diario[SR][d],p=prj&&prj[SR]?prj[SR][d]:null;return CMM==="act"&&fin(r)&&fin(p)?`Real − proyectado: ${r-p>0?"+":""}${f1(r-p)} USD/MWh`:""};
-  graf("#c-cmg",{data:{labels:dd.map(d=>+d.slice(8)),datasets:[
+  const Q30=CVW==="30m"&&cmg30(),B3=[[SR,"Sta. Rosa","--s8",2],["Piura 220","Piura","--s4",1.6],["Socabaya 220","Socabaya","--navy",1.6]];
+  if(Q30){const o=base("USD/MWh"),n=Q30.nd,ms=MESC[+Q30.mes.slice(5)-1];
+    o.scales.x={...o.scales.x,type:"linear",min:0,max:n,ticks:{...o.scales.x.ticks,stepSize:1,autoSkip:true,maxTicksLimit:innerWidth<700?6:n+1,callback:v=>Number.isInteger(v)&&v<n?v+1:""}};o.scales.y.beginAtZero=true;
+    const hh=x=>{const d=Math.floor(x-1e-6),m=Math.round((x-d)*1440);return `${d+1} ${ms} ${String(Math.floor(m/60)).padStart(2,"0")}:${String(m%60).padStart(2,"0")}`};
+    o.plugins.tooltip.callbacks.title=it=>hh(it[0].parsed.x);o.plugins.tooltip.callbacks.label=c=>`${c.dataset.label}: ${f1(c.parsed.y)} USD/MWh`;o.interaction={mode:"nearest",axis:"x",intersect:false};
+    const punta={id:"punta",beforeDraw(ch){const x=ch.scales.x,y=ch.scales.y,c=ch.ctx;c.save();c.fillStyle="rgba(255,87,22,.08)";for(let d=0;d<n;d++)c.fillRect(x.getPixelForValue(d+18/24),y.top,x.getPixelForValue(d+23/24)-x.getPixelForValue(d+18/24),y.bottom-y.top);c.restore()}};
+    graf("#c-cmg",{type:"line",plugins:[punta],data:{datasets:B3.map(([b,l,col,w])=>({label:l,data:(Q30.barras[b]||[]).map(([x,y])=>({x,y})),borderColor:css(col),backgroundColor:css(col),borderWidth:w,pointRadius:0,tension:0}))},options:o})}
+  else graf("#c-cmg",{data:{labels:dd.map(d=>+d.slice(8)),datasets:[
     ...BL.map(([k,n,col])=>({type:"bar",label:n,data:dd.map(d=>(CV.bloques[k]||{})[d]??null),backgroundColor:css(col)+"cc",borderRadius:3,order:2})),
     {type:"line",label:"Sta. Rosa",yAxisID:"y1",data:dd.map(d=>CV.diario[SR][d]??null),borderColor:css("--s8"),backgroundColor:css("--s8"),borderWidth:2.4,pointRadius:2,tension:.25,order:0},
     {type:"line",label:"Piura",yAxisID:"y1",data:dd.map(d=>(CV.diario["Piura 220"]||{})[d]??null),borderColor:css("--s4"),backgroundColor:css("--s4"),borderWidth:2,pointRadius:2,tension:.25,order:0},

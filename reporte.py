@@ -916,6 +916,7 @@ def datos_dashboard(dia, hoy, ind, ieod, dia_ieod, prog, gen, bullets, m, extra=
                            for bl in m.BLOQUES},
         "bloques_mes": {bl: (round(v, 2) if v is not None else None) for bl, v in ind["prom_mes_bl"].items()},
         "cmg_30min": cmg30,
+        "cmg_30min_mes": cmg_30min_mes(m, ind["_hist"], dia),
         "generacion": gen_dia, "grupos_gen": {g: m.color_grupo(g) for g in (gen_dia[0] if gen_dia else m.GRUPOS_GEN)
                                               if g != "t"},
         "diesel_unidades": _limpio((dd or {}).get("unidades") or []),
@@ -998,6 +999,30 @@ def cmg_ultimo(m, hist, hoy):
             "promedio": {b: round(sum(hist[x][b] for x in ts if isinstance(hist[x].get(b), float)) / m.TC /
                                   max(1, sum(1 for x in ts if isinstance(hist[x].get(b), float))), 2)
                          for b in m.TODAS if any(isinstance(hist[x].get(b), float) for x in ts)}}
+
+
+def cmg_30min_mes(m, hist, dia):
+    """CMg cada 30 min (USD/MWh) del mes en curso y del anterior, por barra: {"act"|"ant": {"mes", "dias", "barras": {b: [[x, v]]}}}
+    con x = días transcurridos desde el inicio del mes al fin del intervalo (el día d ocupa (d-1, d])."""
+    ini = dia.replace(day=1)
+    ini_ant = (ini - dt.timedelta(days=1)).replace(day=1)
+    out = {}
+    for k, a in (("act", ini), ("ant", ini_ant)):
+        fin_ = (a + dt.timedelta(days=32)).replace(day=1)
+        t0 = None
+        barras = {b: [] for b in m.BARRAS}
+        for t, r in sorted(hist.items()):
+            d = m.dia_operativo(t)
+            if not (a <= d < fin_) or (k == "act" and d > dia):
+                continue
+            t0 = t0 or dt.datetime.combine(a, dt.time(), tzinfo=t.tzinfo)
+            x = round((t - t0).total_seconds() / 86400, 4)
+            for b in m.BARRAS:
+                if isinstance(r.get(b), float):
+                    barras[b].append([x, round(r[b] / m.TC, 2)])
+        if any(barras.values()):
+            out[k] = {"mes": a.isoformat()[:7], "dias": (fin_ - a).days, "barras": barras}
+    return out
 
 
 def m_hist_rango(m, ind, dia):
