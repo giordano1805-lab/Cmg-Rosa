@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-05",
+ "fecha": "2026-12-12",
  "metodo": "2026-11-07h",
  "lista": [
   {
@@ -2699,7 +2699,7 @@
   "pagina": {
    "paginas": {
     "Planificacion/NuevosProyectos/OperacionComercialUnidades": {
-     "bytes": 56349,
+     "bytes": 56558,
      "scripts": [
       "/Portal/Content/Scripts/popup.js",
       "/Portal/Content/Scripts/master.js",
