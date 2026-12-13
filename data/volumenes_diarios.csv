@@ -88,6 +88,7 @@ fecha,cuenca,embalse,prom,final
 2023-12-09,-v2,-,,
 2023-12-10,-v2,-,,
 2023-12-11,-v2,-,,
+2023-12-12,-v2,-,,
 2024-09-25,-v2,-,,
 2024-09-26,-v2,-,,
 2024-09-27,-v2,-,,
@@ -515,6 +516,18 @@ fecha,cuenca,embalse,prom,final
 2024-12-11,San Gabán,Presa San Gaban,0.12304,0.10900
 2024-12-11,Santa,Presa Shapiringo,0.20033,0.18400
 2024-12-11,Santa,Reservorio San Diego,0.20367,0.19900
+2024-12-12,Chaglla,Embalse Chaglla,5.01525,5.41044
+2024-12-12,Mantaro,Embalse Cerro Del Águila,11.56708,11.58000
+2024-12-12,Mantaro,Embalse Junin (Statkraft),49.07783,47.37131
+2024-12-12,Mantaro,Embalse Malpaso,22.92050,22.97196
+2024-12-12,Rímac,Embalse Pallca,0.36992,0.26300
+2024-12-12,Rímac,Presa Huinco,0.15584,0.24333
+2024-12-12,Rímac,Presa Sheque,0.25771,0.28300
+2024-12-12,Rímac,Pulmón Matucana,0.02486,0.00546
+2024-12-12,San Gabán,Embalse Macusani,13.85000,13.85000
+2024-12-12,San Gabán,Presa San Gaban,0.12663,0.13100
+2024-12-12,Santa,Presa Shapiringo,0.26296,0.27000
+2024-12-12,Santa,Reservorio San Diego,0.19363,0.19000
 2025-09-25,Chaglla,Embalse Chaglla,4.69714,4.92320
 2025-09-25,Mantaro,Embalse Cerro Del Águila,4.66833,4.15000
 2025-09-25,Mantaro,Embalse Junin (Statkraft),122.10107,121.65279
@@ -2507,3 +2520,15 @@ fecha,cuenca,embalse,prom,final
 2026-12-11,San Gabán,Presa San Gaban,0.14458,0.14300
 2026-12-11,Santa,Presa Shapiringo,0.13783,0.13300
 2026-12-11,Santa,Reservorio San Diego,0.00200,0.00200
+2026-12-12,Chaglla,Embalse Chaglla,2.17079,2.17494
+2026-12-12,Mantaro,Embalse Cerro Del Águila,2.13900,3.08200
+2026-12-12,Mantaro,Embalse Junin (Statkraft),53.65280,53.84476
+2026-12-12,Mantaro,Embalse Malpaso,21.50952,21.96165
+2026-12-12,Rímac,Embalse Pallca,0.31229,0.26300
+2026-12-12,Rímac,Presa Huinco,0.13142,0.19400
+2026-12-12,Rímac,Presa Sheque,0.20317,0.18400
+2026-12-12,Rímac,Pulmón Matucana,0.03228,0.02808
+2026-12-12,San Gabán,Embalse Macusani,17.39000,17.39000
+2026-12-12,San Gabán,Presa San Gaban,0.13733,0.11700
+2026-12-12,Santa,Presa Shapiringo,0.19542,0.27000
+2026-12-12,Santa,Reservorio San Diego,0.00200,0.00200
