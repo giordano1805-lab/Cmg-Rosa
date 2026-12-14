@@ -748,7 +748,7 @@ def construir_pdf(ruta, dia, hoy, ind, ieod, dia_ieod, prog, graficos, bullets, 
 
     fuente_ieod = f"IEOD del {dia_ieod:%d/%m/%Y}" if dia_ieod else "IEOD no disponible"
     el.append(Paragraph(f"Indisponibilidades de generación <font size=8 color='{GRIS}'>({fuente_ieod})</font>", h1))
-    ind_g = sorted(ieod.get("indisponibilidades") or [], key=lambda r: (bool(r.get("diesel")), -r["mw"], r["empresa"]))
+    ind_g = sorted(fc.agrupar_por_central(ieod.get("indisponibilidades") or []), key=lambda r: (bool(r.get("diesel")), -r["mw"], r["empresa"]))
     if ind_g:
         sin = [r for r in ind_g if not r.get("diesel")]
         dsl = [r for r in ind_g if r.get("diesel")]
@@ -844,7 +844,7 @@ def construir_pdf(ruta, dia, hoy, ind, ieod, dia_ieod, prog, graficos, bullets, 
     if prog is None:
         el.append(P("El Programa Diario de Intervenciones de hoy aún no está publicado.", nota))
     else:
-        todas = fc.solo_generacion(prog)
+        todas = fc.agrupar_por_central(fc.solo_generacion(prog))
         g = sorted([r for r in todas if r["mw"] > 0], key=lambda r: (-r["mw"], r["empresa"]))
         el.append(CondPageBreak(4 * cm))
         el.append(Paragraph(f"Generación · intervenciones con MW indisponibles <font size=8 color='{GRIS}'>"
@@ -870,6 +870,13 @@ def construir_pdf(ruta, dia, hoy, ind, ieod, dia_ieod, prog, graficos, bullets, 
 # --------------------------------------------------------------------------- dashboard
 def _iso(v):
     return v.isoformat() if isinstance(v, (dt.datetime, dt.date)) else v
+
+
+def _pm_agrupado(pm):
+    """Programa mensual con los registros de una misma central y horario unidos en uno (ver agrupar_por_central)."""
+    if not pm:
+        return {"mes": None, "regs": []}
+    return {**pm, "regs": fc.agrupar_por_central(pm.get("regs") or [])}
 
 
 def _limpio(regs):
@@ -922,20 +929,20 @@ def datos_dashboard(dia, hoy, ind, ieod, dia_ieod, prog, gen, bullets, m, extra=
         "diesel_unidades": _limpio((dd or {}).get("unidades") or []),
         "gen_fuente": "IEOD" if extra.get("gen_ieod") == dia else "Portal",
         "demanda_areas": ieod.get("demanda_areas") or [],
-        "indisponibilidades": _limpio(ieod.get("indisponibilidades") or []),
+        "indisponibilidades": _limpio(fc.agrupar_por_central(ieod.get("indisponibilidades") or [])),
         "lineas_220": _limpio(fc.filtrar_lineas_220(ieod.get("mantenimientos") or [])),
         "eventos": _limpio(ieod.get("eventos") or []),
         "restricciones": ieod.get("restricciones") or [],
         "embalses": ieod.get("embalses") or [],
         "gas": ieod.get("gas") or [],
-        "programado_gen": _limpio(fc.solo_generacion(prog or [])),
+        "programado_gen": _limpio(fc.agrupar_por_central(fc.solo_generacion(prog or []))),
         "programado_lineas": _limpio(fc.filtrar_lineas_220(prog or [])),
         "programado_publicado": prog is not None,
         "demanda_hist": extra.get("demanda"),
         "hidro_pasada": extra.get("hidro"),
         "hidro_regulacion": extra.get("regulacion"),
         "flujos": extra.get("flujos") or {},
-        "prog_mensual": extra.get("prog_mensual") or {"mes": None, "regs": []},
+        "prog_mensual": _pm_agrupado(extra.get("prog_mensual")),
         "indisp_stats": extra.get("indisp_stats"),
         "prog_stats": stats_indisp(fc.solo_generacion(prog or []), hoy) if prog else None,
         "enlaces": extra.get("enlaces") or {},

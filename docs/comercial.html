@@ -251,7 +251,7 @@ function mantMes(){const PM=D.prog_mensual||{},min=+(C.mantenimientos_mw_minimo?
 const LAB48=Array.from({length:48},(_,i)=>`${String(Math.floor(i/2)).padStart(2,"0")}:${i%2?"30":"00"}`);
 const TECC={"Hídrica":"#2b4fd1","Gas natural":"#f0590f","Solar":"#e9a300","Eólica":"#1baf7a","Biomasa":"#6250d6","Carbón":"#e87ba4","Diésel":"#e34948","Otra":"#94a3b8"};
 // MW indisponibles en el instante t sin doble conteo (por central: el mayor entre "CENTRAL" y la suma de sus unidades)
-function mwActivo(regs,t,filtro){const por={};regs.forEach(r=>{if(filtro&&!filtro(r))return;const i=new Date(r.inicio),f=new Date(r.final||r.inicio);if(!(i<=t&&f>t))return;
+function mwActivo(regs,t,filtro){const por={};regs.flatMap(r=>r.detalle?r.detalle.map(x=>({...r,...x})):[r]).forEach(r=>{if(filtro&&!filtro(r))return;const i=new Date(r.inicio),f=new Date(r.final||r.inicio);if(!(i<=t&&f>t))return;
   const c=por[r.ubicacion]||(por[r.ubicacion]={cen:0,uni:{}});if((r.equipo||"").toUpperCase()==="CENTRAL")c.cen=Math.max(c.cen,r.mw||0);else c.uni[r.equipo]=Math.max(c.uni[r.equipo]||0,r.mw||0)});
   return Object.values(por).reduce((a,c)=>a+Math.max(c.cen,Object.values(c.uni).reduce((x,y)=>x+y,0)),0)}
 const per=(r,dia)=>{const sig=new Date(new Date(dia+"T12:00").getTime()+864e5).toISOString().slice(0,10);

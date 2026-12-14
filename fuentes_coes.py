@@ -473,6 +473,44 @@ def mw_simultaneo(regs, t):
     return sum(max(c["cen"], sum(c["uni"].values())) for c in por.values())
 
 
+def agrupar_por_central(regs):
+    """Une en un solo registro las intervenciones de una misma central con el mismo horario (p. ej. "CENTRAL" y
+    "G2", o G1 y G3 a la vez). MW = el mayor entre el registro de central completa y la suma de sus unidades (cada
+    unidad una sola vez), el mismo criterio de mw_simultaneo. El detalle de cada registro queda en "detalle"."""
+    grupos = {}
+    for r in regs:
+        k = (norm(r.get("empresa")), norm(r.get("ubicacion")), str(r.get("inicio")), str(r.get("final")),
+             r.get("clase"), bool(r.get("diesel")))
+        grupos.setdefault(k, []).append(r)
+    out = []
+    for g in grupos.values():
+        if len(g) == 1:
+            out.append(g[0])
+            continue
+        cen = max((x.get("mw") or 0.0 for x in g if norm(x.get("equipo")) == "CENTRAL"), default=None)
+        uni = {}
+        for x in g:
+            u = norm(x.get("equipo"))
+            if u != "CENTRAL":
+                uni[u] = max(uni.get(u, 0.0), x.get("mw") or 0.0)
+        base = dict(max(g, key=lambda x: (norm(x.get("equipo")) == "CENTRAL", x.get("mw") or 0.0)))
+        nombres = list(dict.fromkeys(texto(x.get("equipo")) for x in g))
+        base["equipo"] = "CENTRAL" if cen is not None else " + ".join(nombres)
+        base["mw"] = round(max(cen or 0.0, sum(uni.values())), 3)
+        varios = len(nombres) > 1
+        desc = list(dict.fromkeys((f"{texto(x.get('equipo'))}: " if varios else "") + texto(x.get("descripcion"))
+                                  for x in g))
+        base["descripcion"] = " · ".join(desc)
+        if "tipo" in base:
+            base["tipo"] = " / ".join(dict.fromkeys(texto(x.get("tipo")) for x in g if texto(x.get("tipo"))))
+        if "programado" in base:
+            base["programado"] = all(x.get("programado") for x in g)
+        base["detalle"] = [{"equipo": x.get("equipo"), "mw": x.get("mw"), "tipo": x.get("tipo"),
+                            "descripcion": x.get("descripcion")} for x in g]
+        out.append(base)
+    return out
+
+
 def perfil_indisponible(regs, dia: dt.date):
     """Perfil de 48 medias horas (MW) sin doble conteo + estadísticos del día."""
     t0 = dt.datetime(dia.year, dia.month, dia.day)
@@ -806,7 +844,7 @@ def diesel_despacho(hojas, dia: dt.date):
     desp = despacho_unidades(hojas)
     clave = {u: _clave_unidad(u) for u in desp}
     t0 = dt.datetime(dia.year, dia.month, dia.day)
-    agr, serie = {}, {}
+    agr, serie, en_serie = {}, {}, set()
     for r in hop:
         central = re.sub(r"^C\.?\s?T\.?\s*B?\.?\s*", "", norm(r.get("CENTRAL")))
         grupo = norm(r.get("GRUPO"))
@@ -814,6 +852,9 @@ def diesel_despacho(hojas, dia: dt.date):
         kc = _clave_unidad(central)
         kg = _clave_unidad(grupo)
         cand = [u for u, k in clave.items() if kc and (kc in k or k in kc)]
+        if not cand:      # p. ej. "C.T. MOLLENDO DIESEL" en el HOP y "MOLLENDO 1, 2, 3" en el despacho
+            kc2 = _clave_unidad(re.sub(r"\b(DIESEL|D2|RESIDUAL|R500|R6)\b", "", central))
+            cand = [u for u, k in clave.items() if len(kc2) >= 4 and k.startswith(kc2)]
         if grupo and grupo != "CENTRAL":
             toks = [_clave_unidad(t) for t in re.split(r"[\s_&-]+", grupo) if re.search(r"\d", t)] or [kg]
             cand = ([u for u in cand if all(t in clave[u] for t in toks)]
@@ -822,7 +863,9 @@ def diesel_despacho(hojas, dia: dt.date):
         rf = es_reserva_fria(r.get("CENTRAL"), r.get("EMPRESA"), *cand)
         g_corto = " ".join(t for t in re.split(r"[\s_]+", grupo) if re.search(r"\d", t)) or grupo
         nombre = f"{central.title()}" + (f" {g_corto}" if grupo and grupo != "CENTRAL" else "")
-        a = agr.setdefault(nombre, {"empresa": texto(r.get("EMPRESA")).title(), "central": central.title(),
+        # un registro por unidad y tipo de operación: el HOP separa tramos (p. ej. "A MINIMA CARGA" de madrugada y
+        # "POR POTENCIA O ENERGIA" de noche) y no deben mostrarse como uno solo de 00:00 a 23:00
+        a = agr.setdefault((nombre, norm(r.get("TIPO OPERACION"))), {"empresa": texto(r.get("EMPRESA")).title(), "central": central.title(),
                                      "grupo": grupo, "combustible": comb, "tipo_comb": tipo_combustible(comb), "rf": rf, "inicio": ini, "final": fin,
                                      "tipo": texto(r.get("TIPO OPERACION")), "unidades": cand, "mwh": 0.0,
                                      "mw_max": 0.0, "minutos": set()})
@@ -836,11 +879,12 @@ def diesel_despacho(hojas, dia: dt.date):
                 if mw > 0 and ini and fin and t > ini and t - dt.timedelta(minutes=30) < fin and (u, m) not in a["minutos"]:
                     a["minutos"].add((u, m))
                     a["mwh"] += mw * 0.5
-                    if a["tipo_comb"] == "Diésel D2":
+                    if a["tipo_comb"] == "Diésel D2" and (u, m) not in en_serie:
+                        en_serie.add((u, m))
                         s = serie.setdefault(m, {"rf": 0.0, "otras": 0.0})
                         s["rf" if rf else "otras"] += mw
     unidades = []
-    for n, a in agr.items():
+    for (n, _), a in agr.items():
         porm = {}
         for u, m in a.pop("minutos"):
             porm[m] = porm.get(m, 0) + desp[u]["mw"][m]
@@ -876,7 +920,10 @@ def hidro_por_central(hojas):
                 if vp is None and vr is None:
                     continue
                 nombre = re.sub(r"^(M\.?C\.?H\.?|C\.?\s?H\.?|P\.?C\.?H\.?|CH)\s*", "", norm(c)).title()
-                out[nombre] = {"empresa": emp.title(), "pasada": vp or 0.0, "regulacion": vr or 0.0}
+                # p. ej. "C.H. CERRO DEL AGUILA" (regulación) y "M.C.H. CERRO DEL AGUILA" (pasada): se suman
+                x = out.setdefault(nombre, {"empresa": emp.title(), "pasada": 0.0, "regulacion": 0.0})
+                x["pasada"] += vp or 0.0
+                x["regulacion"] += vr or 0.0
             return out
     return {}
 
