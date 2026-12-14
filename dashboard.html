@@ -304,7 +304,7 @@ const per=(r,dia)=>{dia=dia||D.dia_ieod||D.dia;const sig=sumD(dia,1);
 // MW indisponibles en el instante t sin doble conteo: por central se toma el mayor entre el registro "CENTRAL"
 // y la suma de sus unidades (cada unidad con su máximo), nunca la suma de ambos.
 function mwActivo(regs,t,filtro){const por={};
-  regs.forEach(r=>{if(filtro&&!filtro(r))return;const i=new Date(r.inicio),f=new Date(r.final||r.inicio);if(!(i<=t&&f>t))return;
+  regs.flatMap(r=>r.detalle?r.detalle.map(x=>({...r,...x})):[r]).forEach(r=>{if(filtro&&!filtro(r))return;const i=new Date(r.inicio),f=new Date(r.final||r.inicio);if(!(i<=t&&f>t))return;
     const c=por[r.ubicacion]||(por[r.ubicacion]={cen:0,uni:{}});
     if((r.equipo||"").toUpperCase()==="CENTRAL")c.cen=Math.max(c.cen,r.mw||0);else c.uni[r.equipo]=Math.max(c.uni[r.equipo]||0,r.mw||0)});
   return Object.values(por).reduce((a,c)=>a+Math.max(c.cen,Object.values(c.uni).reduce((x,y)=>x+y,0)),0)}

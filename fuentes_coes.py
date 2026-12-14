@@ -473,6 +473,44 @@ def mw_simultaneo(regs, t):
     return sum(max(c["cen"], sum(c["uni"].values())) for c in por.values())
 
 
+def agrupar_por_central(regs):
+    """Une en un solo registro las intervenciones de una misma central con el mismo horario (p. ej. "CENTRAL" y
+    "G2", o G1 y G3 a la vez). MW = el mayor entre el registro de central completa y la suma de sus unidades (cada
+    unidad una sola vez), el mismo criterio de mw_simultaneo. El detalle de cada registro queda en "detalle"."""
+    grupos = {}
+    for r in regs:
+        k = (norm(r.get("empresa")), norm(r.get("ubicacion")), str(r.get("inicio")), str(r.get("final")),
+             r.get("clase"), bool(r.get("diesel")))
+        grupos.setdefault(k, []).append(r)
+    out = []
+    for g in grupos.values():
+        if len(g) == 1:
+            out.append(g[0])
+            continue
+        cen = max((x.get("mw") or 0.0 for x in g if norm(x.get("equipo")) == "CENTRAL"), default=None)
+        uni = {}
+        for x in g:
+            u = norm(x.get("equipo"))
+            if u != "CENTRAL":
+                uni[u] = max(uni.get(u, 0.0), x.get("mw") or 0.0)
+        base = dict(max(g, key=lambda x: (norm(x.get("equipo")) == "CENTRAL", x.get("mw") or 0.0)))
+        nombres = list(dict.fromkeys(texto(x.get("equipo")) for x in g))
+        base["equipo"] = "CENTRAL" if cen is not None else " + ".join(nombres)
+        base["mw"] = round(max(cen or 0.0, sum(uni.values())), 3)
+        varios = len(nombres) > 1
+        desc = list(dict.fromkeys((f"{texto(x.get('equipo'))}: " if varios else "") + texto(x.get("descripcion"))
+                                  for x in g))
+        base["descripcion"] = " · ".join(desc)
+        if "tipo" in base:
+            base["tipo"] = " / ".join(dict.fromkeys(texto(x.get("tipo")) for x in g if texto(x.get("tipo"))))
+        if "programado" in base:
+            base["programado"] = all(x.get("programado") for x in g)
+        base["detalle"] = [{"equipo": x.get("equipo"), "mw": x.get("mw"), "tipo": x.get("tipo"),
+                            "descripcion": x.get("descripcion")} for x in g]
+        out.append(base)
+    return out
+
+
 def perfil_indisponible(regs, dia: dt.date):
     """Perfil de 48 medias horas (MW) sin doble conteo + estadísticos del día."""
     t0 = dt.datetime(dia.year, dia.month, dia.day)
@@ -876,7 +914,10 @@ def hidro_por_central(hojas):
                 if vp is None and vr is None:
                     continue
                 nombre = re.sub(r"^(M\.?C\.?H\.?|C\.?\s?H\.?|P\.?C\.?H\.?|CH)\s*", "", norm(c)).title()
-                out[nombre] = {"empresa": emp.title(), "pasada": vp or 0.0, "regulacion": vr or 0.0}
+                # p. ej. "C.H. CERRO DEL AGUILA" (regulación) y "M.C.H. CERRO DEL AGUILA" (pasada): se suman
+                x = out.setdefault(nombre, {"empresa": emp.title(), "pasada": 0.0, "regulacion": 0.0})
+                x["pasada"] += vp or 0.0
+                x["regulacion"] += vr or 0.0
             return out
     return {}
 
