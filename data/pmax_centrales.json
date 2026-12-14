@@ -9,14 +9,14 @@
   "Hidro|Mantaro": {
    "tipo": "Hidro",
    "central": "Mantaro",
-   "mw": 632.5,
-   "fecha": "2025-12-01"
+   "mw": 637.0,
+   "fecha": "2025-11-21"
   },
   "Hidro|Restitucion": {
    "tipo": "Hidro",
    "central": "Restitucion",
-   "mw": 216.1,
-   "fecha": "2025-12-01"
+   "mw": 217.4,
+   "fecha": "2025-11-18"
   },
   "Hidro|Carhuaquero": {
    "tipo": "Hidro",
@@ -27,8 +27,8 @@
   "Hidro|Canon Del Pato": {
    "tipo": "Hidro",
    "central": "Canon Del Pato",
-   "mw": 242.1,
-   "fecha": "2026-12-01"
+   "mw": 245.4,
+   "fecha": "2025-11-19"
   },
   "Hidro|Cerro Del Aguila": {
    "tipo": "Hidro",
@@ -69,8 +69,8 @@
   "Hidro|Platanal": {
    "tipo": "Hidro",
    "central": "Platanal",
-   "mw": 223.1,
-   "fecha": "2025-12-04"
+   "mw": 223.7,
+   "fecha": "2025-11-13"
   },
   "Hidro|Chaglla": {
    "tipo": "Hidro",
@@ -87,8 +87,8 @@
   "Hidro|Chimay": {
    "tipo": "Hidro",
    "central": "Chimay",
-   "mw": 155.5,
-   "fecha": "2025-12-03"
+   "mw": 156.7,
+   "fecha": "2025-11-13"
   },
   "Hidro|Yanango": {
    "tipo": "Hidro",
@@ -111,8 +111,8 @@
   "Hidro|Sta Teresa": {
    "tipo": "Hidro",
    "central": "Sta Teresa",
-   "mw": 100.8,
-   "fecha": "2025-12-19"
+   "mw": 103.4,
+   "fecha": "2025-11-13"
   },
   "Hidro|Yaupi": {
    "tipo": "Hidro",
@@ -129,8 +129,8 @@
   "Hidro|Cahua": {
    "tipo": "Hidro",
    "central": "Cahua",
-   "mw": 46.6,
-   "fecha": "2026-11-30"
+   "mw": 46.9,
+   "fecha": "2025-11-19"
   },
   "Hidro|Gallito Ciego": {
    "tipo": "Hidro",
@@ -177,8 +177,8 @@
   "Hidro|Arcata": {
    "tipo": "Hidro",
    "central": "Arcata",
-   "mw": 4.3,
-   "fecha": "2025-12-15"
+   "mw": 4.5,
+   "fecha": "2025-11-30"
   },
   "Hidro|Pariac": {
    "tipo": "Hidro",
@@ -201,8 +201,8 @@
   "Hidro|Moyopampa": {
    "tipo": "Hidro",
    "central": "Moyopampa",
-   "mw": 70.4,
-   "fecha": "2025-12-27"
+   "mw": 71.1,
+   "fecha": "2025-11-29"
   },
   "Hidro|Callahuanca": {
    "tipo": "Hidro",
@@ -219,14 +219,14 @@
   "Hidro|Oroya": {
    "tipo": "Hidro",
    "central": "Oroya",
-   "mw": 7.6,
-   "fecha": "2026-11-14"
+   "mw": 8.4,
+   "fecha": "2025-11-27"
   },
   "Hidro|Pachachaca": {
    "tipo": "Hidro",
    "central": "Pachachaca",
-   "mw": 4.8,
-   "fecha": "2026-12-05"
+   "mw": 9.2,
+   "fecha": "2025-11-26"
   },
   "Eólica|San Juan": {
    "tipo": "Eólica",
@@ -273,8 +273,8 @@
   "Solar|Sunny": {
    "tipo": "Solar",
    "central": "Sunny",
-   "mw": 235.5,
-   "fecha": "2026-12-01"
+   "mw": 236.2,
+   "fecha": "2025-11-13"
   },
   "Solar|Sunny Expansion": {
    "tipo": "Solar",
@@ -327,8 +327,8 @@
   "Hidro|Yarucaya": {
    "tipo": "Hidro",
    "central": "Yarucaya",
-   "mw": 18.5,
-   "fecha": "2025-12-03"
+   "mw": 18.6,
+   "fecha": "2025-11-15"
   },
   "Solar|Moquegua Solar": {
    "tipo": "Solar",
@@ -357,14 +357,14 @@
   "Solar|Tacna Solar": {
    "tipo": "Solar",
    "central": "Tacna Solar",
-   "mw": 19.9,
-   "fecha": "2025-12-22"
+   "mw": 20.0,
+   "fecha": "2025-11-18"
   },
   "Hidro|Yanapampa": {
    "tipo": "Hidro",
    "central": "Yanapampa",
-   "mw": 3.5,
-   "fecha": "2026-11-04"
+   "mw": 3.6,
+   "fecha": "2025-11-19"
   },
   "Hidro|Carhuac": {
    "tipo": "Hidro",
@@ -435,14 +435,14 @@
   "Eólica|Cupisnique": {
    "tipo": "Eólica",
    "central": "Cupisnique",
-   "mw": 81.8,
-   "fecha": "2026-11-03"
+   "mw": 81.9,
+   "fecha": "2025-11-16"
   },
   "Solar|Intipampa": {
    "tipo": "Solar",
    "central": "Intipampa",
-   "mw": 41.0,
-   "fecha": "2026-11-26"
+   "mw": 41.3,
+   "fecha": "2025-11-13"
   },
   "Eólica|Punta Lomitas": {
    "tipo": "Eólica",
@@ -477,8 +477,8 @@
   "Hidro|La Joya": {
    "tipo": "Hidro",
    "central": "La Joya",
-   "mw": 9.2,
-   "fecha": "2025-12-29"
+   "mw": 9.8,
+   "fecha": "2025-11-18"
   },
   "Hidro|Angel I": {
    "tipo": "Hidro",
@@ -507,14 +507,14 @@
   "Solar|San Martin Solar": {
    "tipo": "Solar",
    "central": "San Martin Solar",
-   "mw": 268.6,
-   "fecha": "2025-12-14"
+   "mw": 277.8,
+   "fecha": "2025-11-27"
   },
   "Solar|Majes": {
    "tipo": "Solar",
    "central": "Majes",
-   "mw": 18.9,
-   "fecha": "2026-12-02"
+   "mw": 19.1,
+   "fecha": "2025-11-13"
   },
   "Solar|Rubi": {
    "tipo": "Solar",
@@ -567,8 +567,8 @@
   "Hidro|Chancay": {
    "tipo": "Hidro",
    "central": "Chancay",
-   "mw": 20.3,
-   "fecha": "2026-12-11"
+   "mw": 20.4,
+   "fecha": "2025-11-21"
   },
   "Hidro|Rucuy": {
    "tipo": "Hidro",
@@ -621,8 +621,8 @@
   "Hidro|Carpapata": {
    "tipo": "Hidro",
    "central": "Carpapata",
-   "mw": 24.4,
-   "fecha": "2025-12-10"
+   "mw": 24.8,
+   "fecha": "2025-11-13"
   }
  },
  "dias": [
