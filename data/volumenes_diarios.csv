@@ -91,6 +91,7 @@ fecha,cuenca,embalse,prom,final
 2023-12-12,-v2,-,,
 2023-12-13,-v2,-,,
 2023-12-14,-v2,-,,
+2023-12-15,-v2,-,,
 2024-09-25,-v2,-,,
 2024-09-26,-v2,-,,
 2024-09-27,-v2,-,,
@@ -553,6 +554,18 @@ fecha,cuenca,embalse,prom,final
 2024-12-14,San Gabán,Embalse Macusani,13.85000,13.85000
 2024-12-14,Santa,Presa Shapiringo,0.18732,0.18000
 2024-12-14,Santa,Reservorio San Diego,0.17937,0.17600
+2024-12-15,Chaglla,Embalse Chaglla,13.87324,17.49563
+2024-12-15,Mantaro,Embalse Cerro Del Águila,11.59208,11.51000
+2024-12-15,Mantaro,Embalse Junin (Statkraft),36.22357,35.85784
+2024-12-15,Mantaro,Embalse Malpaso,23.30826,22.95330
+2024-12-15,Rímac,Embalse Pallca,0.41778,0.47555
+2024-12-15,Rímac,Presa Huinco,0.14029,0.03271
+2024-12-15,Rímac,Presa Sheque,0.37808,0.28300
+2024-12-15,Rímac,Pulmón Matucana,0.02754,0.01962
+2024-12-15,San Gabán,Embalse Macusani,16.64000,16.64000
+2024-12-15,San Gabán,Presa San Gaban,0.12212,0.13000
+2024-12-15,Santa,Presa Shapiringo,0.18625,0.12700
+2024-12-15,Santa,Reservorio San Diego,0.17296,0.17000
 2025-09-25,Chaglla,Embalse Chaglla,4.69714,4.92320
 2025-09-25,Mantaro,Embalse Cerro Del Águila,4.66833,4.15000
 2025-09-25,Mantaro,Embalse Junin (Statkraft),122.10107,121.65279
@@ -2581,3 +2594,15 @@ fecha,cuenca,embalse,prom,final
 2026-12-14,San Gabán,Presa San Gaban,0.13837,0.16000
 2026-12-14,Santa,Presa Shapiringo,0.24246,0.25200
 2026-12-14,Santa,Reservorio San Diego,0.00200,0.00200
+2026-12-15,Chaglla,Embalse Chaglla,2.53624,1.23651
+2026-12-15,Mantaro,Embalse Cerro Del Águila,2.43021,1.89600
+2026-12-15,Mantaro,Embalse Junin (Statkraft),57.12393,57.31765
+2026-12-15,Mantaro,Embalse Malpaso,21.87009,21.81805
+2026-12-15,Rímac,Embalse Pallca,0.33850,0.26700
+2026-12-15,Rímac,Presa Huinco,0.09100,0.18700
+2026-12-15,Rímac,Presa Sheque,0.15717,0.15300
+2026-12-15,Rímac,Pulmón Matucana,0.01602,0.02041
+2026-12-15,San Gabán,Embalse Macusani,18.37000,18.37000
+2026-12-15,San Gabán,Presa San Gaban,0.14413,0.15000
+2026-12-15,Santa,Presa Shapiringo,0.26008,0.24500
+2026-12-15,Santa,Reservorio San Diego,0.00200,0.00200
