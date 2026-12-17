@@ -1,1 +1,1 @@
-2026-12-15: 60934.3 MWh · 48 intervalos (suma de usuarios)
+2026-12-16: 50128.0 MWh · 48 intervalos (suma de usuarios)
