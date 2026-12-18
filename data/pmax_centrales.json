@@ -129,8 +129,8 @@
   "Hidro|Cahua": {
    "tipo": "Hidro",
    "central": "Cahua",
-   "mw": 46.6,
-   "fecha": "2026-11-30"
+   "mw": 47.1,
+   "fecha": "2026-12-17"
   },
   "Hidro|Gallito Ciego": {
    "tipo": "Hidro",
@@ -237,8 +237,8 @@
   "Solar|Matarani": {
    "tipo": "Solar",
    "central": "Matarani",
-   "mw": 81.2,
-   "fecha": "2026-11-15"
+   "mw": 81.3,
+   "fecha": "2026-12-17"
   },
   "Eólica|Duna": {
    "tipo": "Eólica",
@@ -333,8 +333,8 @@
   "Solar|Moquegua Solar": {
    "tipo": "Solar",
    "central": "Moquegua Solar",
-   "mw": 16.1,
-   "fecha": "2026-11-19"
+   "mw": 19.9,
+   "fecha": "2026-12-17"
   },
   "Solar|Panamericana Solar": {
    "tipo": "Solar",
@@ -626,7 +626,6 @@
   }
  },
  "dias": [
-  "2025-12-20",
   "2025-12-21",
   "2025-12-22",
   "2025-12-23",
@@ -685,6 +684,7 @@
   "2026-12-13",
   "2026-12-14",
   "2026-12-15",
-  "2026-12-16"
+  "2026-12-16",
+  "2026-12-17"
  ]
 }
