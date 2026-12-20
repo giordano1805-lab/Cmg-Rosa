@@ -849,6 +849,28 @@ fecha,tipo,central,mwh
 2024-12-18,Solar,Rubi,1451.4
 2024-12-18,Solar,Tacna Solar,160.6
 2024-12-18,Solar,Yarucaya,7.0
+2024-12-19,Eólica,3 Hermanas,1606.5
+2024-12-19,Eólica,Cupisnique,1260.5
+2024-12-19,Eólica,Duna,248.3
+2024-12-19,Eólica,Huambos,169.2
+2024-12-19,Eólica,Marcona,554.8
+2024-12-19,Eólica,Punta Lomitas,3306.5
+2024-12-19,Eólica,Punta Lomitas Expansion,303.4
+2024-12-19,Eólica,San Juan,1928.3
+2024-12-19,Eólica,Talara,652.1
+2024-12-19,Eólica,Wayra Extension,1572.7
+2024-12-19,Eólica,Wayra I,1719.5
+2024-12-19,Solar,Carhuaquero (Cs),2.6
+2024-12-19,Solar,Clemesi,1121.8
+2024-12-19,Solar,Intipampa,377.0
+2024-12-19,Solar,Majes,135.0
+2024-12-19,Solar,Matarani,764.5
+2024-12-19,Solar,Moquegua Solar,155.1
+2024-12-19,Solar,Panamericana Solar,192.2
+2024-12-19,Solar,Reparticion,135.3
+2024-12-19,Solar,Rubi,1511.5
+2024-12-19,Solar,Tacna Solar,154.8
+2024-12-19,Solar,Yarucaya,6.5
 2025-10-01,Eólica,3 Hermanas,1872.7
 2025-10-01,Eólica,Cupisnique,995.5
 2025-10-01,Eólica,Duna,203.5
@@ -5268,3 +5290,31 @@ fecha,tipo,central,mwh
 2026-12-18,Solar,Tacna Solar,90.1
 2026-12-18,Solar,Wayra Solar,158.6
 2026-12-18,Solar,Yarucaya,6.1
+2026-12-19,Eólica,3 Hermanas,850.1
+2026-12-19,Eólica,Cupisnique,457.6
+2026-12-19,Eólica,Duna,291.1
+2026-12-19,Eólica,Huambos,212.9
+2026-12-19,Eólica,Marcona,260.9
+2026-12-19,Eólica,Punta Lomitas,3074.3
+2026-12-19,Eólica,Punta Lomitas Expansion,271.2
+2026-12-19,Eólica,San Juan,1364.9
+2026-12-19,Eólica,Talara,79.9
+2026-12-19,Eólica,Wayra Extension,1116.3
+2026-12-19,Eólica,Wayra I,1179.4
+2026-12-19,Solar,Carhuaquero (Cs),1.8
+2026-12-19,Solar,Clemesi,1069.5
+2026-12-19,Solar,Coenergy,4.9
+2026-12-19,Solar,Expansion Intipampa,727.5
+2026-12-19,Solar,Intipampa,654.9
+2026-12-19,Solar,Majes,214.8
+2026-12-19,Solar,Matarani,1053.9
+2026-12-19,Solar,Moquegua Solar,188.4
+2026-12-19,Solar,Panamericana Solar,208.5
+2026-12-19,Solar,Reparticion,210.2
+2026-12-19,Solar,Rubi,1429.7
+2026-12-19,Solar,San Martin Solar,2369.3
+2026-12-19,Solar,Sunny,3212.0
+2026-12-19,Solar,Sunny Expansion,1575.8
+2026-12-19,Solar,Tacna Solar,65.5
+2026-12-19,Solar,Wayra Solar,691.8
+2026-12-19,Solar,Yarucaya,6.3
