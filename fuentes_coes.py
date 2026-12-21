@@ -876,7 +876,11 @@ def hidro_por_central(hojas):
                 if vp is None and vr is None:
                     continue
                 nombre = re.sub(r"^(M\.?C\.?H\.?|C\.?\s?H\.?|P\.?C\.?H\.?|CH)\s*", "", norm(c)).title()
-                out[nombre] = {"empresa": emp.title(), "pasada": vp or 0.0, "regulacion": vr or 0.0}
+                # una central puede venir en dos filas (p. ej. C.H. y M.C.H. Cerro del Águila, o los grupos
+                # principales de Chaglla y su pequeña central): se suman, no se reemplazan
+                x = out.setdefault(nombre, {"empresa": emp.title(), "pasada": 0.0, "regulacion": 0.0})
+                x["pasada"] += vp or 0.0
+                x["regulacion"] += vr or 0.0
             return out
     return {}
 

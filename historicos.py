@@ -987,6 +987,10 @@ def actualizar_hidro(dia: dt.date, hojas_dia=None, presupuesto_s=600):
     mant = [dt.date(fin_ant.year, fin_ant.month, k) for k in range(1, fin_ant.day + 1)]
     falta_g = {d for d in act + ant + mant + [_un_anio_antes(x) for x in mant] if d not in gr}
     falta_c |= {d for d in mant + [_un_anio_antes(x) for x in mant] if d not in hc}
+    # días guardados antes de sumar las filas repetidas de una central (Cerro del Águila / Chaglla quedaban solo
+    # con su pequeña central de pasada): se vuelven a leer
+    viejo = lambda d: any(n in hc.get(d, {}) and hc[d][n][2] == 0 for n in ("Cerro Del Aguila", "Chaglla"))
+    falta_c |= {d for d in act + [_un_anio_antes(x) for x in act] + mant + [_un_anio_antes(x) for x in mant] if viejo(d)}
     # potencia máxima por central: últimos días disponibles del año en curso (referencia de capacidad)
     falta_p = {d for d in [dia - dt.timedelta(days=k) for k in range(1, 8)] if d.isoformat() not in pm.get("dias", [])}
     orden = list(dict.fromkeys(vact[:3] + act[::-1] + vact + vant + ant + sorted(falta_g, reverse=True)
