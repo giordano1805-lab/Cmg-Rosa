@@ -9,14 +9,14 @@
   "Hidro|Mantaro": {
    "tipo": "Hidro",
    "central": "Mantaro",
-   "mw": 632.5,
-   "fecha": "2025-12-01"
+   "mw": 637.0,
+   "fecha": "2025-11-21"
   },
   "Hidro|Restitucion": {
    "tipo": "Hidro",
    "central": "Restitucion",
-   "mw": 216.1,
-   "fecha": "2025-12-01"
+   "mw": 217.3,
+   "fecha": "2025-11-21"
   },
   "Hidro|Carhuaquero": {
    "tipo": "Hidro",
@@ -27,8 +27,8 @@
   "Hidro|Canon Del Pato": {
    "tipo": "Hidro",
    "central": "Canon Del Pato",
-   "mw": 242.1,
-   "fecha": "2026-12-01"
+   "mw": 245.3,
+   "fecha": "2025-11-21"
   },
   "Hidro|Cerro Del Aguila": {
    "tipo": "Hidro",
@@ -87,8 +87,8 @@
   "Hidro|Chimay": {
    "tipo": "Hidro",
    "central": "Chimay",
-   "mw": 155.5,
-   "fecha": "2025-12-03"
+   "mw": 156.1,
+   "fecha": "2025-11-24"
   },
   "Hidro|Yanango": {
    "tipo": "Hidro",
@@ -177,8 +177,8 @@
   "Hidro|Arcata": {
    "tipo": "Hidro",
    "central": "Arcata",
-   "mw": 4.3,
-   "fecha": "2025-12-15"
+   "mw": 4.5,
+   "fecha": "2025-11-30"
   },
   "Hidro|Pariac": {
    "tipo": "Hidro",
@@ -201,8 +201,8 @@
   "Hidro|Moyopampa": {
    "tipo": "Hidro",
    "central": "Moyopampa",
-   "mw": 70.4,
-   "fecha": "2025-12-27"
+   "mw": 71.1,
+   "fecha": "2025-11-29"
   },
   "Hidro|Callahuanca": {
    "tipo": "Hidro",
@@ -219,14 +219,14 @@
   "Hidro|Oroya": {
    "tipo": "Hidro",
    "central": "Oroya",
-   "mw": 7.6,
-   "fecha": "2026-11-14"
+   "mw": 8.4,
+   "fecha": "2025-11-27"
   },
   "Hidro|Pachachaca": {
    "tipo": "Hidro",
    "central": "Pachachaca",
-   "mw": 4.8,
-   "fecha": "2026-12-05"
+   "mw": 9.2,
+   "fecha": "2025-11-26"
   },
   "Eólica|San Juan": {
    "tipo": "Eólica",
@@ -507,8 +507,8 @@
   "Solar|San Martin Solar": {
    "tipo": "Solar",
    "central": "San Martin Solar",
-   "mw": 268.6,
-   "fecha": "2025-12-14"
+   "mw": 277.8,
+   "fecha": "2025-11-27"
   },
   "Solar|Majes": {
    "tipo": "Solar",
@@ -567,8 +567,8 @@
   "Hidro|Chancay": {
    "tipo": "Hidro",
    "central": "Chancay",
-   "mw": 20.3,
-   "fecha": "2026-12-11"
+   "mw": 20.4,
+   "fecha": "2025-11-21"
   },
   "Hidro|Rucuy": {
    "tipo": "Hidro",
