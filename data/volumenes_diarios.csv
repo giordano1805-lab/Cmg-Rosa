@@ -97,6 +97,7 @@ fecha,cuenca,embalse,prom,final
 2023-12-18,-v2,-,,
 2023-12-19,-v2,-,,
 2023-12-20,-v2,-,,
+2023-12-21,-v2,-,,
 2024-09-25,-v2,-,,
 2024-09-26,-v2,-,,
 2024-09-27,-v2,-,,
@@ -631,6 +632,18 @@ fecha,cuenca,embalse,prom,final
 2024-12-20,San Gabán,Presa San Gaban,0.14417,0.14900
 2024-12-20,Santa,Presa Shapiringo,0.18571,0.16400
 2024-12-20,Santa,Reservorio San Diego,0.15829,0.23000
+2024-12-21,Chaglla,Embalse Chaglla,12.43526,13.84319
+2024-12-21,Mantaro,Embalse Cerro Del Águila,11.36417,11.42000
+2024-12-21,Mantaro,Embalse Junin (Statkraft),48.31860,49.64315
+2024-12-21,Mantaro,Embalse Malpaso,20.53742,20.82333
+2024-12-21,Rímac,Embalse Pallca,0.45554,0.39900
+2024-12-21,Rímac,Presa Huinco,0.14742,0.13593
+2024-12-21,Rímac,Presa Sheque,0.35892,0.35000
+2024-12-21,Rímac,Pulmón Matucana,0.03563,0.03485
+2024-12-21,San Gabán,Embalse Macusani,16.64000,16.64000
+2024-12-21,San Gabán,Presa San Gaban,0.13787,0.13400
+2024-12-21,Santa,Presa Shapiringo,0.19367,0.13700
+2024-12-21,Santa,Reservorio San Diego,0.58542,0.71200
 2025-09-25,Chaglla,Embalse Chaglla,4.69714,4.92320
 2025-09-25,Mantaro,Embalse Cerro Del Águila,4.66833,4.15000
 2025-09-25,Mantaro,Embalse Junin (Statkraft),122.10107,121.65279
@@ -2731,3 +2744,15 @@ fecha,cuenca,embalse,prom,final
 2026-12-20,San Gabán,Presa San Gaban,0.14654,0.14700
 2026-12-20,Santa,Presa Shapiringo,0.26012,0.23700
 2026-12-20,Santa,Reservorio San Diego,0.04092,0.04000
+2026-12-21,Chaglla,Embalse Chaglla,7.45507,5.99815
+2026-12-21,Mantaro,Embalse Cerro Del Águila,3.04025,2.68500
+2026-12-21,Mantaro,Embalse Junin (Statkraft),55.57769,54.99887
+2026-12-21,Mantaro,Embalse Malpaso,21.05884,20.90831
+2026-12-21,Rímac,Embalse Pallca,0.37835,0.27982
+2026-12-21,Rímac,Presa Huinco,0.13233,0.25600
+2026-12-21,Rímac,Presa Sheque,0.19117,0.17000
+2026-12-21,Rímac,Pulmón Matucana,0.01828,0.00781
+2026-12-21,San Gabán,Embalse Macusani,18.68000,18.68000
+2026-12-21,San Gabán,Presa San Gaban,0.14375,0.14500
+2026-12-21,Santa,Presa Shapiringo,0.18267,0.18300
+2026-12-21,Santa,Reservorio San Diego,0.04088,0.04100

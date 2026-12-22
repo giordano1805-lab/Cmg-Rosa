@@ -893,6 +893,28 @@ fecha,tipo,central,mwh
 2024-12-20,Solar,Rubi,1343.4
 2024-12-20,Solar,Tacna Solar,167.2
 2024-12-20,Solar,Yarucaya,7.5
+2024-12-21,Eólica,3 Hermanas,1668.4
+2024-12-21,Eólica,Cupisnique,1056.0
+2024-12-21,Eólica,Duna,166.3
+2024-12-21,Eólica,Huambos,104.2
+2024-12-21,Eólica,Marcona,588.3
+2024-12-21,Eólica,Punta Lomitas,3630.7
+2024-12-21,Eólica,Punta Lomitas Expansion,331.5
+2024-12-21,Eólica,San Juan,2180.9
+2024-12-21,Eólica,Talara,223.7
+2024-12-21,Eólica,Wayra Extension,1276.9
+2024-12-21,Eólica,Wayra I,1454.8
+2024-12-21,Solar,Carhuaquero (Cs),2.6
+2024-12-21,Solar,Clemesi,1126.8
+2024-12-21,Solar,Intipampa,395.9
+2024-12-21,Solar,Majes,133.1
+2024-12-21,Solar,Matarani,779.1
+2024-12-21,Solar,Moquegua Solar,163.9
+2024-12-21,Solar,Panamericana Solar,199.3
+2024-12-21,Solar,Reparticion,133.5
+2024-12-21,Solar,Rubi,1481.2
+2024-12-21,Solar,Tacna Solar,197.1
+2024-12-21,Solar,Yarucaya,8.5
 2025-10-01,Eólica,3 Hermanas,1872.7
 2025-10-01,Eólica,Cupisnique,995.5
 2025-10-01,Eólica,Duna,203.5
@@ -5370,3 +5392,31 @@ fecha,tipo,central,mwh
 2026-12-20,Solar,Tacna Solar,186.0
 2026-12-20,Solar,Wayra Solar,989.1
 2026-12-20,Solar,Yarucaya,0.1
+2026-12-21,Eólica,3 Hermanas,1079.2
+2026-12-21,Eólica,Cupisnique,842.3
+2026-12-21,Eólica,Duna,328.9
+2026-12-21,Eólica,Huambos,275.5
+2026-12-21,Eólica,Marcona,361.1
+2026-12-21,Eólica,Punta Lomitas,2925.2
+2026-12-21,Eólica,Punta Lomitas Expansion,321.1
+2026-12-21,Eólica,San Juan,1448.4
+2026-12-21,Eólica,Talara,320.8
+2026-12-21,Eólica,Wayra Extension,1763.0
+2026-12-21,Eólica,Wayra I,1764.9
+2026-12-21,Solar,Carhuaquero (Cs),3.4
+2026-12-21,Solar,Clemesi,1094.4
+2026-12-21,Solar,Coenergy,5.2
+2026-12-21,Solar,Expansion Intipampa,375.9
+2026-12-21,Solar,Intipampa,560.4
+2026-12-21,Solar,Majes,211.8
+2026-12-21,Solar,Matarani,1042.4
+2026-12-21,Solar,Moquegua Solar,204.4
+2026-12-21,Solar,Panamericana Solar,305.3
+2026-12-21,Solar,Reparticion,202.8
+2026-12-21,Solar,Rubi,1515.2
+2026-12-21,Solar,San Martin Solar,3216.7
+2026-12-21,Solar,Sunny,2590.9
+2026-12-21,Solar,Sunny Expansion,1310.9
+2026-12-21,Solar,Tacna Solar,193.9
+2026-12-21,Solar,Wayra Solar,826.0
+2026-12-21,Solar,Yarucaya,10.0
