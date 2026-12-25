@@ -29,14 +29,18 @@
    "desde": "2026-12-26",
    "hasta": "2027-01-01",
    "archivos": [
-    "PSO_Sem52_2026_Preliminar.xlsx"
+    "PSO_Sem52_2026_Preliminar.xlsx",
+    "YUPANA_SEM52.zip",
+    "SPR-IPSO-052-2026 PROGRAMA SEMANAL DE OPERACION.pdf",
+    "Anexo2_Costo Variable_Sem52.xlsx",
+    "Anexo1_Despacho_Sem52.xlsx"
    ]
   }
  ],
  "archivos": [
   "Operación/Programa de Operación/Programa Semanal Operación/2026/50_SEMANAL N° 50 (12.12.2026 - 18.12.2026)/Final/Anexo1_Despacho_Sem50.xlsx",
   "Operación/Programa de Operación/Programa Semanal Operación/2026/51_SEMANAL N° 51 (19.12.2026 - 25.12.2026)/Final/Anexo1_Despacho_Sem51.xlsx",
-  "Operación/Programa de Operación/Programa Semanal Operación/2026/52_SEMANAL N° 52 (26.12.2026 - 01.01.2027)/Preliminar/PSO_Sem52_2026_Preliminar.xlsx"
+  "Operación/Programa de Operación/Programa Semanal Operación/2026/52_SEMANAL N° 52 (26.12.2026 - 01.01.2027)/Final/Anexo1_Despacho_Sem52.xlsx"
  ],
  "hojas": [
   {
@@ -2322,8 +2326,8 @@
    ]
   },
   {
-   "archivo": "PSO_Sem52_2026_Preliminar.xlsx",
-   "libro": "PSO_Sem52_2026_Preliminar.xlsx",
+   "archivo": "Anexo1_Despacho_Sem52.xlsx",
+   "libro": "Anexo1_Despacho_Sem52.xlsx",
    "hoja": "2026-12-26",
    "filas": 63,
    "intervalos": 48,
@@ -2485,8 +2489,8 @@
    ]
   },
   {
-   "archivo": "PSO_Sem52_2026_Preliminar.xlsx",
-   "libro": "PSO_Sem52_2026_Preliminar.xlsx",
+   "archivo": "Anexo1_Despacho_Sem52.xlsx",
+   "libro": "Anexo1_Despacho_Sem52.xlsx",
    "hoja": "2026-12-27",
    "filas": 63,
    "intervalos": 48,
@@ -2648,8 +2652,8 @@
    ]
   },
   {
-   "archivo": "PSO_Sem52_2026_Preliminar.xlsx",
-   "libro": "PSO_Sem52_2026_Preliminar.xlsx",
+   "archivo": "Anexo1_Despacho_Sem52.xlsx",
+   "libro": "Anexo1_Despacho_Sem52.xlsx",
    "hoja": "2026-12-28",
    "filas": 63,
    "intervalos": 48,
@@ -2811,8 +2815,8 @@
    ]
   },
   {
-   "archivo": "PSO_Sem52_2026_Preliminar.xlsx",
-   "libro": "PSO_Sem52_2026_Preliminar.xlsx",
+   "archivo": "Anexo1_Despacho_Sem52.xlsx",
+   "libro": "Anexo1_Despacho_Sem52.xlsx",
    "hoja": "2026-12-29",
    "filas": 63,
    "intervalos": 48,
@@ -2974,8 +2978,8 @@
    ]
   },
   {
-   "archivo": "PSO_Sem52_2026_Preliminar.xlsx",
-   "libro": "PSO_Sem52_2026_Preliminar.xlsx",
+   "archivo": "Anexo1_Despacho_Sem52.xlsx",
+   "libro": "Anexo1_Despacho_Sem52.xlsx",
    "hoja": "2026-12-30",
    "filas": 63,
    "intervalos": 48,
@@ -3137,8 +3141,8 @@
    ]
   },
   {
-   "archivo": "PSO_Sem52_2026_Preliminar.xlsx",
-   "libro": "PSO_Sem52_2026_Preliminar.xlsx",
+   "archivo": "Anexo1_Despacho_Sem52.xlsx",
+   "libro": "Anexo1_Despacho_Sem52.xlsx",
    "hoja": "2026-12-31",
    "filas": 63,
    "intervalos": 48,
@@ -3300,8 +3304,8 @@
    ]
   },
   {
-   "archivo": "PSO_Sem52_2026_Preliminar.xlsx",
-   "libro": "PSO_Sem52_2026_Preliminar.xlsx",
+   "archivo": "Anexo1_Despacho_Sem52.xlsx",
+   "libro": "Anexo1_Despacho_Sem52.xlsx",
    "hoja": "2027-01-01",
    "filas": 63,
    "intervalos": 48,
