@@ -101,6 +101,7 @@ fecha,cuenca,embalse,prom,final
 2023-12-22,-v2,-,,
 2023-12-23,-v2,-,,
 2023-12-24,-v2,-,,
+2023-12-25,-v2,-,,
 2024-09-25,-v2,-,,
 2024-09-26,-v2,-,,
 2024-09-27,-v2,-,,
@@ -683,6 +684,18 @@ fecha,cuenca,embalse,prom,final
 2024-12-24,San Gabán,Presa San Gaban,0.13042,0.13800
 2024-12-24,Santa,Presa Shapiringo,0.19692,0.17400
 2024-12-24,Santa,Reservorio San Diego,0.72104,0.72000
+2024-12-25,Chaglla,Embalse Chaglla,13.19341,13.13595
+2024-12-25,Mantaro,Embalse Cerro Del Águila,11.55500,11.58000
+2024-12-25,Mantaro,Embalse Junin (Statkraft),59.84561,60.04070
+2024-12-25,Mantaro,Embalse Malpaso,19.73667,19.81621
+2024-12-25,Rímac,Embalse Pallca,0.43349,0.44437
+2024-12-25,Rímac,Presa Huinco,0.12483,0.08515
+2024-12-25,Rímac,Presa Sheque,0.23833,0.24300
+2024-12-25,Rímac,Pulmón Matucana,0.02495,0.01527
+2024-12-25,San Gabán,Embalse Macusani,18.11000,18.11000
+2024-12-25,San Gabán,Presa San Gaban,0.13850,0.14000
+2024-12-25,Santa,Presa Shapiringo,0.20954,0.16700
+2024-12-25,Santa,Reservorio San Diego,0.72000,0.72000
 2025-09-25,Chaglla,Embalse Chaglla,4.69714,4.92320
 2025-09-25,Mantaro,Embalse Cerro Del Águila,4.66833,4.15000
 2025-09-25,Mantaro,Embalse Junin (Statkraft),122.10107,121.65279
@@ -2831,3 +2844,12 @@ fecha,cuenca,embalse,prom,final
 2026-12-24,San Gabán,Presa San Gaban,0.14500,0.14500
 2026-12-24,Santa,Presa Shapiringo,0.22725,0.17900
 2026-12-24,Santa,Reservorio San Diego,0.00200,0.00200
+2026-12-25,Chaglla,Embalse Chaglla,6.74897,9.22942
+2026-12-25,Mantaro,Embalse Cerro Del Águila,5.78246,6.13300
+2026-12-25,Mantaro,Embalse Junin (Statkraft),49.26373,48.88430
+2026-12-25,Mantaro,Embalse Malpaso,22.20591,23.41387
+2026-12-25,Rímac,Embalse Pallca,0.44808,0.53100
+2026-12-25,Rímac,Pulmón Matucana,0.02242,0.01200
+2026-12-25,San Gabán,Embalse Macusani,18.68000,18.68000
+2026-12-25,San Gabán,Presa San Gaban,0.14500,0.14500
+2026-12-25,Santa,Reservorio San Diego,0.00200,0.00200
