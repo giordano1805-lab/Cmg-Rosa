@@ -27,8 +27,8 @@
   "Hidro|Canon Del Pato": {
    "tipo": "Hidro",
    "central": "Canon Del Pato",
-   "mw": 245.3,
-   "fecha": "2025-11-21"
+   "mw": 250.0,
+   "fecha": "2026-12-29"
   },
   "Hidro|Cerro Del Aguila": {
    "tipo": "Hidro",
@@ -93,8 +93,8 @@
   "Hidro|Yanango": {
    "tipo": "Hidro",
    "central": "Yanango",
-   "mw": 42.4,
-   "fecha": "2026-12-28"
+   "mw": 42.6,
+   "fecha": "2026-12-30"
   },
   "Hidro|Huanchor": {
    "tipo": "Hidro",
@@ -195,8 +195,8 @@
   "Hidro|Matucana": {
    "tipo": "Hidro",
    "central": "Matucana",
-   "mw": 134.6,
-   "fecha": "2026-11-14"
+   "mw": 134.9,
+   "fecha": "2026-12-30"
   },
   "Hidro|Moyopampa": {
    "tipo": "Hidro",
@@ -297,8 +297,8 @@
   "Hidro|Canchayllo": {
    "tipo": "Hidro",
    "central": "Canchayllo",
-   "mw": 4.6,
-   "fecha": "2026-12-02"
+   "mw": 4.9,
+   "fecha": "2026-12-30"
   },
   "Hidro|Renovandesh1": {
    "tipo": "Hidro",
@@ -375,8 +375,8 @@
   "Hidro|Huallin": {
    "tipo": "Hidro",
    "central": "Huallin",
-   "mw": 3.2,
-   "fecha": "2026-11-01"
+   "mw": 3.3,
+   "fecha": "2026-12-29"
   },
   "Hidro|Purmacana": {
    "tipo": "Hidro",
@@ -623,11 +623,15 @@
    "central": "Carpapata",
    "mw": 24.4,
    "fecha": "2025-12-10"
+  },
+  "Solar|San Jose": {
+   "tipo": "Solar",
+   "central": "San Jose",
+   "mw": 131.4,
+   "fecha": "2026-12-30"
   }
  },
  "dias": [
-  "2026-10-30",
-  "2026-10-31",
   "2026-11-01",
   "2026-11-02",
   "2026-11-03",
@@ -685,6 +689,8 @@
   "2026-12-25",
   "2026-12-26",
   "2026-12-27",
-  "2026-12-28"
+  "2026-12-28",
+  "2026-12-29",
+  "2026-12-30"
  ]
 }
