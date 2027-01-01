@@ -27,8 +27,8 @@
   "Hidro|Canon Del Pato": {
    "tipo": "Hidro",
    "central": "Canon Del Pato",
-   "mw": 250.0,
-   "fecha": "2026-12-29"
+   "mw": 250.1,
+   "fecha": "2026-12-31"
   },
   "Hidro|Cerro Del Aguila": {
    "tipo": "Hidro",
@@ -69,8 +69,8 @@
   "Hidro|Platanal": {
    "tipo": "Hidro",
    "central": "Platanal",
-   "mw": 223.1,
-   "fecha": "2025-12-04"
+   "mw": 224.9,
+   "fecha": "2026-12-31"
   },
   "Hidro|Chaglla": {
    "tipo": "Hidro",
@@ -159,8 +159,8 @@
   "Hidro|Huanza": {
    "tipo": "Hidro",
    "central": "Huanza",
-   "mw": 96.0,
-   "fecha": "2026-12-25"
+   "mw": 96.7,
+   "fecha": "2026-12-31"
   },
   "Hidro|Yuncan": {
    "tipo": "Hidro",
@@ -171,8 +171,8 @@
   "Hidro|Quitaracsa": {
    "tipo": "Hidro",
    "central": "Quitaracsa",
-   "mw": 114.0,
-   "fecha": "2026-12-01"
+   "mw": 114.3,
+   "fecha": "2026-12-31"
   },
   "Hidro|Arcata": {
    "tipo": "Hidro",
@@ -495,8 +495,8 @@
   "Hidro|Angel Iii": {
    "tipo": "Hidro",
    "central": "Angel Iii",
-   "mw": 20.1,
-   "fecha": "2025-12-01"
+   "mw": 20.4,
+   "fecha": "2026-12-31"
   },
   "Eólica|Huambos": {
    "tipo": "Eólica",
@@ -627,12 +627,11 @@
   "Solar|San Jose": {
    "tipo": "Solar",
    "central": "San Jose",
-   "mw": 131.4,
-   "fecha": "2026-12-30"
+   "mw": 139.1,
+   "fecha": "2026-12-31"
   }
  },
  "dias": [
-  "2026-11-01",
   "2026-11-02",
   "2026-11-03",
   "2026-11-04",
@@ -691,6 +690,7 @@
   "2026-12-27",
   "2026-12-28",
   "2026-12-29",
-  "2026-12-30"
+  "2026-12-30",
+  "2026-12-31"
  ]
 }

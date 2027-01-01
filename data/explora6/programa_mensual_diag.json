@@ -1,5 +1,5 @@
 {
- "buscado": "2026-12",
+ "buscado": "2027-01",
  "rutas": [
   [
    "Operación/Programa de Mantenimiento/Programa Mensual/",
@@ -21,65 +21,47 @@
    ]
   ],
   [
-   "Operación/Programa de Mantenimiento/Programa Mensual/2026/",
+   "Operación/Programa de Mantenimiento/Programa Mensual/2027/",
    [
-    "Operación/Programa de Mantenimiento/Programa Mensual/2026/12_DICIEMBRE/",
-    "Operación/Programa de Mantenimiento/Programa Mensual/2026/11_NOVIEMBRE/",
-    "Operación/Programa de Mantenimiento/Programa Mensual/2026/10_OCTUBRE/",
-    "Operación/Programa de Mantenimiento/Programa Mensual/2026/09_SETIEMBRE/",
-    "Operación/Programa de Mantenimiento/Programa Mensual/2026/08_AGOSTO/",
-    "Operación/Programa de Mantenimiento/Programa Mensual/2026/07_JULIO/",
-    "Operación/Programa de Mantenimiento/Programa Mensual/2026/06_JUNIO/",
-    "Operación/Programa de Mantenimiento/Programa Mensual/2026/05_MAYO/",
-    "Operación/Programa de Mantenimiento/Programa Mensual/2026/04_ABRIL/",
-    "Operación/Programa de Mantenimiento/Programa Mensual/2026/03_MARZO/",
-    "Operación/Programa de Mantenimiento/Programa Mensual/2026/02_FEBRERO/",
-    "Operación/Programa de Mantenimiento/Programa Mensual/2026/01_ENERO/"
+    "Operación/Programa de Mantenimiento/Programa Mensual/2027/02_FEBRERO/",
+    "Operación/Programa de Mantenimiento/Programa Mensual/2027/01_ENERO/"
    ]
   ],
   [
-   "Operación/Programa de Mantenimiento/Programa Mensual/2026/12_DICIEMBRE/",
+   "Operación/Programa de Mantenimiento/Programa Mensual/2027/01_ENERO/",
    [
-    "Operación/Programa de Mantenimiento/Programa Mensual/2026/12_DICIEMBRE/Preliminar/",
-    "Operación/Programa de Mantenimiento/Programa Mensual/2026/12_DICIEMBRE/Final/"
+    "Operación/Programa de Mantenimiento/Programa Mensual/2027/01_ENERO/Preliminar/",
+    "Operación/Programa de Mantenimiento/Programa Mensual/2027/01_ENERO/Final/"
    ]
   ]
  ],
  "candidatos": [
-  "Operación/Programa de Mantenimiento/Programa Mensual/2026/12_DICIEMBRE/Final/ACTA_DE_REUNION_PMI_DICIEMBRE_2026.zip",
-  "Operación/Programa de Mantenimiento/Programa Mensual/2026/12_DICIEMBRE/Final/ACTA_DE_REUNION_PMI_DICIEMBRE_2026.zip",
-  "Operación/Programa de Mantenimiento/Programa Mensual/2026/12_DICIEMBRE/Final/ACTA_DE_REUNION_PMI_DICIEMBRE_2026.zip",
-  "Operación/Programa de Mantenimiento/Programa Mensual/2026/12_DICIEMBRE/Final/ACTA_DE_REUNION_PMI_DICIEMBRE_2026.zip",
-  "Operación/Programa de Mantenimiento/Programa Mensual/2026/12_DICIEMBRE/Final/ACTA_DE_REUNION_PMI_DICIEMBRE_2026.zip",
-  "Operación/Programa de Mantenimiento/Programa Mensual/2026/12_DICIEMBRE/Final/PMENSUAL_DICIEMBRE_2026.zip",
-  "Operación/Programa de Mantenimiento/Programa Mensual/2026/12_DICIEMBRE/Final/PMENSUAL_DICIEMBRE_2026.zip",
-  "Operación/Programa de Mantenimiento/Programa Mensual/2026/12_DICIEMBRE/Final/PMENSUAL_DICIEMBRE_2026.zip",
-  "Operación/Programa de Mantenimiento/Programa Mensual/2026/12_DICIEMBRE/Final/PMENSUAL_DICIEMBRE_2026.zip",
-  "Operación/Programa de Mantenimiento/Programa Mensual/2026/12_DICIEMBRE/Final/PMENSUAL_DICIEMBRE_2026.zip"
+  "Operación/Programa de Mantenimiento/Programa Mensual/2027/01_ENERO/Final/ACTA_DE_REUNION_PMI_ENERO_2027.zip",
+  "Operación/Programa de Mantenimiento/Programa Mensual/2027/01_ENERO/Final/ACTA_DE_REUNION_PMI_ENERO_2027.zip",
+  "Operación/Programa de Mantenimiento/Programa Mensual/2027/01_ENERO/Final/ACTA_DE_REUNION_PMI_ENERO_2027.zip",
+  "Operación/Programa de Mantenimiento/Programa Mensual/2027/01_ENERO/Final/ACTA_DE_REUNION_PMI_ENERO_2027.zip",
+  "Operación/Programa de Mantenimiento/Programa Mensual/2027/01_ENERO/Final/ACTA_DE_REUNION_PMI_ENERO_2027.zip",
+  "Operación/Programa de Mantenimiento/Programa Mensual/2027/01_ENERO/Final/PMENSUAL_ENERO_2027.zip",
+  "Operación/Programa de Mantenimiento/Programa Mensual/2027/01_ENERO/Final/PMENSUAL_ENERO_2027.zip",
+  "Operación/Programa de Mantenimiento/Programa Mensual/2027/01_ENERO/Final/PMENSUAL_ENERO_2027.zip",
+  "Operación/Programa de Mantenimiento/Programa Mensual/2027/01_ENERO/Final/PMENSUAL_ENERO_2027.zip",
+  "Operación/Programa de Mantenimiento/Programa Mensual/2027/01_ENERO/Final/PMENSUAL_ENERO_2027.zip"
  ],
  "libros": [
   [
-   "LEYENDA.xlsx",
+   "UNIDADES DE GENERACION ENERO 2027_REUNION.xlsx",
    [
-    "Hoja1"
+    "AÑO_2027_MES_1_EN_SERVICIO",
+    "AÑO_2027_MES_1_FS"
    ],
    null,
    0
   ],
   [
-   "UNIDADES DE GENERACION DICIEMBRE 2026_REUNION.xlsx",
+   "EQUIPOS DE TRANSMISION ENERO 2027_REUNION.xlsx",
    [
-    "AÑO_2026_MES_12_EN_SERVICIO",
-    "AÑO_2026_MES_12_FS"
-   ],
-   null,
-   0
-  ],
-  [
-   "EQUIPOS DE TRANSMISION DICIEMBRE 2026_REUNION.xlsx",
-   [
-    "AÑO_2026_MES_12_EN_SERVICIO",
-    "AÑO_2026_MES_12_FS"
+    "AÑO_2027_MES_1_EN_SERVICIO",
+    "AÑO_2027_MES_1_FS"
    ],
    null,
    0
@@ -93,45 +75,19 @@
    0
   ],
   [
-   "UNIDADES DE GENERACION DICIEMBRE 2026_REUNION.xlsx",
+   "UNIDADES DE GENERACION ENERO 2027_REUNION.xlsx",
    [
-    "AÑO_2026_MES_12_EN_SERVICIO",
-    "AÑO_2026_MES_12_FS"
+    "AÑO_2027_MES_1_EN_SERVICIO",
+    "AÑO_2027_MES_1_FS"
    ],
    null,
    0
   ],
   [
-   "EQUIPOS DE TRANSMISION DICIEMBRE 2026_REUNION.xlsx",
+   "EQUIPOS DE TRANSMISION ENERO 2027_REUNION.xlsx",
    [
-    "AÑO_2026_MES_12_EN_SERVICIO",
-    "AÑO_2026_MES_12_FS"
-   ],
-   null,
-   0
-  ],
-  [
-   "LEYENDA.xlsx",
-   [
-    "Hoja1"
-   ],
-   null,
-   0
-  ],
-  [
-   "UNIDADES DE GENERACION DICIEMBRE 2026_REUNION.xlsx",
-   [
-    "AÑO_2026_MES_12_EN_SERVICIO",
-    "AÑO_2026_MES_12_FS"
-   ],
-   null,
-   0
-  ],
-  [
-   "EQUIPOS DE TRANSMISION DICIEMBRE 2026_REUNION.xlsx",
-   [
-    "AÑO_2026_MES_12_EN_SERVICIO",
-    "AÑO_2026_MES_12_FS"
+    "AÑO_2027_MES_1_EN_SERVICIO",
+    "AÑO_2027_MES_1_FS"
    ],
    null,
    0
@@ -145,19 +101,19 @@
    0
   ],
   [
-   "UNIDADES DE GENERACION DICIEMBRE 2026_REUNION.xlsx",
+   "UNIDADES DE GENERACION ENERO 2027_REUNION.xlsx",
    [
-    "AÑO_2026_MES_12_EN_SERVICIO",
-    "AÑO_2026_MES_12_FS"
+    "AÑO_2027_MES_1_EN_SERVICIO",
+    "AÑO_2027_MES_1_FS"
    ],
    null,
    0
   ],
   [
-   "EQUIPOS DE TRANSMISION DICIEMBRE 2026_REUNION.xlsx",
+   "EQUIPOS DE TRANSMISION ENERO 2027_REUNION.xlsx",
    [
-    "AÑO_2026_MES_12_EN_SERVICIO",
-    "AÑO_2026_MES_12_FS"
+    "AÑO_2027_MES_1_EN_SERVICIO",
+    "AÑO_2027_MES_1_FS"
    ],
    null,
    0
@@ -171,25 +127,59 @@
    0
   ],
   [
-   "UNIDADES DE GENERACION DICIEMBRE 2026_REUNION.xlsx",
+   "UNIDADES DE GENERACION ENERO 2027_REUNION.xlsx",
    [
-    "AÑO_2026_MES_12_EN_SERVICIO",
-    "AÑO_2026_MES_12_FS"
+    "AÑO_2027_MES_1_EN_SERVICIO",
+    "AÑO_2027_MES_1_FS"
    ],
    null,
    0
   ],
   [
-   "EQUIPOS DE TRANSMISION DICIEMBRE 2026_REUNION.xlsx",
+   "EQUIPOS DE TRANSMISION ENERO 2027_REUNION.xlsx",
    [
-    "AÑO_2026_MES_12_EN_SERVICIO",
-    "AÑO_2026_MES_12_FS"
+    "AÑO_2027_MES_1_EN_SERVICIO",
+    "AÑO_2027_MES_1_FS"
    ],
    null,
    0
   ],
   [
-   "Anexo5_Horas Equivalentes de Operacion de unidades térmicas/HEO_(2026.10.31).xlsx",
+   "LEYENDA.xlsx",
+   [
+    "Hoja1"
+   ],
+   null,
+   0
+  ],
+  [
+   "UNIDADES DE GENERACION ENERO 2027_REUNION.xlsx",
+   [
+    "AÑO_2027_MES_1_EN_SERVICIO",
+    "AÑO_2027_MES_1_FS"
+   ],
+   null,
+   0
+  ],
+  [
+   "EQUIPOS DE TRANSMISION ENERO 2027_REUNION.xlsx",
+   [
+    "AÑO_2027_MES_1_EN_SERVICIO",
+    "AÑO_2027_MES_1_FS"
+   ],
+   null,
+   0
+  ],
+  [
+   "LEYENDA.xlsx",
+   [
+    "Hoja1"
+   ],
+   null,
+   0
+  ],
+  [
+   "Anexo5_Horas Equivalentes de Operacion de unidades térmicas/HEO_(2026.11.30).xlsx",
    [
     "HEO"
    ],
@@ -197,7 +187,7 @@
    0
   ],
   [
-   "Anexo1_Intervenciones/Anexo1_Intervenciones_(Agentes)_DICIEMBRE_2026.xlsm",
+   "Anexo1_Intervenciones/Anexo1_Intervenciones_(Agentes)_ENERO_2027.xlsm",
    [
     "MANTTOS",
     "EQUIPOS",
@@ -209,8 +199,8 @@
   ]
  ],
  "usado": [
-  "Operación/Programa de Mantenimiento/Programa Mensual/2026/12_DICIEMBRE/Final/PMENSUAL_DICIEMBRE_2026.zip",
-  "Anexo1_Intervenciones/Anexo1_Intervenciones_(Agentes)_DICIEMBRE_2026.xlsm",
+  "Operación/Programa de Mantenimiento/Programa Mensual/2027/01_ENERO/Final/PMENSUAL_ENERO_2027.zip",
+  "Anexo1_Intervenciones/Anexo1_Intervenciones_(Agentes)_ENERO_2027.xlsm",
   "MANTTOS"
  ]
 }
